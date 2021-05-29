@@ -1,6 +1,8 @@
 # Resume of DELETE User Lists
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [UN-WhiteList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Lists#un-whitelist-a-number)
+- [UN-BlackList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Lists#un-blacklist-a-number)
 
 ## UN-WhiteList a number
 
