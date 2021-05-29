@@ -41,7 +41,7 @@ Example:
 
 ## WhiteList
 
-Definition: This table is only here to holds the userId and name of the user.
+Definition: This table is only here to holds WhiteListed number(s) of the user.
 
 Format: ControlList
 
@@ -51,6 +51,26 @@ Example:
 ```JSON
 {
     "WhiteList": [
+        "01 00 00 00 00",
+        "02 00 00 00 00",
+        "03 00 00 00 00",
+        "04 00 00 00 00"
+    ]
+}
+```
+
+## BlackList
+
+Definition: This table is only here to holds BlackListed number(s) of the user.
+
+Format: ControlList
+
+[Definition of ControlList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+
+Example:
+```JSON
+{
+    "BlackList": [
         "01 00 00 00 00",
         "02 00 00 00 00",
         "03 00 00 00 00",
