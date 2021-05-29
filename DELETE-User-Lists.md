@@ -7,7 +7,7 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Delete an history call
 
-Desciption: Retire un appel entrant ou sortant de l'hsitorique.
+Desciption: Retire un appel entrant ou sortant de l'hsitorique, et retourne l'historique pour un utilisateur donné.
 
 HTTP Request pour retirer un appel de l'historique:
 ```
@@ -43,9 +43,28 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: TBD
+Value: List Object of HistoryCall
 ```
 
+[Definition of HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
+
+HTTP response example:
+```JSON
+{
+    "History": [
+        {
+            "number": "01 00 00 00 00",
+            "origin": "IN",
+            "time": 1622399355
+        },
+        {
+            "number": "02 00 00 00 00",
+            "origin": "OUT",
+            "time": 1622319955
+        }
+    ]
+}
+```
 
 ## UN-WhiteList a number
 
