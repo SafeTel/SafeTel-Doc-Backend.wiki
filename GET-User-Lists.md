@@ -20,6 +20,7 @@ Query String:
 RVuserId:
 Definition: Id of the user
 Type: string
+Required: true
 ```
 
 HTTP response if successful:
@@ -63,6 +64,7 @@ Query String:
 RVuserId:
 Definition: Id of the user
 Type: string
+Required: true
 ```
 
 Détails du body de la réponse:
@@ -99,6 +101,7 @@ Query String:
 RVuserId:
 Definition: Id of the user
 Type: string
+Required: true
 ```
 
 Détails du body de la réponse:
@@ -135,6 +138,7 @@ Query String:
 RVuserId:
 Definition: Id of the user
 Type: string
+Required: true
 ```
 
 Détails du body de la réponse:
