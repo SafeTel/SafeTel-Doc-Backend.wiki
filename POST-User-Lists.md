@@ -15,7 +15,7 @@ HTTP Request pour WhiteList un numéro:
 
 Body:
 ```
-Type: JSON
+Format: JSON
 Definition: Information about the user, and number to WhileList
 ```
 
@@ -69,7 +69,7 @@ HTTP Request pour BlackList un numéro:
 
 Body:
 ```
-Type: JSON
+Format: JSON
 Definition: Information about the user, and number to BlackList
 ```
 
