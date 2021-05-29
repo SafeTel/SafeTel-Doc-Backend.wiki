@@ -6,6 +6,44 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Delete a number from the history
 
+Desciption: Retire un appel entrant ou sortant de l'hsitorique.
+
+HTTP Request pour retirer un appel de l'historique:
+```
+/user/history
+```
+
+Body:
+```
+Type: JSON
+Definition: Information about the user, and number to remove from the history
+```
+
+Body example:
+```JSON
+{
+    "userId": "$RVuserId",
+    "number": "$RVnumber"
+}
+```
+
+Body details:
+```
+RVuserId:
+Definition: userId
+Type: string
+
+RVnumber:
+Definition: number to WhiteList
+Type: string
+```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Value: TBD
+```
 
 
 ## UN-WhiteList a number
