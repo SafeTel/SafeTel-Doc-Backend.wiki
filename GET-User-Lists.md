@@ -29,7 +29,7 @@ Format: JSON
 Type: List Object of HistoryCall
 ```
 
-HTTP response if successful, example:
+HTTP response example:
 ```JSON
 {
     "History": [
