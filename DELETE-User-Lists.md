@@ -1,7 +1,7 @@
 # Resume of DELETE User Lists
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Delete an history call]()
+- [Delete an history call](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Lists#delete-an-history-call)
 - [UN-WhiteList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Lists#un-whitelist-a-number)
 - [UN-BlackList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Lists#un-blacklist-a-number)
 
