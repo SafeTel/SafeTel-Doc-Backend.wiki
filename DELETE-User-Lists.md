@@ -16,7 +16,7 @@ HTTP Request pour retirer un appel de l'historique:
 
 Body:
 ```
-Type: JSON
+Format: JSON
 Definition: Information about the user, and number to remove from the history
 ```
 
@@ -58,7 +58,7 @@ HTTP Request pour UN-WhiteList un numéro:
 
 Body:
 ```
-Type: JSON
+Format: JSON
 Definition: Information about the user, and number to WhileList
 ```
 
@@ -99,7 +99,7 @@ HTTP Request pour UN-BlackList un numéro:
 
 Body:
 ```
-Type: JSON
+Format: JSON
 Definition: Information about the user, and number to BlackList
 ```
 
