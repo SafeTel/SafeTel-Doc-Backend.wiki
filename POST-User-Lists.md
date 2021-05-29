@@ -1,6 +1,8 @@
 # Resume of POST User Lists
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [WhiteList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Lists#whitelist-a-number)
+- [BlackList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Lists#blacklist-a-number)
 
 ## WhiteList a number
 
