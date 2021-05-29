@@ -1,8 +1,11 @@
 # Resume of GET User Lists
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Get WhiteList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Lists#get-whitelist)
+- [Get BlackList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Lists#get-blacklist)
+- [Get GreyList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Lists#get-greylist)
 
-# Get Whitelist
+# Get WhiteList
 
 Description: Renvoie la liste des numéros dans la **WhiteList** d'un utilisateur donné.
 
@@ -23,7 +26,7 @@ Détails du body de la réponse:
 TBD
 ```
 
-# Get Blacklist
+# Get BlackList
 
 Description: Renvoie la liste des numéros dans la **Blacklist** d'un utilisateur donné.
 
