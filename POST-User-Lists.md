@@ -4,6 +4,83 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## WhiteList a number
 
+Desciption: **Whitelist** un numéro pour un utilisateur donné.
 
+HTTP Request pour WhiteList un numéro:
+```
+/user/whitelist
+```
 
+Body:
+```
+Type: JSON
+Definition: Information about the user, and number to WhileList
+```
+
+Body example:
+```JSON
+{
+    "userId": "$RVuserId",
+    "number": "$RVnumber"
+}
+```
+
+Body details:
+```
+RVuserId:
+Definition: userId
+Type: string
+
+RVnumber:
+Definition: number to WhiteList
+Type: string
+```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Value: TBD
+```
+
+## BlackList a number
+
+Desciption: **BlackList** un numéro pour un utilisateur donné.
+
+HTTP Request pour BlackList un numéro:
+```
+/user/blacklist
+```
+
+Body:
+```
+Type: JSON
+Definition: Information about the user, and number to BlackList
+```
+
+Body example:
+```JSON
+{
+    "userId": "$RVuserId",
+    "number": "$RVnumber"
+}
+```
+
+Body details:
+```
+RVuserId:
+Definition: userId
+Type: string
+
+RVnumber:
+Definition: number to BlackList
+Type: string
+```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Value: TBD
+```
 
