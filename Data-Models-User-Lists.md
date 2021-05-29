@@ -3,7 +3,50 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Models** suivant:
+- [History]()
 - [Control List]()
+
+## HistoryCall
+
+Definition: Informations relatives à un appel entrant ou rentrant.
+
+Format:
+```JSON
+{
+    "HistoryCall": {
+        "number": "$RVnumber",
+        "origin": "$RVorigin",
+        "time": "$RVtime"
+    }
+}
+```
+
+Description of Right Values:
+```
+RVnumber:
+Definition: Number registered by the call
+Type: string 
+
+RVorigin:
+Definition: Input or Output call
+Type: string
+Default values: "IN" OR "OUT"
+
+RVtime:
+Definition: Time of the call
+Type: Unix Timestamp
+```
+
+Example:
+```JSON
+{
+    "HistoryCall": {
+        "number": "01 00 00 00 00",
+        "origin": "IN",
+        "time": 1622319355
+    }
+}
+```
 
 ## Control List
 
@@ -36,5 +79,3 @@ Example:
     ]
 }
 ```
-
-
