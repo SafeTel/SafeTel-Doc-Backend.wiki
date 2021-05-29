@@ -5,6 +5,27 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Get BlackList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Lists#get-blacklist)
 - [Get GreyList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Lists#get-greylist)
 
+## Get History
+
+Description: Renvoie la liste des numéros rentrant et sortant d'un utilisateur donné.
+
+HTTP Request pour récuppérer l'historique:
+```
+/user/history?userId="$RVuserId"
+```
+
+Query String:
+```
+RVuserId:
+Definition: Id of the user
+Type: string
+```
+
+Détails du body de la réponse:
+```
+TBD
+```
+
 ## Get WhiteList
 
 Description: Renvoie la liste des numéros dans la **WhiteList** d'un utilisateur donné.
