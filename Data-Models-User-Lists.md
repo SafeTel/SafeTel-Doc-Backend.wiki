@@ -3,7 +3,7 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Models** suivant:
-- [History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
+- [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
 - [Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
 
 ## HistoryCall
