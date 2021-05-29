@@ -5,7 +5,7 @@ Sur cette page vous trouverez les références à propos des topics suivants.
 ## [Data Models]()
 
 List des Data Model(s) pour User Lists:
-- [History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
+- [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
 - [Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
 
 ## [GET User List]()
