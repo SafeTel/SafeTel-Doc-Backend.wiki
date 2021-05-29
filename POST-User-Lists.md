@@ -88,10 +88,12 @@ Body details:
 RVuserId:
 Definition: userId
 Type: string
+Required: true
 
 RVnumber:
 Definition: number to BlackList
 Type: string
+Required: true
 ```
 
 HTTP response if successful:
