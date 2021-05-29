@@ -1,6 +1,7 @@
 # Resume of GET User Lists
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Get History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Lists#get-history)
 - [Get WhiteList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Lists#get-whitelist)
 - [Get BlackList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Lists#get-blacklist)
 - [Get GreyList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Lists#get-greylist)
