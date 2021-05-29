@@ -32,10 +32,12 @@ Body details:
 RVuserId:
 Definition: userId
 Type: string
+Required: true
 
 RVnumber:
 Definition: number to WhiteList
 Type: string
+Required: true
 ```
 
 HTTP response if successful:
