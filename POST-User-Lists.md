@@ -6,7 +6,7 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## WhiteList a number
 
-Desciption: **Whitelist** un numéro pour un utilisateur donné.
+Desciption: **Whitelist** un numéro pour un utilisateur donné, retourne la **WhiteList** de l'utilisateur donné.
 
 HTTP Request pour WhiteList un numéro:
 ```
@@ -42,7 +42,20 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: TBD
+Value: Control List
+```
+
+[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+
+HTTP response example:
+```JSON
+{
+    "WhiteList": [
+        "01 00 00 00 00",
+        "02 00 00 00 00",
+        "03 00 00 00 00"
+    ]
+}
 ```
 
 ## BlackList a number
@@ -86,3 +99,15 @@ Format: JSON
 Value: TBD
 ```
 
+[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+
+HTTP response example:
+```JSON
+{
+    "BlackList": [
+        "01 00 00 00 00",
+        "02 00 00 00 00",
+        "03 00 00 00 00"
+    ]
+}
+```
