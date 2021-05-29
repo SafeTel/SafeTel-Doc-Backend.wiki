@@ -1,0 +1,85 @@
+# Resume of DELETE User Lists
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+
+## UN-WhiteList a number
+
+Desciption: **UN-Whitelist** un numéro pour un utilisateur donné.
+
+HTTP Request pour UN-WhiteList un numéro:
+```
+/user/whitelist
+```
+
+Body:
+```
+Type: JSON
+Definition: Information about the user, and number to WhileList
+```
+
+Body example:
+```JSON
+{
+    "userId": "$RVuserId",
+    "number": "$RVnumber"
+}
+```
+
+Body details:
+```
+RVuserId:
+Definition: userId
+Type: string
+
+RVnumber:
+Definition: number to WhiteList
+Type: string
+```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Value: TBD
+```
+
+## UN-BlackList a number
+
+Desciption: **UN-BlackList** un numéro pour un utilisateur donné.
+
+HTTP Request pour UN-BlackList un numéro:
+```
+/user/blacklist
+```
+
+Body:
+```
+Type: JSON
+Definition: Information about the user, and number to BlackList
+```
+
+Body example:
+```JSON
+{
+    "userId": "$RVuserId",
+    "number": "$RVnumber"
+}
+```
+
+Body details:
+```
+RVuserId:
+Definition: userId
+Type: string
+
+RVnumber:
+Definition: number to BlackList
+Type: string
+```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Value: TBD
+```
