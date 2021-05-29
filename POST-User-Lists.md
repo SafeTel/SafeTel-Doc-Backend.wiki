@@ -6,7 +6,7 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## WhiteList a number
 
-Desciption: **Whitelist** un numéro pour un utilisateur donné, retourne la **WhiteList** de l'utilisateur donné.
+Desciption: **Whitelist** un numéro pour un utilisateur donné et retourne la **WhiteList** de l'utilisateur donné.
 
 HTTP Request pour WhiteList un numéro:
 ```
@@ -60,7 +60,7 @@ HTTP response example:
 
 ## BlackList a number
 
-Desciption: **BlackList** un numéro pour un utilisateur donné.
+Desciption: **BlackList** un numéro pour un utilisateur donné, et retourne la **BlackList** d'un utilisateur donné.
 
 HTTP Request pour BlackList un numéro:
 ```
