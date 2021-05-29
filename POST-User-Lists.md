@@ -96,7 +96,7 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: TBD
+Value: Control List
 ```
 
 [Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
