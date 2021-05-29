@@ -85,7 +85,7 @@ Definition: This table is here to holds History of the user.
 
 Format: List Object of HistoryCall
 
-[Definition of ControlList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+[Definition of HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
 
 Example:
 ```JSON
