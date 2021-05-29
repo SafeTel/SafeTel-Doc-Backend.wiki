@@ -79,4 +79,28 @@ Example:
 }
 ```
 
+## History
 
+Definition: This table is here to holds History of the user.
+
+Format: List Object of HistoryCall
+
+[Definition of ControlList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+
+Example:
+```JSON
+{
+    "History": [
+        {
+            "number": "01 00 00 00 00",
+            "origin": "IN",
+            "time": 1622399355
+        },
+        {
+            "number": "02 00 00 00 00",
+            "origin": "OUT",
+            "time": 1622319955
+        }
+    ]
+}
+```
