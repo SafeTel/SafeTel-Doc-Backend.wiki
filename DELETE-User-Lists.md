@@ -4,6 +4,10 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [UN-WhiteList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Lists#un-whitelist-a-number)
 - [UN-BlackList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Lists#un-blacklist-a-number)
 
+## Delete a number from the history
+
+
+
 ## UN-WhiteList a number
 
 Desciption: **UN-Whitelist** un numéro pour un utilisateur donné.
