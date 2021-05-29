@@ -74,6 +74,17 @@ Type: Control List
 
 [Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
 
+HTTP response example:
+```JSON
+{
+    "WhiteList": {
+        "01 00 00 00 00",
+        "02 00 00 00 00",
+        "03 00 00 00 00"
+    }
+}
+```
+
 ## Get BlackList
 
 Description: Renvoie la liste des numéros dans la **Blacklist** d'un utilisateur donné.
@@ -92,8 +103,24 @@ Type: string
 
 Détails du body de la réponse:
 ```
-TBD
+Code: 200
+Format: JSON
+Type: Control List
 ```
+
+[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+
+HTTP response example:
+```JSON
+{
+    "BlackList": {
+        "01 00 00 00 00",
+        "02 00 00 00 00",
+        "03 00 00 00 00"
+    }
+}
+```
+
 ## Get GreyList
 
 Description: Renvoie la liste des numéros dans la **WhiteList** et **Blacklist** d'un utilisateur donné.
@@ -114,7 +141,23 @@ Détails du body de la réponse:
 ```
 Code: 200
 Format: JSON
-Type: Control List
+Type: Double Control List
 ```
 
 [Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+
+HTTP response example:
+```JSON
+{
+    "WhiteList": {
+        "01 00 00 00 00",
+        "02 00 00 00 00",
+        "03 00 00 00 00"
+    },
+    "BlackList": {
+        "04 00 00 00 00",
+        "05 00 00 00 00",
+        "06 00 00 00 00"
+    }
+}
+```
