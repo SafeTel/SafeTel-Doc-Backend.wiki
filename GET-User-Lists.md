@@ -22,9 +22,29 @@ Definition: Id of the user
 Type: string
 ```
 
-Détails du body de la réponse:
+HTTP response if successful:
 ```
-TBD
+Code: 200
+Format: JSON
+Type: List Object of HistoryCall
+```
+
+HTTP response if successful, example:
+```JSON
+{
+    "History": [
+        {
+            "number": "01 00 00 00 00",
+            "origin": "IN",
+            "time": 1622399355
+        },
+        {
+            "number": "02 00 00 00 00",
+            "origin": "OUT",
+            "time": 1622319955
+        }
+    ]
+}
 ```
 
 ## Get WhiteList
