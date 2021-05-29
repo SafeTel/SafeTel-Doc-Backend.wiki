@@ -1,10 +1,10 @@
 # Resume Tables User Lists
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [User]()
-- [WhiteList]()
-- [BlackList]()
-- [History]()
+- [User](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Temporary%3A-Tables-User-Lists#user)
+- [WhiteList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Temporary%3A-Tables-User-Lists#whitelist)
+- [BlackList](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Temporary%3A-Tables-User-Lists#blacklist)
+- [History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Temporary%3A-Tables-User-Lists#history)
 
 ## User
 
