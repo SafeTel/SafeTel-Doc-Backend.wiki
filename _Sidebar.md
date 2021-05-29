@@ -4,7 +4,7 @@
 
 # Table Architecture
 
-[[Temporary: User Lists]]
+[[Temporary: Tables User Lists]]
 
 # User lists
 
