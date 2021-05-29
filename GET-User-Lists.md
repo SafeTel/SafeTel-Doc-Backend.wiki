@@ -29,6 +29,8 @@ Format: JSON
 Type: List Object of HistoryCall
 ```
 
+[Definition of HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
+
 HTTP response example:
 ```JSON
 {
