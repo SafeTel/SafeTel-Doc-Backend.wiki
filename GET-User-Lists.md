@@ -77,11 +77,11 @@ Type: Control List
 HTTP response example:
 ```JSON
 {
-    "WhiteList": {
+    "WhiteList": [
         "01 00 00 00 00",
         "02 00 00 00 00",
         "03 00 00 00 00"
-    }
+    ]
 }
 ```
 
@@ -113,11 +113,11 @@ Type: Control List
 HTTP response example:
 ```JSON
 {
-    "BlackList": {
+    "BlackList": [
         "01 00 00 00 00",
         "02 00 00 00 00",
         "03 00 00 00 00"
-    }
+    ]
 }
 ```
 
@@ -149,15 +149,15 @@ Type: Double Control List
 HTTP response example:
 ```JSON
 {
-    "WhiteList": {
+    "WhiteList": [
         "01 00 00 00 00",
         "02 00 00 00 00",
         "03 00 00 00 00"
-    },
-    "BlackList": {
+    ],
+    "BlackList": [
         "04 00 00 00 00",
         "05 00 00 00 00",
         "06 00 00 00 00"
-    }
+    ]
 }
 ```
