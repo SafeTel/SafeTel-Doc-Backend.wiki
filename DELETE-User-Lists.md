@@ -34,14 +34,17 @@ Body details:
 RVuserId:
 Definition: userId
 Type: string
+Required: true
 
 RVnumber:
 Definition: number to WhiteList
 Type: string
+Required: true
 
 RVtime:
 Definition: Unix timestamp of the call
 Type: Unix timestamp
+Required: true
 ```
 
 HTTP response if successful:
@@ -99,10 +102,12 @@ Body details:
 RVuserId:
 Definition: userId
 Type: string
+Required: true
 
 RVnumber:
 Definition: number to WhiteList
 Type: string
+Required: true
 ```
 
 HTTP response if successful:
@@ -153,10 +158,12 @@ Body details:
 RVuserId:
 Definition: userId
 Type: string
+Required: true
 
 RVnumber:
 Definition: number to BlackList
 Type: string
+Required: true
 ```
 
 HTTP response if successful:
