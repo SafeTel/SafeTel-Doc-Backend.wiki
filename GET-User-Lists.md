@@ -67,8 +67,12 @@ Type: string
 
 Détails du body de la réponse:
 ```
-TBD
+Code: 200
+Format: JSON
+Type: Control List
 ```
+
+[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
 
 ## Get BlackList
 
@@ -108,5 +112,9 @@ Type: string
 
 Détails du body de la réponse:
 ```
-TBD
+Code: 200
+Format: JSON
+Type: Control List
 ```
+
+[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
