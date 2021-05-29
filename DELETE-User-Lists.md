@@ -104,7 +104,20 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: TBD
+Value: Control List
+```
+
+[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+
+HTTP response example:
+```JSON
+{
+    "WhiteList": [
+        "01 00 00 00 00",
+        "02 00 00 00 00",
+        "03 00 00 00 00"
+    ]
+}
 ```
 
 ## UN-BlackList a number
@@ -145,5 +158,18 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: TBD
+Value: Control List
+```
+
+[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+
+HTTP response example:
+```JSON
+{
+    "BlackList": [
+        "01 00 00 00 00",
+        "02 00 00 00 00",
+        "03 00 00 00 00"
+    ]
+}
 ```
