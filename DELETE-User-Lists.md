@@ -24,7 +24,8 @@ Body example:
 ```JSON
 {
     "userId": "$RVuserId",
-    "number": "$RVnumber"
+    "number": "$RVnumber",
+    "time": "$RVtime"
 }
 ```
 
@@ -37,6 +38,10 @@ Type: string
 RVnumber:
 Definition: number to WhiteList
 Type: string
+
+RVtime:
+Definition: Unix timestamp of the call
+Type: Unix timestamp
 ```
 
 HTTP response if successful:
