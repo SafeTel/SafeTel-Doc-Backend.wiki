@@ -1,0 +1,45 @@
+# Resume Tables User Lists
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [User]()
+- [WhiteList]()
+- [BlackList]()
+- [History]()
+
+## User
+
+Definition: This table is only here to holds the userId and name of the user.
+
+Format:
+```JSON
+{
+    "userId": "$RVuserId",
+    "name": "$RVname"
+}
+```
+
+Description of Right Values:
+```JSON
+RVuserId:
+Definition: id of the user
+Type: string
+Required: true
+
+RVname:
+Definition: name of the user (alpha-numerical)
+Type: string
+Required: true
+```
+
+Example:
+```JSON
+{
+    "userId": "1",
+    "name": "Megumin"
+}
+```
+
+## WhiteList
+
+
+
