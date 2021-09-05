@@ -3,7 +3,10 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Models** suivant:
-- []()
+- [Register Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#register-request)
+- [Register Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#register-response)
+- [Login Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#login-request)
+- [Login Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#login-response)
 
 ## Register Request
 
