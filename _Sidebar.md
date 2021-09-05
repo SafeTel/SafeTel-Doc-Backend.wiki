@@ -6,6 +6,16 @@
 
 [[Temporary: Tables User Lists]]
 
+# User Management
+
+[[Resume User Management]]
+
+[[Data Models User Management]]
+
+[[POST User Management]]
+
+[[POST User Management]]
+
 # User lists
 
 [[Resume User Lists]]
