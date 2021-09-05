@@ -196,3 +196,59 @@ Example:
 }
 ```
 
+## Delete Account Request
+
+Definition: Information relative à la suppression d'un compte.
+
+Format:
+```JSON
+{
+	"token": "$RVtoken",
+	"userName": "$RVuserName"
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT, token get during register or login.
+Type: string
+
+RVuserName:
+Definition: User name of this account, this field should be used as a manual verification.
+Type: string
+```
+
+Example:
+```JSON
+{
+  "token": "JKZJHEKJZHEKUHZAdzahukehkuZHKUEhzauheHZUKEAKUEHZA62536163ZJEG7GE12G1U6GE2U6G",
+  "userName": "Megumin"
+}
+```
+
+## Delete Account Response
+
+Definition: Information relative à l'état de la tentative de suppression du compte.
+
+Format:
+```JSON
+{
+  "deleted": "$RVdeleted"
+}
+```
+
+Description des Right Values:
+```
+RVdeleted:
+Definition: Status of the deletion of the account
+Type: bool
+```
+
+Example:
+```JSON
+{
+  "deleted": true
+}
+```
+
