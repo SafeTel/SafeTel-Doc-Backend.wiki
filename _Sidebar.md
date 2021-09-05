@@ -14,7 +14,7 @@
 
 [[POST User Management]]
 
-[[POST User Management]]
+[[DELETE User Management]]
 
 # User lists
 
