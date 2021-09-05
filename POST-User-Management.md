@@ -30,8 +30,8 @@ Data Model: Register Response
 ```
 
 References:
-[Definition of Register Request]()
-[Definition of Register Response]()
+- [Definition of Register Request]()
+- [Definition of Register Response]()
 
 ## Login
 
@@ -57,7 +57,5 @@ Data Model: Login Response
 ```
 
 References:
-[Definition of Login Request]()
-[Definition of Login Response]()
-
-
+- [Definition of Login Request]()
+- [Definition of Login Response]()
