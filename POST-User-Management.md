@@ -3,7 +3,8 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- []()
+- [Register]()
+- [Login]()
 
 ## Register
 
