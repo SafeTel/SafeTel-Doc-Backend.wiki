@@ -2,10 +2,6 @@
 
 [[Home]]
 
-# Table Architecture
-
-[[Temporary: Tables User Lists]]
-
 # User Management
 
 [[Resume User Management]]
@@ -27,3 +23,7 @@
 [[POST User Lists]]
 
 [[DELETE User Lists]]
+
+# Table Architecture
+
+[[Temporary: Tables User Lists]]
