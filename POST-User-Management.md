@@ -1,7 +1,5 @@
 # Resume of POST User Management
 
-Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
-
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Register](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#register)
 - [Login](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#login)
