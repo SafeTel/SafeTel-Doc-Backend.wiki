@@ -1,7 +1,7 @@
 # Resume of DELETE User Management
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- []()
+- [Delete Account](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Management#delete-account)
 
 ## Delete Account
 
