@@ -30,8 +30,8 @@ Data Model: Register Response
 ```
 
 References:
-- [Definition of Register Request]()
-- [Definition of Register Response]()
+- [Definition of Register Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#register-request)
+- [Definition of Register Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#register-response)
 
 ## Login
 
@@ -57,5 +57,5 @@ Data Model: Login Response
 ```
 
 References:
-- [Definition of Login Request]()
-- [Definition of Login Response]()
+- [Definition of Login Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#login-request)
+- [Definition of Login Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#login-response)
