@@ -162,6 +162,34 @@ Example:
 }
 ```
 
+## Login Response
 
+Definition: Information relative à l'état de la tentative de login.
 
+Format:
+```JSON
+{
+  "userName": "$RVuserName",
+  "token": "$RVtoken"
+}
+```
+
+Description des Right Values:
+```
+RVuserName:
+Definition: User name of this account.
+Type: string
+
+RVtoken:
+Definition: JWT, this will be used to every route holding informations.
+Type: string
+```
+
+Example:
+```JSON
+{
+  "userName": "Megumin",
+  "token": "JKZJHEKJZHEKUHZAdzahukehkuZHKUEhzauheHZUKEAKUEHZA62536163ZJEG7GE12G1U6GE2U6G"
+}
+```
 
