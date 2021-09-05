@@ -27,5 +27,5 @@ Data Model: Delete Account Response
 ```
 
 References:
-- [Delete Account Request]()
-- [Delete Account Response]()
+- [Delete Account Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#delete-account-request)
+- [Delete Account Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#delete-account-response)
