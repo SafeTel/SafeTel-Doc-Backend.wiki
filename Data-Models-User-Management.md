@@ -94,8 +94,6 @@ Example:
 
 Definition: Reponse quand à la création du compte sur la base de données.
 
-**WARNING:** Etant donné qu'aucun token ne peut être envoyé un magicNumber est pris qui aura toujours comme valeur (int) 42.
-
 Format:
 ```JSON
 {
@@ -128,3 +126,42 @@ Example:
   "token": "ekzagkzaeBKLUBEZAeukmHAZKUEHAeazheaheKUAHZEKZA828931H3HZEI812"
 }
 ```
+
+## Login Request
+
+Definition: Relative information de l'utilisateur requisent pour créer un compte.
+
+**WARNING:** Etant donné qu'aucun token ne peut être envoyé un magicNumber est pris qui aura toujours comme valeur (int) 42.
+
+Format:
+```JSON
+{
+    "magicNumber": 42,
+    "email": "$RVemail",
+    "password": "$RVpassword"
+}
+```
+
+Description des Right Values:
+```
+RVemail:
+Definition: Email linked to the account.
+Type: string
+
+RVpassword:
+Definition: Password linked to the account.
+Type: string
+```
+
+Example:
+```JSON
+{
+    "magicNumber": 42,
+    "email": "aaaaa@bbbb.cccc",
+    "password": "pwd"
+}
+```
+
+
+
+
