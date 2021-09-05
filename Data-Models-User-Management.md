@@ -90,3 +90,41 @@ Example:
 }
 ```
 
+## Register Response
+
+Definition: Reponse quand à la création du compte sur la base de données.
+
+**WARNING:** Etant donné qu'aucun token ne peut être envoyé un magicNumber est pris qui aura toujours comme valeur (int) 42.
+
+Format:
+```JSON
+{
+  "created": $RVcreated,
+  "userName": "$RVuserName",
+  "token": "$RVtoken"
+}
+```
+
+Description des Right Values:
+```
+RVcreated:
+Definition: Status of creation of the account.
+Type: bool
+
+RVuserName:
+Definition: Name of the account.
+Type: string
+
+RVtoken:
+Definition: JWT, this will be used to every route holding informations.
+Type: string
+```
+
+Example:
+```JSON
+{
+  "created": true,
+  "userName": "Megumin",
+  "token": "ekzagkzaeBKLUBEZAeukmHAZKUEHAeazheaheKUAHZEKZA828931H3HZEI812"
+}
+```
