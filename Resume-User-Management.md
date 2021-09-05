@@ -1,0 +1,24 @@
+# Resume of User Management
+
+Sur cette page vous trouverez les références à propos des topics suivants.
+
+## [Data Models User Management]()
+
+List des Data Model(s) pour User Management:
+- [Register Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#register-request)
+- [Register Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#register-response)
+- [Login Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#login-request)
+- [Login Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#login-response)
+- [Delete Account Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#delete-account-request)
+- [Delete Account Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#delete-account-response)
+
+## [POST User Management]()
+
+List des requête POST pour User Lists:
+- [Register](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#register)
+- [Login](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#login)
+
+## [DELETE User Management]()
+
+List des requête DELETE pour User Lists:
+- [Delete Account](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Management#delete-account)
