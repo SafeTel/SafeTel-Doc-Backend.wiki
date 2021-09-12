@@ -254,3 +254,58 @@ Example:
 }
 ```
 
+## Update Email Request
+
+Definition: Information relative à la mise à jour de l'email d'un compte.
+
+Format:
+```JSON
+{
+  "token": "$RVtoken",
+  "email": "$RVemail"
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT, token get during register or login.
+Type: string
+
+RVemail:
+Definition: new email of the account
+Type: string
+```
+
+Example:
+```JSON
+{
+  "token": "JNEMZKHKAEHUZuhezaiuheip7AEZ872368271KhueuZA4DAJN",
+  "email": "email@sample.com"
+}
+```
+
+## Update Email Response
+
+Definition: Information relative à la tentative de mise à jour de l'email d'un compte.
+
+Format:
+```JSON
+{
+  "updated": "$RVupdated"
+}
+```
+
+Description des Right Values:
+```
+RVupdated:
+Definition: status of the updated email
+Type: string
+```
+
+Example:
+```JSON
+{
+  "updated": true
+}
+```
