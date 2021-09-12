@@ -83,5 +83,5 @@ Data Model: Update Email Response
 ```
 
 References:
-- [Definition of Update Email Request]()
-- [Definition of Update Email Response]()
+- [Definition of Update Email Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-email-request)
+- [Definition of Update Email Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-email-response)
