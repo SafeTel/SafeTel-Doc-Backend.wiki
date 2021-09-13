@@ -3,7 +3,7 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Models** suivant:
-- [Health Check Response]()
+- [Health Check Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-Dev-Ressources#health-check-response)
 
 ## Health Check Response
 
