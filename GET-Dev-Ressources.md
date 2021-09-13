@@ -20,4 +20,4 @@ Data Model: Health Check Response
 ```
 
 Reference(s):
-- [Definition of Health Check ]()
+- [Definition of Health Check ](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-Dev-Ressources#health-check-response)
