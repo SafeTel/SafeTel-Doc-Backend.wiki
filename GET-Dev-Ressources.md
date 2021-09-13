@@ -1,0 +1,23 @@
+# Resume of GET Dev Ressources
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Health Check]()
+
+## Health Check
+
+Description: Renvoie la condition actuelle du serveur.
+
+HTTP Request pour réccuppérer la condition de stabilitée du serveur:
+```
+/healthCheck
+```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Data Model: Health Check Response
+```
+
+Reference(s):
+- [Definition of Health Check ]()
