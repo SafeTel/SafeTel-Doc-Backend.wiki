@@ -87,37 +87,15 @@ Body:
 ```
 Format: JSON
 Definition: Information about the user, and number to WhileList
-```
-
-Body example:
-```JSON
-{
-    "token": "$RVtoken",
-    "number": "$RVnumber"
-}
-```
-
-Body details:
-```
-RVuserId:
-Definition: token given on connection
-Type: string
-Required: true
-
-RVnumber:
-Definition: number to WhiteList
-Type: string
-Required: true
+Data Model: Number Request
 ```
 
 HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: Control List
+Value: Number List
 ```
-
-[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
 
 HTTP response example:
 ```JSON
@@ -129,6 +107,12 @@ HTTP response example:
     ]
 }
 ```
+
+References:
+- [Number Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-request)
+- [Number List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-list)
+
+
 
 ## UN-BlackList a number
 
@@ -142,38 +126,16 @@ HTTP Request pour UN-BlackList un numéro:
 Body:
 ```
 Format: JSON
-Definition: Information about the user, and number to BlackList
-```
-
-Body example:
-```JSON
-{
-    "token": "$Rtoken",
-    "number": "$RVnumber"
-}
-```
-
-Body details:
-```
-RVuserId:
-Definition: token given on connection
-Type: string
-Required: true
-
-RVnumber:
-Definition: number to BlackList
-Type: string
-Required: true
+Definition: Information about the user, and number to WhileList
+Data Model: Number Request
 ```
 
 HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: Control List
+Value: Number List
 ```
-
-[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
 
 HTTP response example:
 ```JSON
@@ -185,3 +147,7 @@ HTTP response example:
     ]
 }
 ```
+
+References:
+- [Number Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-request)
+- [Number List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-list)
