@@ -16,38 +16,16 @@ HTTP Request pour WhiteList un numéro:
 Body:
 ```
 Format: JSON
+Data Model: Number Request
 Definition: Information about the user, and number to WhileList
-```
-
-Body example:
-```JSON
-{
-    "token": "$RVtoken",
-    "number": "$RVnumber"
-}
-```
-
-Body details:
-```
-RVtoken:
-Definition: token given on connection
-Type: string
-Required: true
-
-RVnumber:
-Definition: number to WhiteList
-Type: string
-Required: true
 ```
 
 HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: Control List
+Data Model: Number List
 ```
-
-[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
 
 HTTP response example:
 ```JSON
@@ -59,6 +37,11 @@ HTTP response example:
     ]
 }
 ```
+
+References:
+- [Number Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-request)
+- [Number List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-list)
+
 
 ## BlackList a number
 
@@ -72,38 +55,16 @@ HTTP Request pour BlackList un numéro:
 Body:
 ```
 Format: JSON
-Definition: Information about the user, and number to BlackList
-```
-
-Body example:
-```JSON
-{
-    "token": "$RVtoken",
-    "number": "$RVnumber"
-}
-```
-
-Body details:
-```
-RVtoken:
-Definition: token given on connection
-Type: string
-Required: true
-
-RVnumber:
-Definition: number to BlackList
-Type: string
-Required: true
+Data Model: Number Request
+Definition: Information about the user, and number to WhileList
 ```
 
 HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Value: Control List
+Data Model: Number List
 ```
-
-[Definition of Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
 
 HTTP response example:
 ```JSON
@@ -115,3 +76,7 @@ HTTP response example:
     ]
 }
 ```
+
+References:
+- [Number Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-request)
+- [Number List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-list)
