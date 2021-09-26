@@ -22,15 +22,15 @@ Definition: Information about the user, and number to WhileList
 Body example:
 ```JSON
 {
-    "userId": "$RVuserId",
+    "token": "$RVtoken",
     "number": "$RVnumber"
 }
 ```
 
 Body details:
 ```
-RVuserId:
-Definition: userId
+RVtoken:
+Definition: token given on connection
 Type: string
 Required: true
 
@@ -78,15 +78,15 @@ Definition: Information about the user, and number to BlackList
 Body example:
 ```JSON
 {
-    "userId": "$RVuserId",
+    "token": "$RVtoken",
     "number": "$RVnumber"
 }
 ```
 
 Body details:
 ```
-RVuserId:
-Definition: userId
+RVtoken:
+Definition: token given on connection
 Type: string
 Required: true
 
