@@ -105,3 +105,11 @@ Definition: number to perform the action
 Type: string
 Required: true
 ```
+
+Example:
+```JSON
+{
+    "token": "ygeklazeLZETE6T17TdgD271GE&èéç9GE",
+    "number": "01 00 00 00 00"
+}
+```
