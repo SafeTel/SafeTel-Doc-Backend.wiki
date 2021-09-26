@@ -23,7 +23,7 @@ Definition: Information about the user, and number to remove from the history
 Body example:
 ```JSON
 {
-    "userId": "$RVuserId",
+    "token": "$RVtoken",
     "number": "$RVnumber",
     "time": "$RVtime"
 }
@@ -31,8 +31,8 @@ Body example:
 
 Body details:
 ```
-RVuserId:
-Definition: userId
+RVtoken:
+Definition: token given on connection
 Type: string
 Required: true
 
@@ -92,7 +92,7 @@ Definition: Information about the user, and number to WhileList
 Body example:
 ```JSON
 {
-    "userId": "$RVuserId",
+    "token": "$RVtoken",
     "number": "$RVnumber"
 }
 ```
@@ -100,7 +100,7 @@ Body example:
 Body details:
 ```
 RVuserId:
-Definition: userId
+Definition: token given on connection
 Type: string
 Required: true
 
@@ -148,7 +148,7 @@ Definition: Information about the user, and number to BlackList
 Body example:
 ```JSON
 {
-    "userId": "$RVuserId",
+    "token": "$Rtoken",
     "number": "$RVnumber"
 }
 ```
@@ -156,7 +156,7 @@ Body example:
 Body details:
 ```
 RVuserId:
-Definition: userId
+Definition: token given on connection
 Type: string
 Required: true
 
