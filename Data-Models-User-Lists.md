@@ -4,7 +4,8 @@ Data Models est une page pour expliquer le format de donnés reçu sur/par le se
 
 Sur cette page vous trouverez les références pour **Data Models** suivant:
 - [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
-- [Control List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#control-list)
+- [Number List]()
+- [Number Request]()
 
 ## HistoryCall
 
@@ -25,7 +26,7 @@ Description of Right Values:
 ```
 RVnumber:
 Definition: Number registered by the call
-Type: string 
+Type: string
 
 RVorigin:
 Definition: Input or Output call
@@ -48,24 +49,24 @@ Example:
 }
 ```
 
-## Control List
+## Number List
 
-Definition: Informations relatives à une liste controlée par l'utilisateur.
+Definition: Informations relatives à une liste de numéros controlée par l'utilisateur.
 
 Format:
 ```JSON
 {
-    "ControlList": [
-        "$ControlListData"
+    "NumberList": [
+        "$NumberListData"
     ]
 }
 ```
 
 Description of values:
 ```
-ControlListData:
-Definition: Number registered by the user
-Type: string 
+NumberListData:
+Definition: Number given by the user
+Type: string
 ```
 
 Example:
@@ -78,4 +79,29 @@ Example:
         "04 00 00 00 00"
     ]
 }
+```
+
+## Number Request
+
+Definition: Relative information à la demande de rajout d'un numéro à l'une de ses listes.
+
+Format:
+```JSON
+{
+    "token": "$RVtoken",
+    "number": "$RVnumber"
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: token given on connection
+Type: string
+Required: true
+
+RVnumber:
+Definition: number to perform the action
+Type: string
+Required: true
 ```
