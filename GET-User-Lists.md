@@ -12,13 +12,13 @@ Description: Renvoie la liste des numéros rentrant et sortant d'un utilisateur 
 
 HTTP Request pour récuppérer l'historique:
 ```
-/user/history?userId="$RVuserId"
+/user/history?token="$RVtoken"
 ```
 
 Query String:
 ```
-RVuserId:
-Definition: Id of the user
+RVtoken:
+Definition: token given on connection
 Type: string
 Required: true
 ```
@@ -56,13 +56,13 @@ Description: Renvoie la liste des numéros dans la **WhiteList** d'un utilisateu
 
 HTTP Request pour récuppérer la WhiteList:
 ```
-/user/whitelist?userId="$RVuserId"
+/user/whitelist?token="$RVtoken"
 ```
 
 Query String:
 ```
-RVuserId:
-Definition: Id of the user
+RVtoken:
+Definition: token given on connection
 Type: string
 Required: true
 ```
@@ -93,13 +93,13 @@ Description: Renvoie la liste des numéros dans la **Blacklist** d'un utilisateu
 
 HTTP Request pour récuppérer la Blacklist:
 ```
-/user/blacklist?userId="$RVuserId"
+/user/blacklist?token="$RVtoken"
 ```
 
 Query String:
 ```
 RVuserId:
-Definition: Id of the user
+Definition: token given on connection
 Type: string
 Required: true
 ```
@@ -130,13 +130,13 @@ Description: Renvoie la liste des numéros dans la **WhiteList** et **Blacklist*
 
 HTTP Request pour récuppérer la Greylist:
 ```
-/user/greylist?userId="$RVuserId"
+/user/greylist?token="$RVtoken"
 ```
 
 Query String:
 ```
 RVuserId:
-Definition: Id of the user
+Definition: token given on connection
 Type: string
 Required: true
 ```
