@@ -4,8 +4,8 @@ Data Models est une page pour expliquer le format de donnés reçu sur/par le se
 
 Sur cette page vous trouverez les références pour **Data Models** suivant:
 - [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
-- [Number List]()
-- [Number Request]()
+- [Number List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-list)
+- [Number Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-request)
 
 ## HistoryCall
 
