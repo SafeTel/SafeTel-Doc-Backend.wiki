@@ -9,7 +9,7 @@ Description: Renvoie la condition actuelle du serveur.
 
 HTTP Request pour réccuppérer la condition de stabilitée du serveur:
 ```
-/healthCheck
+/server/healthCheck
 ```
 
 HTTP response if successful:
