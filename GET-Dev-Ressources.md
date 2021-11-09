@@ -9,7 +9,16 @@ Description: Renvoie la condition actuelle du serveur.
 
 HTTP Request pour réccuppérer la condition de stabilitée du serveur:
 ```
-/server/healthCheck
+/server/healthCheck?magicNumber="$RVmagicNumber"
+```
+
+Query String:
+```
+RVmagicNumber:
+Definition: magicNumber
+Type: int
+Required: true
+Value: 42
 ```
 
 HTTP response if successful:
