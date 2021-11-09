@@ -11,6 +11,8 @@ Sur cette page vous trouverez les références pour **Data Models** suivant:
 - [Delete Account Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#delete-account-response)
 - [Update Email Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-email-request)
 - [Update Email Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-email-response)
+- [Update Personal Informations Request]()
+- [Update Personal Informations Response]()
 
 ## Register Request
 
@@ -305,7 +307,109 @@ Definition: status of the updated email
 Type: string
 ```
 
+```JSON
+{
+  "updated": true
+}
+```
+
+## Update Personal Informations Request
+
+Definition: Information relative à la tentative de mise à jour de l'email d'un compte.
+
+Format:
+```JSON
+{
+    "token": $RVtoken,
+    "PersonalInformations": {
+        "userName": "$RVuserName",
+        "customerInfos": {
+            "firstName": "$RVfirstName",
+            "lastName": "$RVlastName",
+            "phoneNumber": "$RVphoneNumber"
+        },
+        "localization": {
+            "country": "$RVcountry",
+            "region": "$RVregion",
+            "adress": "$RVadress"
+        }
+    }
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT.
+Type: string
+
+RVuserName:
+Definition: User name on the account.
+Type: string
+
+RVfirstName:
+Definition: First name of the user.
+Type: string
+
+RVlastName:
+Definition: Last name of the user.
+Type: string
+
+RVphoneNumber:
+Definition: Phone numebr of the user.
+Type: string
+
+RVcountry:
+Definition: Country of the user.
+Type: string
+
+RVregion:
+Definition: Region of the user.
+Type: string
+
+RVaddress:
+Definition: Adress of the user.
+Type: string
+```
+
 Example:
+```JSON
+{
+    "token": "cuteJWTHere",
+    "PersonalInformations": {
+        "userName": "Asuka Best Tsundere",
+        "customerInfos": {
+            "firstName": "Asuka",
+            "lastName": "Langley",
+            "phoneNumber": "777 999"
+        },
+        "localization": {
+            "country": "Earth",
+            "region": "Japan",
+            "adress": "Shinji's House"
+        }
+    }
+}
+```
+
+## Update Personal Informations Response
+
+Definition: Information relative à la tentative de mise à jour des informations personnelles d'un compte.
+
+Format:
+```JSON
+{
+  "updated": "$RVupdated"
+}
+```
+
+Description des Right Values:
+```
+RVupdated:
+Definition: status of the updated email
+Type: string
+```
+
 ```JSON
 {
   "updated": true
