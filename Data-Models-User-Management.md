@@ -11,8 +11,8 @@ Sur cette page vous trouverez les références pour **Data Models** suivant:
 - [Delete Account Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#delete-account-response)
 - [Update Email Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-email-request)
 - [Update Email Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-email-response)
-- [Update Personal Informations Request]()
-- [Update Personal Informations Response]()
+- [Update Personal Informations Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-personal-informations-request)
+- [Update Personal Informations Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-personal-informations-response)
 
 ## Register Request
 
