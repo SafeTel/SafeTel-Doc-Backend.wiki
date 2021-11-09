@@ -10,6 +10,8 @@
 
 [[GET Dev Ressources]]
 
+[[POST Dev Ressources]]
+
 # User Management
 
 [[Resume User Management]]
