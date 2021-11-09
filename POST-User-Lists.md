@@ -3,6 +3,7 @@
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [WhiteList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Lists#whitelist-a-number)
 - [BlackList a number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Lists#blacklist-a-number)
+- [Add History Call]()
 
 ## WhiteList a number
 
@@ -80,3 +81,32 @@ HTTP response example:
 References:
 - [Number Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-request)
 - [Number List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-list)
+
+
+
+## Add History Call
+
+Desciption: Rajouter dans la base de donné un appel à l'historique d'un utilisateur donné
+
+HTTP Request:
+```
+/user/history
+```
+
+Body:
+```
+Format: JSON
+Data Model: Add History Call Request
+Definition: An history Call.
+```
+
+HTTP response if successful:
+```
+Code: 200
+Format: JSON
+Data Model: Add History Call Response
+```
+
+References:
+- [Definition of History Call Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#add-history-call-request)
+- [Definition of  History Call Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#add-history-call-response)
