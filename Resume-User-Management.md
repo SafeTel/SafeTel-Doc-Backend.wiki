@@ -17,6 +17,7 @@ List des Data Model(s) pour User Management:
 List des requête POST pour User Lists:
 - [Register](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#register)
 - [Login](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#login)
+- [Update Email](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#update-email)
 
 ## [DELETE User Management](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/DELETE-User-Management)
 
