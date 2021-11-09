@@ -6,8 +6,8 @@ Sur cette page vous trouverez les références pour **Data Models** suivant:
 - [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
 - [Number List](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-list)
 - [Number Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#number-request)
-- [Add History Call Request]()
-- [Add History Call Response]()
+- [Add History Call Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#add-history-call-request)
+- [Add History Call Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#add-history-call-response)
 
 ## HistoryCall
 
