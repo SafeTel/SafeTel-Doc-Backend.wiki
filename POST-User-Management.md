@@ -4,7 +4,7 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Register](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#register)
 - [Login](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#login)
 - [Update Email](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#update-email)
-- [Update Personal Informations]()
+- [Update Personal Informations](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#update-personal-informations)
 
 ## Register
 
