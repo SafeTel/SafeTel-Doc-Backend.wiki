@@ -4,10 +4,10 @@ Data Models est une page pour expliquer le format de donnés reçu sur/par le se
 
 Sur cette page vous trouverez les références pour **Data Models** suivant:
 - [Health Check Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-Dev-Ressources#health-check-response)
-- [Claim API Key Request]()
-- [Claim API Key Response]()
-- [Register AdminDev Request]()
-- [Register AdminDev Response]()
+- [Claim API Key Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-Dev-Ressources#claim-api-key-request)
+- [Claim API Key Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-Dev-Ressources#claim-api-key-response)
+- [Register AdminDev Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-Dev-Ressources#register-admindev-request)
+- [Register AdminDev Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-Dev-Ressources#register-admindev-response)
 
 ## Health Check Response
 
