@@ -1,8 +1,8 @@
 # Resume of POST Dev Ressources
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Claim API Key]()
-- [Register AdminDev]()
+- [Claim API Key](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-Dev-Ressources#claim-api-key)
+- [Register AdminDev](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-Dev-Ressources#register-admindev)
 
 ## Claim API Key
 
