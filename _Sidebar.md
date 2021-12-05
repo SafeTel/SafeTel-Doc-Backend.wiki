@@ -36,7 +36,7 @@
 
 # Service
 
-[[Tellows]] - In development
+[[Tellows]]
 
 # Table Architecture
 
