@@ -2,9 +2,9 @@
 
 Sur cette page vous trouverez les références à propos des topics suivants.
 
-## [GET Tellows] (https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/)
-- [Get Tellows Request] ()
-- [Get Tellows Response] ()
+## [GET Tellows] (https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Get-Tellows)
+- [Get Tellows Request] (https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Get-Tellows#get-tellows-request)
+- [Get Tellows Response] (https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Get-Tellows#get-tellows-response)
 
 
 ## [Data Models User Management](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management)
