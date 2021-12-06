@@ -38,6 +38,10 @@
 
 [[Resume Tellows]]
 
+[[Data Models Tellows]]
+
+[[GET Tellows]]
+
 # Table Architecture
 
 [[Temporary: Tables User Lists]]
