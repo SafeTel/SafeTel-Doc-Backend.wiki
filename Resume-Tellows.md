@@ -9,4 +9,4 @@ Liste des Data Models pour Tellows:
 
 ## [GET Tellows](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-Tellows)
 Liste des requêtes GET pour tellows:
-- [Verify Number](https://github.co
+- [Verify Number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-Tellows#verify-number)
