@@ -34,7 +34,7 @@
 
 [[DELETE User Lists]]
 
-# Service
+# Services
 
 [[Resume Tellows]]
 
