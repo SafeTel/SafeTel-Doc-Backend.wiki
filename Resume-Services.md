@@ -1,4 +1,4 @@
-# Resume of Service
+# Resume of Services
 
 La section Dev Ressources est là pour toutes les routes du serveur destiné aux développeurs et non aux utilisateurs.
 
