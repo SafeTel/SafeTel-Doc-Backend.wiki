@@ -104,9 +104,9 @@ HTTP response if successful:
 ```
 Code: 200
 Format: JSON
-Data Model: Add History Call Response
+Type: List Object of HistoryCall
 ```
 
 References:
 - [Definition of History Call Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#add-history-call-request)
-- [Definition of  History Call Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#add-history-call-response)
+- [Definition of HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
