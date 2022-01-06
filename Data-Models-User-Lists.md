@@ -124,10 +124,10 @@ Definition: Ajout d'un appel à l'historique d'un utlisateur.
 Format:
 ```JSON
 {
-	"token": $RVtoken,
-    "HistoryCall": {
-        $RVHistoryCall
-    }
+    "token": "$RVtoken",
+    "number": "$RVnumber",
+    "origin": "$RVorigin",
+    "time": $RVtime
 }
 ```
 
@@ -137,39 +137,25 @@ RVtoken:
 Definition: JWT
 Type: string
 
-RVHistoryCall:
-DataModel: HistoryCall
+RVnumber:
+Definition: phone number
+Type: string
+
+RVorigin:
+Definition: origin of the call "IN" or "OUT"
+Type: string
+
+RVtime:
+Definition: timestamp of the call
+Type: string
 ```
 
 Example:
 ```JSON
 {
-	"token": "MikuNakanoIsMyWaifu",
-    "HistoryCall": {
-        "number": "456789",
-        "origin": "IN",
-        "time": 1245678904567
-    }
+    "token": "MikuNakanoIsMyWaifu",
+    "number": "456789",
+    "origin": "IN",
+    "time": 1245678904567
 }
-```
-
-References:
-- [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Lists#historycall)
-
-## Add History Call Response
-
-Definition: Résultat d'une tentative d'ajout d'un appel à l'historique d'un utilisateur donné.
-
-Format:
-```JSON
-{
-    "success": $RVsuccess,
-}
-```
-
-Description des Right Values:
-```
-RVsuccess:
-Definition: adding history call status
-Type: bool
 ```
