@@ -5,20 +5,20 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Health Check
 
+**WARNING**: Cette route requiert un token dev ou admin pour recevoir une réponse.
+
 Description: Renvoie la condition actuelle du serveur.
 
 HTTP Request pour réccuppérer la condition de stabilitée du serveur:
 ```
-/server/healthCheck?magicNumber="$RVmagicNumber"
+/server/healthCheck?token="$RVtoken"
 ```
 
 Query String:
 ```
-RVmagicNumber:
-Definition: magicNumber
-Type: int
-Required: true
-Value: 42
+RVtoken:
+Definition: JWT
+Type: string
 ```
 
 HTTP response if successful:
