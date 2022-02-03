@@ -18,6 +18,8 @@
 
 [[Data Models User Management]]
 
+[[GET User Management]]
+
 [[POST User Management]]
 
 [[DELETE User Management]]
