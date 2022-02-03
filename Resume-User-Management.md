@@ -15,6 +15,12 @@ List des Data Model(s) pour User Management:
 - [Update Personal Informations Request](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-personal-informations-request)
 - [Update Personal Informations Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models-User-Management#update-personal-informations-response)
 
+## [GET User Management](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Management)
+List des requête GET pour User Lists:
+- [Get Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Management#get-infos)
+- [Check Token](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Management#check-token)
+- [Reset Token](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Management#reset-token)
+
 ## [POST User Management](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management)
 List des requête POST pour User Lists:
 - [Register](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/POST-User-Management#register)
