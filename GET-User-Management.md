@@ -1,9 +1,9 @@
 # Resume of GET User Management
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Get Infos]()
-- [Check Token]()
-- [Reset TOken]()
+- [Get Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Management#get-infos)
+- [Check Token](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Management#check-token)
+- [Reset TOken](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/GET-User-Management#reset-token)
 
 ## Get Infos
 
