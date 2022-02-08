@@ -321,7 +321,7 @@ Format:
 ```JSON
 {
     "token": $RVtoken,
-    "PersonalInformations": {
+    "customerInfos": {
         "userName": "$RVuserName",
         "customerInfos": {
             "firstName": "$RVfirstName",
