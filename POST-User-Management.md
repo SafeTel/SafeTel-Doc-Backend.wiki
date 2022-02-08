@@ -91,9 +91,9 @@ References:
 
 Description: Change les informations personnelles relatives à un compte.
 
-HTTP Request route pour Register:
+HTTP Request route pour changer les infos personelles:
 ```
-/user/updatePersonalInformations
+/user/changePersonalInfos
 ```
 
 Body:
