@@ -322,17 +322,14 @@ Format:
 {
     "token": $RVtoken,
     "customerInfos": {
-        "userName": "$RVuserName",
-        "customerInfos": {
-            "firstName": "$RVfirstName",
-            "lastName": "$RVlastName",
-            "phoneNumber": "$RVphoneNumber"
-        },
-        "localization": {
-            "country": "$RVcountry",
-            "region": "$RVregion",
-            "adress": "$RVadress"
-        }
+        "firstName": "$RVfirstName",
+        "lastName": "$RVlastName",
+        "phoneNumber": "$RVphoneNumber"
+    },
+    "localization": {
+        "country": "$RVcountry",
+        "region": "$RVregion",
+        "adress": "$RVadress"
     }
 }
 ```
@@ -376,18 +373,16 @@ Example:
 ```JSON
 {
     "token": "cuteJWTHere",
-    "PersonalInformations": {
-        "userName": "Asuka Best Tsundere",
-        "customerInfos": {
-            "firstName": "Asuka",
-            "lastName": "Langley",
-            "phoneNumber": "777 999"
-        },
-        "localization": {
-            "country": "Earth",
-            "region": "Japan",
-            "adress": "Shinji's House"
-        }
+    "userName": "Asuka Best Tsundere",
+    "customerInfos": {
+        "firstName": "Asuka",
+        "lastName": "Langley",
+        "phoneNumber": "777 999"
+    },
+    "localization": {
+        "country": "Earth",
+        "region": "Japan",
+        "adress": "Shinji's House"
     }
 }
 ```
