@@ -1,0 +1,62 @@
+# Data Models: Account
+
+Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
+
+Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
+- [Delete Account Protocol]()
+
+---
+
+## Delete Account Protocol
+
+### DeleteAccountProtocol.Request
+
+Format:
+```JSON
+{
+	"token": "$RVtoken",
+    "username": "$RVusername"
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT
+Type: string
+
+RVusername:
+Definition: Username of the account
+Type: string
+```
+
+Example:
+```JSON
+{
+    "token": "place a jwt here",
+	"username": "MikuNakano"
+}
+```
+
+### DeleteAccountProtocol.Response
+
+Format:
+```JSON
+{
+ 	"deleted": $RVdeleted
+}
+```
+
+Description des Right Values:
+```
+RVdeleted:
+Definition: Status of deletion
+Type: boolean
+```
+
+Example:
+```JSON
+{
+ 	"deleted": true
+}
+```
