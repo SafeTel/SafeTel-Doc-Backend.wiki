@@ -10,25 +10,21 @@
 
 [[Resume: Account]]
 
-[[Data Models: Account]]
-
 [[Endpoints: Account]]
 
+[[Data Models: Account]]
 
 ## Account.Infos: Infos
 
 [[Resume: Account.Infos]]
 
-[[Data Models: Account.Infos]]
-
 [[Endpoints: Account.Infos]]
 
+[[Data Models: Account.Infos]]
 
 ## Account.Infos: Lists
 
 [[Resume: Account.Lists]]
-
-[[Data Models: Account.Lists]]
 
 [[Endpoints: Blacklist]]
 
@@ -38,52 +34,52 @@
 
 [[Endpoints: History]]
 
+[[Data Models: Account.Lists]]
+
 ---
 # Authentification
 
 [[Resume: Authentification]]
 
-[[Data Models: Authentification]]
-
 [[Endpoints: Authentification]]
+
+[[Data Models: Authentification]]
 
 
 ## Authentification: Token
 
 [[Resume: Authentification.Token]]
 
-[[Data Models: Authentification.Token]]
-
 [[Endpoints: Authentification.Token]]
+
+[[Data Models: Authentification.Token]]
 
 ---
 # Engine
 
 [[Resume: Engine]]
 
-[[Data Models: Engine]]
-
 [[Endpoints: Engine]]
 
+[[Data Models: Engine]]
 
 ---
 # InternalDev
 
 [[Resume: InternalDev]]
 
-[[Data Models: InternalDev]]
-
 [[Endpoints: InternalDev]]
+
+[[Data Models: InternalDev]]
 
 
 ## InternalDev: Account
 
 [[Resume: InternalDev.Account]]
 
-[[Data Models: InternalDev.Account]]
-
 [[Endpoints: InternalDev.Account]]
 
+[[Data Models: InternalDev.Account]]
 
 ---
 ---
