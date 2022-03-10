@@ -1,0 +1,30 @@
+# Endpoints: Account
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Delete Account]()
+
+---
+
+## Delete Account
+
+Description: Supprime le compte de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+DELETE: /account/delete
+```
+
+Body:
+```
+Format: JSON
+Data Model: DeleteAccountProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: DeleteAccountProtocol.Response
+```
+
+Reference:
+- [Data Models: Delete Account Protocol]()
