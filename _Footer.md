@@ -1,3 +1,3 @@
----
+Pour toutes questions merci de contacter un développeur Backend.
 
-TODO: fill footer
+Merci de faire remonter les erreurs de documentation ou les erreurs de Magi.
