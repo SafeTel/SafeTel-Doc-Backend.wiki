@@ -14,7 +14,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 Format:
 ```JSON
 {
-	"token": "$RVtoken",
+    "token": "$RVtoken",
     "username": "$RVusername"
 }
 ```
@@ -34,7 +34,7 @@ Example:
 ```JSON
 {
     "token": "place a jwt here",
-	"username": "MikuNakano"
+    "username": "MikuNakano"
 }
 ```
 
@@ -43,7 +43,7 @@ Example:
 Format:
 ```JSON
 {
- 	"deleted": $RVdeleted
+    "deleted": $RVdeleted
 }
 ```
 
@@ -57,6 +57,6 @@ Type: boolean
 Example:
 ```JSON
 {
- 	"deleted": true
+    "deleted": true
 }
 ```
