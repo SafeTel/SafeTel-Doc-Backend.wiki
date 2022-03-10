@@ -1,3 +1,45 @@
+
+# NEW SERVER
+
+[[Intro]]
+
+[[Archives]]
+
+
+# Account
+
+[[Resume: Account]]
+
+[[Data Models: Account]]
+
+[[Endpoints: Account]]
+
+
+## Account.Infos: Infos
+
+[[Resume: Account.Infos]]
+
+[[Data Models: Account.Infos]]
+
+[[Endpoints: Account.Infos]]
+
+
+## Account.Infos: Lists
+
+[[Resume: Account.Lists]]
+
+[[Data Models: Account.Lists]]
+
+[[Endpoints: Blacklist]]
+
+[[Endpoints: Whitelist]]
+
+[[Endpoints: Greylist]]
+
+[[Endpoints: History]]
+
+# OLD SERVER
+
 # Intro
 
 [[Home]]
@@ -49,6 +91,3 @@
 # Table Architecture
 
 [[Temporary: Tables User Lists]]
-
-# NEW SERVER
-
