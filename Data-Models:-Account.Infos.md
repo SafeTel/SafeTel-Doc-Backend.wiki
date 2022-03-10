@@ -7,9 +7,9 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ---
 
-## Delete Account Protocol
+## Delete Account Protocol:
 
-### DeleteAccountProtocol.Request
+### - DeleteAccountProtocol.Request
 
 Format:
 ```JSON
