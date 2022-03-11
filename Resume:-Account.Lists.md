@@ -7,31 +7,31 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ---
 ## Endpoints
 
-### [Endpoints: Blacklist:]()
-- [Get Blacklist]()
-- [Add to Blacklist]()
-- [Delete from Blacklist]()
+### [Endpoints: Blacklist:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Blacklist)
+- [Get Blacklist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Blacklist#get-blacklist)
+- [Add to Blacklist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Blacklist#add-to-blacklist)
+- [Delete from Blacklist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Blacklist#delete-from-blacklist)
 
-### [Endpoints: Whitelist:]()
-- [Get Whitelist]()
-- [Add to Whitelist]()
-- [Delete from Whitelist]()
+### [Endpoints: Whitelist:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Whitelist)
+- [Get Whitelist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Whitelist#get-whitelist)
+- [Add to Whitelist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Whitelist#add-to-whitelist)
+- [Delete from Whitelist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Whitelist#delete-from-whitelist)
 
-### [Endpoints: Greylist :]()
-- [Get Greylist]()
+### [Endpoints: Greylist :](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Greylist)
+- [Get Greylist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Greylist#get-greylist)
 
-### [Endpoints: History:]()
-- [Get History]()
-- [Add to History]()
-- [Delete from History]()
+### [Endpoints: History:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-History)
+- [Get History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-History#get-history)
+- [Add to History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-History#add-to-history)
+- [Delete from History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-History#delete-from-history)
 
 ---
 ## Data Models
 
-### [Data Models: Lists:]()
-- [List Protocol]()
-- [Greylist Protocol]()
-- [History]()
-- [Histoy Get Protocol]()
-- [History Addition Protocol]()
-- [History Deletion Protocol]()
+### [Data Models: Lists:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists)
+- [List Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#list-protocol)
+- [Greylist Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#greylist-protocol)
+- [History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history)
+- [Histoy Get Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-get-protocol)
+- [History Addition Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-addition-protocol)
+- [History Deletion Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-deletion-protocol)
