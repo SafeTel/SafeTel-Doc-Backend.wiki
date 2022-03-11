@@ -7,9 +7,9 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ---
 ## Endpoints
 
-### [Endpoints: InternalDev.Account:]()
-- [Claim API Key]()
-- [Register]()
+### [Endpoints: InternalDev.Account:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-InternalDev.Account)
+- [Claim API Key](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-InternalDev.Account#claim-api-key)
+- [Register](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-InternalDev.Account#register)
 
 ---
 ## Data Models
