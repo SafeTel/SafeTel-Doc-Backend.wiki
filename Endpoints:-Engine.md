@@ -28,4 +28,4 @@ Data Model: TellowsProtocol.Response
 ```
 
 Reference:
-- [Data Models: Tellows Protocol]()
+- [Data Models: Tellows Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#tellows-protocol)
