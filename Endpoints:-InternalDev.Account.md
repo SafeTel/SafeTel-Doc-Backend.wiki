@@ -31,7 +31,7 @@ Data Model: ClaimAPIKeyProtocol.Response
 ```
 
 Reference:
-- [Data Models: ClaimAPIKeyProtocol]()
+- [Data Models: ClaimAPIKeyProtocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-InternalDev.Account#claim-api-key-protocol)
 
 ---
 
@@ -57,4 +57,4 @@ Data Model: RegisterProtocol.Response
 ```
 
 Reference:
-- [Data Models: RegisterProtocol]()
+- [Data Models: RegisterProtocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-InternalDev.Account#register-protocol)
