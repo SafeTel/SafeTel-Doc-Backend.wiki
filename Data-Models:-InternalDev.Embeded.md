@@ -1,33 +1,55 @@
+# Data Models: Embeded
 
-# Endpoints: InternalDev.Embeded
+Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
-Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Update Avaibality]()
+Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
+- [Update Avaibality Protocol]()
 
 ---
+## Update Avaibality Protocol
 
-## Update Avaibality
+### UpdateAvaibalityProtocol.Request
 
-Description: Définie si une mise à jour du boitier est disponible
-
-**WARNING:** This route is currently a placeholder returning a static result.
-
-HTTP Endpoint:
-```
-POST: /internaldev/embeded/update
-```
-
-Body:
-```
-Format: JSON
-Data Model: UpdateAvaibalityProtocol.Request
+Format:
+```JSON
+{
+	"version": $RVversion
+}
 ```
 
-HTTP response if successful:
+Description des Right Values:
 ```
-Format: JSON
-Data Model: UpdateAvaibalityProtocol.Response
+RVversion:
+Definition: Version
+Type: float
 ```
 
-Reference:
-- [Data Models: UpdateAvaibalityProtocol]()
+Example:
+```JSON
+{
+	"version": 1.0
+}
+```
+
+### UpdateAvaibalityProtocol.Response
+
+Format:
+```JSON
+{
+	"update": $RVupdate
+}
+```
+
+Description des Right Values:
+```
+RVupdate:
+Definition: Define if the embeded needs a update
+Type: boolean
+```
+
+Example:
+```JSON
+{
+	"update": true
+}
+```
