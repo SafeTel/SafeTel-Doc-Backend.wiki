@@ -1,7 +1,7 @@
 # Endpoints: Account
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Delete Account]()
+- [Delete Account](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Account#delete-account)
 
 ---
 
