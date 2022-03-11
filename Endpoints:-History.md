@@ -30,7 +30,7 @@ Data Model: HistoryGetProtocol.Response
 ```
 
 Reference:
-- [Data Model: HistoryGetProtocol.Response]()
+- [Data Model: HistoryGetProtocol.Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-get-protocol)
 
 ---
 
@@ -56,8 +56,8 @@ Data Model: HistoryGetProtocol.Response
 ```
 
 Reference:
-- [Data Model: History Addition]()
-- [Data Model: HistoryGetProtocol.Response]()
+- [Data Model: History Addition](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-addition-protocol)
+- [Data Model: HistoryGetProtocol.Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-get-protocol)
 
 ---
 
@@ -83,5 +83,5 @@ Data Model: HistoryGetProtocol.Response
 ```
 
 Reference:
-- [Data Model: History Deletion Protocol]()
-- [Data Model: HistoryGetProtocol.Response]()
+- [Data Model: History Deletion Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-deletion-protocol)
+- [Data Model: HistoryGetProtocol.Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-get-protocol)
