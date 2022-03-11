@@ -7,14 +7,14 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ---
 ## Endpoints
 
-### [Endpoints: Account:]()
-- [Delete Account]()
+### [Endpoints: Account:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Account)
+- [Delete Account](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Account#delete-account)
 
 ---
 ## Data Models
 
-### [Data Models: Account:]()
-- [Delete Account Protocol]()
+### [Data Models: Account:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account)
+- [Delete Account Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account#delete-account-protocol)
 
 ---
 ## Sous domaines:
