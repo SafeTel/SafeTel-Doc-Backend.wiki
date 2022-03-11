@@ -57,7 +57,8 @@ Help :
 ## Hash
 
 Permet de hasher un password en sha3 512 bytes.
-Utile dans le cas de l'ajout d'un model dans le dossier /datas/<NEW_MODEL>/Profile.json
+Utile dans le cas de l'ajout d'un model dans le dossier:
+- /datas/<NEW_MODEL>/Profile.json
 
 Format:
 ```
@@ -92,7 +93,9 @@ Les valeurs sont affiché dans le format suivant:
 $KEY value: $DISPONIBILITY value: $VALUE
 ```
 
-L'input change en fonction d'une variable correcte ou incorrecte.
+L'input change en fonction d'une variable:
+- correcte
+- incorrecte.
 
 Dans le cas d'une valeur **correcte**:
 ```
