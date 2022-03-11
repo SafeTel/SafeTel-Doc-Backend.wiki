@@ -1,9 +1,9 @@
 # Endpoints: Account.Lists.Whitelist
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Get Whitelist]()
-- [Add to Whitelist]()
-- [Delete from Whitelist]()
+- [Get Whitelist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Whitelist#get-whitelist)
+- [Add to Whitelist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Whitelist#add-to-whitelist)
+- [Delete from Whitelist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Whitelist#delete-from-whitelist)
 
 ---
 
