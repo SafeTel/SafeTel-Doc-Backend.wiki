@@ -1,30 +1,85 @@
-# Endpoints: Account
+# Endpoints: Account.Info
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Delete Account]()
+- [Get Infos]()
+- [Update Email]()
+- [Update Infos]()
 
 ---
 
-## Delete Account
+## Get Infos
 
-Description: Supprime le compte de l'utilisateur authentifié
+Description: Réccupère les informations de l'utilisateur authentifié
 
 HTTP Endpoint:
 ```
-DELETE: /account/delete
+GET: /account/infos/get-infos
 ```
 
-Body:
+Query:
 ```
-Format: JSON
-Data Model: DeleteAccountProtocol.Request
+Token:
+Name: token
+Example: /account/infos/getInfos?token=
 ```
 
 HTTP response if successful:
 ```
 Format: JSON
-Data Model: DeleteAccountProtocol.Response
+Data Model: GetInfosProtocol.Response
 ```
 
 Reference:
-- [Data Models: Delete Account Protocol]()
+- [Data Models: Get Infos Protocol]()
+
+---
+
+## Update Email
+
+Description: Modifier l'email de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+PATCH: /account/infos/update-email
+```
+
+Body:
+```
+Format: JSON
+Data Model: UpdateEmailProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: UpdateEmailProtocol.Response
+```
+
+Reference:
+- [Data Models: Update Email Protocol]()
+
+---
+
+## Update Infos
+
+Description: Modifier les informations de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+PATCH: /account/infos/update-infos
+```
+
+Body:
+```
+Format: JSON
+Data Model: UpdateInfosProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: UpdateInfosProtocol.Response
+```
+
+Reference:
+- [Data Models: Update Infos Protocol]()
