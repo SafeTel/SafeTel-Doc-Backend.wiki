@@ -150,4 +150,4 @@
 ---
 
 # TOOLS
-[Tools](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume-Wille)
+[Tools](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume-Tools)
