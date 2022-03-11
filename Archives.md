@@ -4,4 +4,4 @@ La documentation de Magi (ce repository) est sauvegardé tous les débuts de spr
 
 Cette sauvegarde est également accompagné d'un document faisant état des Breaking Changes.
 
-[Voilà où pouvez retrouver ces documents.](https://github.com/SafeTel/SafeTel-Doc-Backend-Archives)
+[Voilà où vous pouvez retrouver ces documents.](https://github.com/SafeTel/SafeTel-Doc-Backend-Archives)
