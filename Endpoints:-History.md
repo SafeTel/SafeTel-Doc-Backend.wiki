@@ -1,9 +1,9 @@
 # Endpoints: Account.Lists.History
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Get History]()
-- [Add to History]()
-- [Delete from History]()
+- [Get History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-History#get-history)
+- [Add to History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-History#add-to-history)
+- [Delete from History](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-History#delete-from-history)
 
 ---
 
