@@ -19,7 +19,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 Format:
 ```JSON
 {
-	"token": "$RVtoken",
+    "token": "$RVtoken",
     "number": "$RVnumber"
 }
 ```
@@ -39,7 +39,7 @@ Example:
 ```JSON
 {
     "token": "place a jwt here",
-	"username": "00 00 00 00 00"
+    "username": "00 00 00 00 00"
 }
 ```
 
@@ -48,12 +48,12 @@ Example:
 Format:
 ```JSON
 {
-	"Blacklist": $RVBlacklist
+    "Blacklist": $RVBlacklist
 }
 ```
 ```JSON
 {
-	"Whitelist": $RVWhitelist
+    "Whitelist": $RVWhitelist
 }
 ```
 
@@ -71,7 +71,7 @@ Type: List<string>
 Example:
 ```JSON
 {
-	"Blacklist": [
+    "Blacklist": [
         "00 00 00 10 00",
         "10 00 00 00 10",
         "00 10 11 00 10"
@@ -96,8 +96,8 @@ Example:
 Format:
 ```JSON
 {
-	"Blacklist": $RVBlacklist,
-	"Whitelist": $RVWhitelist
+    "Blacklist": $RVBlacklist,
+    "Whitelist": $RVWhitelist
 }
 ```
 
@@ -115,12 +115,12 @@ Type: List<string>
 Example:
 ```JSON
 {
-	"Blacklist": [
+    "Blacklist": [
         "00 00 00 10 00",
         "10 00 00 00 10",
         "00 10 11 00 10"
     ],
-	"Whitelist": [
+    "Whitelist": [
         "00 10 10 11 00",
         "10 00 11 01 01",
         "11 10 01 00 10"
@@ -177,7 +177,7 @@ Example:
 Format:
 ```JSON
 {
-	"History": $RVHistory
+    "History": $RVHistory
 }
 ```
 
@@ -191,20 +191,19 @@ Type: List<HistoryCall>
 Example:
 ```JSON
 {
-	"History": [{
-            "number": "00 00 00 00 00",
-            "status": "Blocked",
-            "time": 23456
-		}, {
-            "number": "00 00 00 00 00",
-            "status": "Blocked",
-            "time": 345678
-		}, {
-            "number": "00 00 00 00 00",
-            "status": "Blocked",
-            "time": 567823
-		}
-	]
+    "History": [{
+        "number": "00 00 00 00 00",
+        "status": "Blocked",
+        "time": 23456
+    }, {
+        "number": "00 00 00 00 00",
+        "status": "Blocked",
+        "time": 345678
+    }, {
+        "number": "00 00 00 00 00",
+        "status": "Blocked",
+        "time": 567823
+    }]
 }
 ```
 
@@ -216,8 +215,8 @@ Example:
 Format:
 ```JSON
 {
-	"token": "$RVtoken",
-	"HistoryCall": $RVHistoryCall
+    "token": "$RVtoken",
+    "HistoryCall": $RVHistoryCall
 }
 ```
 
@@ -252,9 +251,9 @@ Example:
 Format:
 ```JSON
 {
-	"token": "$RVtoken",
-	"number": "$RVnumber",
-	"time": $RVtime
+    "token": "$RVtoken",
+    "number": "$RVnumber",
+    "time": $RVtime
 }
 ```
 
@@ -277,7 +276,7 @@ Example:
 ```JSON
 {
     "token": "place a JWT here",
-	"number": "00 00 00 00 00",
-	"time": 345678
+    "number": "00 00 00 00 00",
+    "time": 345678
 }
 ```
