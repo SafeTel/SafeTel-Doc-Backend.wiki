@@ -28,4 +28,4 @@ Data Model: GreylistProtocol.Response
 ```
 
 Reference:
-- [Data Models: Greylist Protocol]()
+- [Data Models: Greylist Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#greylist-protocol)
