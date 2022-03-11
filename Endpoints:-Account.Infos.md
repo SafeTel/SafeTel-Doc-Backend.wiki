@@ -30,7 +30,7 @@ Data Model: GetInfosProtocol.Response
 ```
 
 Reference:
-- [Data Models: Get Infos Protocol]()
+- [Data Models: Get Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Infos#get-infos-protocol)
 
 ---
 
@@ -56,7 +56,7 @@ Data Model: UpdateEmailProtocol.Response
 ```
 
 Reference:
-- [Data Models: Update Email Protocol]()
+- [Data Models: Update Email Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Infos#update-email-protocol)
 
 ---
 
@@ -82,4 +82,4 @@ Data Model: UpdateInfosProtocol.Response
 ```
 
 Reference:
-- [Data Models: Update Infos Protocol]()
+- [Data Models: Update Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Infos#update-infos-protocol)
