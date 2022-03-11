@@ -1,7 +1,7 @@
 # Endpoints: Account.Lists.Greylist
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Get Greylist]()
+- [Get Greylist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Greylist#get-greylist)
 
 ---
 
