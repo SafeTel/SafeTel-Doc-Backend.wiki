@@ -5,3 +5,4 @@ API Routes:
 - [User Management](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume-User-Management)
 - [User Lists](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume-User-Lists)
 - [Services](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume-Services)
+- [Tools](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume-Tools)
