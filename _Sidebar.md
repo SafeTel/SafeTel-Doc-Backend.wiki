@@ -86,9 +86,9 @@
 
 [[Resume: InternalDev.Embeded]]
 
-[[Data Models: InternalDev.Embeded]]
-
 [[Endpoints: InternalDev.Embeded]]
+
+[[Data Models: InternalDev.Embeded]]
 
 ---
 ---
