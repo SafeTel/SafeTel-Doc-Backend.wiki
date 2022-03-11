@@ -44,6 +44,12 @@ Format:
 Output
 
 ```
+Help :
+./<binary_name> <command>
+<binary_name>: the name of the binary
+<command>: show <data> | upload <data> | hash <password> | help
+<data>: The name of a user defined inside the model folder. You can find the available models by doing: ls ./data
+<password>: Password to hash
 ```
 
 
