@@ -31,4 +31,4 @@ Data Model: HealthCheck.Response
 ```
 
 Reference:
-- [Data Models: Healtch Check Protocol]()
+- [Data Models: Healtch Check Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-InternalDev#health-check-protocol)
