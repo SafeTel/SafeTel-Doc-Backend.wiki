@@ -1,0 +1,85 @@
+# Endpoints: Account.Lists.Whitelist
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Get Whitelist]()
+- [Add to Whitelist]()
+- [Delete from Whitelist]()
+
+---
+
+## Get Whitelist
+
+Description: Réccupère la Whitelist de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+GET: /account/lists/whitelist
+```
+
+Query:
+```
+Token:
+Name: token
+Example: /account/lists/Whitelist?token=
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: ListProtocol.Response
+```
+
+Reference:
+- [Data Models: List Protocol]()
+
+---
+
+## Add to Whitelist
+
+Description: Rajoute un numéro à la Whitelist de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+POST: /account/lists/whitelist
+```
+
+Body:
+```
+Format: JSON
+Data Model: ListProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: ListProtocol.Response
+```
+
+Reference:
+- [Data Models: List Protocol]()
+
+---
+
+## Delete from Whitelist
+
+Description: Enlève un numéro à la Whitelist de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+DELETE: /account/lists/whitelist
+```
+
+Body:
+```
+Format: JSON
+Data Model: ListProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: ListProtocol.Response
+```
+
+Reference:
+- [Data Models: List Protocol]()
