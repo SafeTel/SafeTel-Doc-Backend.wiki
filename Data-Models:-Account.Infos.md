@@ -1,21 +1,165 @@
-# Data Models: Account
+# Data Models: Account.Infos
 
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
-- [Delete Account Protocol]()
+- [Get Infos Protocol]()
+- [Update Email Protocol]()
+- [Update Infos Protocol]()
 
 ---
 
-## Delete Account Protocol:
+## Get Infos Protocol
 
-### - DeleteAccountProtocol.Request
+### GetInfosProtocol.Response
+
+Format:
+```JSON
+{
+	"email": "$RVemail",
+	"username": "$RVusername",
+	"CustomerInfos": {
+		"firstName": "$RVfirstName",
+		"lastName": "$RVlastName",
+		"phoneNumber": "$RVphoneNumber"
+	},
+	"Localization": {
+		"country": "$RVcountry",
+		"region": "$RVregion",
+		"address": "$RVaddress"
+	}
+}
+```
+
+Description des Right Values:
+```
+RVemail:
+Definition: Email linked to the account.
+Type: string
+
+RVusername:
+Definition: User name on the account.
+Type: string
+
+RVfirstName:
+Definition: First name of the user.
+Type: string
+
+RVlastName:
+Definition: Last name of the user.
+Type: string
+
+RVphoneNumber:
+Definition: Phone numebr of the user.
+Type: string
+
+RVcountry:
+Definition: Country of the user.
+Type: string
+
+RVregion:
+Definition: Region of the user.
+Type: string
+
+RVaddress:
+Definition: Adress of the user.
+Type: string
+```
+
+Example:
+```JSON
+{
+	"email": "asukathebest@bbbb.cccc",
+	"username": "Megumin",
+	"CustomerInfos": {
+		"firstName": "Megumin",
+		"lastName": "Konosuba",
+		"phoneNumber": "0100000000"
+	},
+	"Localization": {
+		"country": "Terra",
+		"region": "4568",
+		"address": "2 view Useless Aqua"
+	}
+}
+```
+
+---
+
+## Update Email Protocol
+
+### UpdateEmailProtocol.Request
+
+Format:
+```JSON
+{
+	"token": "$RVtoken",
+    "email": "$RVemail"
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT
+Type: string
+
+RVemail:
+Definition: New email
+Type: string
+```
+
+Example:
+```JSON
+{
+    "token": "place a jwt here",
+	"email": "asuka@the.best",
+}
+```
+
+### UpdateEmailProtocol.Response
+
+Format:
+```JSON
+{
+	"updated": $RVupdated
+}
+```
+
+Description des Right Values:
+```
+RVupdated:
+Definition: Status of updation
+Type: boolean
+```
+
+Example:
+```JSON
+{
+	"updated": false
+}
+```
+
+---
+
+## Update Infos Protocol
+
+### UpdateInfosProtocol.Request
 
 Format:
 ```JSON
 {
     "token": "$RVtoken",
-    "username": "$RVusername"
+    "CustomerInfos": {
+        "firstName": "$RVfirstName",
+        "lastName": "$RVlastName",
+        "phoneNumber": "$RVphoneNumber"
+    },
+    "Localization": {
+        "country": "$RVcountry",
+        "region": "$RVregion",
+        "address": "$RVadress"
+    }
 }
 ```
 
@@ -26,37 +170,70 @@ Definition: JWT
 Type: string
 
 RVusername:
-Definition: Username of the account
+Definition: User name on the account.
+Type: string
+
+RVfirstName:
+Definition: First name of the user.
+Type: string
+
+RVlastName:
+Definition: Last name of the user.
+Type: string
+
+RVphoneNumber:
+Definition: Phone numebr of the user.
+Type: string
+
+RVcountry:
+Definition: Country of the user.
+Type: string
+
+RVregion:
+Definition: Region of the user.
+Type: string
+
+RVaddress:
+Definition: Adress of the user.
 Type: string
 ```
 
 Example:
 ```JSON
 {
-    "token": "place a jwt here",
-    "username": "MikuNakano"
+    "token": "place a JWT here",
+    "CustomerInfos": {
+        "firstName": "Asuka",
+        "lastName": "Langley",
+        "phoneNumber": "00 00 00 00 00"
+    },
+    "Localization": {
+        "country": "USA",
+        "region": "California",
+        "address": "39"
+    }
 }
 ```
 
-### DeleteAccountProtocol.Response
+### UpdateInfosProtocol.Response
 
 Format:
 ```JSON
 {
-    "deleted": $RVdeleted
+	"updated": $RVupdated
 }
 ```
 
 Description des Right Values:
 ```
-RVdeleted:
-Definition: Status of deletion
+RVupdated:
+Definition: Status of updation
 Type: boolean
 ```
 
 Example:
 ```JSON
 {
-    "deleted": true
+	"updated": false
 }
 ```
