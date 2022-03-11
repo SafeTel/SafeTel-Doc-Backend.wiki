@@ -29,7 +29,7 @@ Data Model: TokenCheckProtocol.Response
 ```
 
 Reference:
-- [Data Models: Token Check Protocol]()
+- [Data Models: Token Check Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Authentification.Token#token-check-protocol)
 
 ---
 
@@ -56,4 +56,4 @@ Data Model: TokenResetProtocol.Response
 ```
 
 Reference:
-- [Data Models: Token Rset Protocol]()
+- [Data Models: Token Rset Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Authentification.Token#token-reset-protocol)
