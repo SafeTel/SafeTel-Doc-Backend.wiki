@@ -1,0 +1,87 @@
+# Endpoints: Account.Lists.History
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Get History]()
+- [Add to History]()
+- [Delete from History]()
+
+---
+
+## Get History
+
+Description: Réccupère l'History de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+GET: /account/lists/history
+```
+
+Query:
+```
+Token:
+Name: token
+Example: /account/lists/History?token=
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: HistoryGetProtocol.Response
+```
+
+Reference:
+- [Data Model: HistoryGetProtocol.Response]()
+
+---
+
+## Add to History
+
+Description: Rajoute un numéro à l'History de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+POST: /account/lists/history
+```
+
+Body:
+```
+Format: JSON
+Data Model: HistoryAdditionProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: HistoryGetProtocol.Response
+```
+
+Reference:
+- [Data Model: History Addition]()
+- [Data Model: HistoryGetProtocol.Response]()
+
+---
+
+## Delete from History
+
+Description: Enlève un numéro à l'History de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+DELETE: /account/lists/history
+```
+
+Body:
+```
+Format: JSON
+Data Model: HistoryDeletionProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: HistoryGetProtocol.Response
+```
+
+Reference:
+- [Data Model: History Deletion Protocol]()
+- [Data Model: HistoryGetProtocol.Response]()
