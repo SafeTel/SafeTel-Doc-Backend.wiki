@@ -1,9 +1,9 @@
 # Endpoints: Account.Info
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Get Infos]()
-- [Update Email]()
-- [Update Infos]()
+- [Get Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Account.Infos#get-infos)
+- [Update Email](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Account.Infos#update-email)
+- [Update Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Account.Infos#update-infos)
 
 ---
 
