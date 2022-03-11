@@ -1,9 +1,9 @@
 # Endpoints: Account.Lists.Blacklist
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Get Blacklist]()
-- [Add to Blacklist]()
-- [Delete from Blacklist]()
+- [Get Blacklist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Blacklist#get-blacklist)
+- [Add to Blacklist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Blacklist#add-to-blacklist)
+- [Delete from Blacklist](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Blacklist#delete-from-blacklist)
 
 ---
 
