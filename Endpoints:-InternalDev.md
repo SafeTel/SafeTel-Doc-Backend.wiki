@@ -2,7 +2,7 @@
 # Endpoints: Engine
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Health Check]()
+- [Health Check](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-InternalDev#health-check)
 
 ---
 
