@@ -14,7 +14,7 @@
 
 [[Data Models: Account]]
 
-## Account.Infos: Infos
+## Account.Infos
 
 [[Resume: Account.Infos]]
 
@@ -22,7 +22,7 @@
 
 [[Data Models: Account.Infos]]
 
-## Account.Infos: Lists
+## Account.Lists
 
 [[Resume: Account.Lists]]
 
