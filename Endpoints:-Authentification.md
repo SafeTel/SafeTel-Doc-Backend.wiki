@@ -28,7 +28,7 @@ Data Model: RegisterProtocol.Response
 ```
 
 Reference:
-- [Data Models: Register Protocol]()
+- [Data Models: Register Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Authentification#register-protocol)
 
 ---
 
@@ -54,4 +54,4 @@ Data Model: LoginProtocol.Response
 ```
 
 Reference:
-- [Data Models: Login Protocol]()
+- [Data Models: Login Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Authentification#login-protocol)
