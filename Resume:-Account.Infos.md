@@ -1,4 +1,4 @@
-# Resume of Account
+# Resume of Account.Infos
 
 La section Account est là pour les endpoints du serveur destiné aux comptes.
 
