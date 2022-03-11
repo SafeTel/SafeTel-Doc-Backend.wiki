@@ -2,8 +2,8 @@
 # Endpoints: InternalDev.Account
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Claim API Key]()
-- [Register]()
+- [Claim API Key](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-InternalDev.Account#claim-api-key)
+- [Register](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-InternalDev.Account#register)
 
 ---
 
