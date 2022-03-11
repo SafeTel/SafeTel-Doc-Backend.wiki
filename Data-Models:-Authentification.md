@@ -3,8 +3,8 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
-- [Register Protocol]()
-- [Login Protocol]()
+- [Register Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Authentification#register-protocol)
+- [Login Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Authentification#login-protocol)
 
 ---
 
