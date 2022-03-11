@@ -3,8 +3,8 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
-- [Claim API Key Protocol]()
-- [Register Protocol]()
+- [Claim API Key Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-InternalDev.Account#claim-api-key-protocol)
+- [Register Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-InternalDev.Account#register-protocol)
 
 ---
 ## Claim API Key Protocol
