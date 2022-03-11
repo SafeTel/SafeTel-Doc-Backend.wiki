@@ -82,4 +82,4 @@ Data Model: ListProtocol.Response
 ```
 
 Reference:
-- [Data Models: List Protocol]()
+- [Data Models: List Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#list-protocol)
