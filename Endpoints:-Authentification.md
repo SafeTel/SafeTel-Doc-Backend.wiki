@@ -1,8 +1,8 @@
 # Endpoints: Authentification
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Register]()
-- [Login]()
+- [Register](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Authentification#register)
+- [Login](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Authentification#login)
 
 ---
 
