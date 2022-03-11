@@ -14,6 +14,6 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ---
 ## Data Models
 
-### [Data Models: InternalDev.Account:]()
-- [Claim API Key Protocol]()
-- [Register Protocol]()
+### [Data Models: InternalDev.Account:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-InternalDev.Account)
+- [Claim API Key Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-InternalDev.Account#claim-api-key-protocol)
+- [Register Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-InternalDev.Account#register-protocol)
