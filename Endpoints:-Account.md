@@ -27,4 +27,4 @@ Data Model: DeleteAccountProtocol.Response
 ```
 
 Reference:
-- [Data Models: Delete Account Protocol]()
+- [Data Models: Delete Account Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account#delete-account-protocol)
