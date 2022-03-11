@@ -18,5 +18,5 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 
 ---
 ## Sous domaines:
-- [InternalDev.Account]()
-- [InternalDev.Embeded]()
+- [InternalDev.Account](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-InternalDev.Account)
+- [InternalDev.Embeded](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-InternalDev.Embeded)
