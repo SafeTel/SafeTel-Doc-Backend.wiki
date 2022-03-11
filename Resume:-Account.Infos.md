@@ -1,22 +1,21 @@
 # Resume of Account.Infos
 
-La section Account est là pour les endpoints du serveur destiné aux comptes.
+La section Account.Infos est là pour les endpoints du serveur destiné aux informations lié aux comptes.
 
 Sur cette page vous trouverez les références à propos des topics suivants:
 
 ---
 ## Endpoints
 
-### [Endpoints: Account:]()
-- [Delete Account]()
+### [Endpoints: Account.Infos:]()
+- [Get Infos]()
+- [Update Email]()
+- [Update Infos]()
 
 ---
 ## Data Models
 
-### [Data Models: Account:]()
-- [Delete Account Protocol]()
-
----
-## Sous domaines:
-- [Account.Info]()
-- [Account.Lists]()
+### [Data Models: Account.Infos:]()
+- [Get Infos Protocol]()
+- [Update Email Protocol]()
+- [Update Infos Protocol]()
