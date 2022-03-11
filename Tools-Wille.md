@@ -57,8 +57,13 @@ Help :
 ## Hash
 
 Permet de hasher un password en sha3 512 bytes.
-Utile dans le cas de l'ajout d'un model dans le dossier:
-- /datas/<NEW_MODEL>/Profile.json
+Cette commande est utilisé dans le cas d'un ajout d'un model dans le dossier:
+- /datas/
+
+Il est important d'insérer ces données dans les fichiers de configuration du model:
+- Profile.json: valeur hashé
+- Show.json: valeur non hashé
+
 
 Format:
 ```
