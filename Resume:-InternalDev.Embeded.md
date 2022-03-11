@@ -7,11 +7,11 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ---
 ## Endpoints
 
-### [Endpoints: InternalDev.Embeded:]()
-- [Update Avaibality]()
+### [Endpoints: InternalDev.Embeded:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-InternalDev.Embeded)
+- [Update Avaibality](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-InternalDev.Embeded#update-avaibality)
 
 ---
 ## Data Models
 
-### [Data Models: InternalDev.Embeded:]()
-- [Update Avaibality Protocol]()
+### [Data Models: InternalDev.Embeded:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-InternalDev.Embeded)
+- [Update Avaibality Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-InternalDev.Embeded#update-avaibality-protocol)
