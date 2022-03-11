@@ -1,8 +1,8 @@
 # Endpoints: Authentification
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Check Token]()
-- [Reset Token]()
+- [Check Token](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Authentification.Token#check-token)
+- [Reset Token](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Authentification.Token#reset-token)
 
 ---
 
