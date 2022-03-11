@@ -1,0 +1,60 @@
+
+# Endpoints: InternalDev.Account
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Claim API Key]()
+- [Register]()
+
+---
+
+## Claim API Key
+
+Description: Effectue une demande de clé API
+
+**/!\ WARNING /!\:** Une seule API key est disponible par IP et contributeur.
+
+HTTP Endpoint:
+```
+POST: /internaldev/account/claimApiKey
+```
+
+Body:
+```
+Format: JSON
+Data Model: ClaimAPIKeyProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: ClaimAPIKeyProtocol.Response
+```
+
+Reference:
+- [Data Models: ClaimAPIKeyProtocol]()
+
+---
+
+## Register
+
+Description: Crée un utilisateur Admin ou Dev
+
+HTTP Endpoint:
+```
+POST: /internaldev/account/register
+```
+
+Body:
+```
+Format: JSON
+Data Model: RegisterProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: RegisterProtocol.Response
+```
+
+Reference:
+- [Data Models: RegisterProtocol]()
