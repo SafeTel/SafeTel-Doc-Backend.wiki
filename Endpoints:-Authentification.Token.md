@@ -12,7 +12,7 @@ Description: Défini la validité d'un token
 
 HTTP Endpoint:
 ```
-GET: /auth/check-token
+GET: /auth/token/check-token
 ```
 
 Query:
@@ -39,7 +39,7 @@ Description: Obtenir un nouveau JWT
 
 HTTP Endpoint:
 ```
-POST: /auth/reset-token
+POST: /auth/token/reset-token
 ```
 
 Query:
