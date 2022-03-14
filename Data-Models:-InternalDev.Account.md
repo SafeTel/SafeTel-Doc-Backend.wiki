@@ -81,7 +81,17 @@ Format:
 	"Registration": {
 		"username": "$RVusername",
 		"email": "$RVemail",
-		"password": "$RVpassword"
+		"password": "$RVpassword",
+                "CustomerInfos": {
+                    "firstName": "$RVfirstName",
+                    "lastName": "$RVlastName",
+                    "phoneNumber": "$RVphoneNumber"
+               },
+               "Localization": {
+                    "country": "$RVcountry",
+                    "region": "$RVregion",
+                    "address": "$RVaddress"
+               }
 	}
 }
 ```
@@ -123,7 +133,17 @@ Example:
 	"Registration": {
 		"username": "DevDoc",
 		"email": "dev@doc.safetel",
-		"password": "pwd"
+		"password": "pwd",
+                "CustomerInfos": {
+                    "firstName": "Megumin",
+                    "lastName": "Konosuba",
+                    "phoneNumber": "0100000000"
+               },
+               "Localization": {
+                    "country": "Terra",
+                    "region": "4568",
+                    "address": "2 view Useless Aqua"
+               }
 	}
 }
 ```
