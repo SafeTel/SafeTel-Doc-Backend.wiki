@@ -6,8 +6,8 @@ Sur cette page vous trouverez les références à propos des topics suivants.
 
 ---
 ## [Wille:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Tools-Wille)
-- [Usage](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#how-to-launch-wille)
-- [Help](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#help)
+- [Compile](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#compile)
+- [Usage](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#usage)
 - [Hash](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#hash)
 - [Show](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#show)
 - [Upload](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#upload)
