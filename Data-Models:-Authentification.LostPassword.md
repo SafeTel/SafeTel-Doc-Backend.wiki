@@ -1,0 +1,110 @@
+# DataModels: Authentification.LostPassword
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Reset Password Protocol]()
+- [Update Lost Password Protocol]()
+
+
+## Reset Password Protocol
+
+### ResetPasswordProtocol.Request
+
+Format:
+```JSON
+{
+    "email": "$RVemail"
+}
+```
+
+Description des Right Values:
+```
+RVemail:
+Definition: Email linked to the account.
+Type: string
+```
+
+Example:
+```JSON
+{
+    "email": "safetel@doc.com"
+}
+```
+
+### ResetPasswordProtocol.Response
+
+Format:
+```JSON
+{
+    "mailsent": "$RVmailsent"
+}
+```
+
+Description des Right Values:
+```
+RVmailsent:
+Definition: Status of the mail
+Type: string
+```
+
+Example:
+```JSON
+{
+    "mailsent": true
+}
+```
+
+---
+
+## Update Lost Password Protocol
+
+### UpdateLostPassword.Request
+
+Format:
+```JSON
+{
+	"token": "$RVtoken",
+	"password": "$RVpassword"
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT, from the Rset Password uri
+Type: string
+
+RVpassword:
+Definition: New password
+Type: string
+```
+
+Example:
+```JSON
+{
+	"token": "place jwt here",
+	"password": "$newpassword"
+}
+```
+
+### UpdateLostPassword.Response
+
+Format:
+```JSON
+{
+	"passwordupdated": $RVpasswordupdated
+}
+```
+
+Description des Right Values:
+```
+RVpasswordupdated:
+Definition: Status of the password
+Type: string
+```
+
+Example:
+```JSON
+{
+	"passwordupdated": true
+}
+```
