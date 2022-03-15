@@ -57,7 +57,7 @@ Data Model: UpdatePasswordProtocol.Response
 ```
 
 Reference:
-- [Data Models: Update Password Protocol]()
+- [Data Models: Update Password Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Infos#update-password-protocol)
 
 ---
 ## Update Email
