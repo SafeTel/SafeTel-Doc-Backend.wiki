@@ -21,4 +21,4 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ---
 ## Sous domaines:
 - [Authentification.Token](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-Authentification.Token)
-
+- [Authentification.LostPassword](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume:-Authentification.LostPassword)
