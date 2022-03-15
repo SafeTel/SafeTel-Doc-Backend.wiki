@@ -5,6 +5,9 @@
 
 [[Archives]]
 
+## TOOLS
+[Wille](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume-Tools)
+
 ---
 # Account
 
@@ -146,8 +149,3 @@
 # Table Architecture
 
 [[Temporary: Tables User Lists]]
-
----
-
-# TOOLS
-[Tools](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume-Tools)
