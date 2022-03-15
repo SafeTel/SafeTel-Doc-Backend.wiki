@@ -2,7 +2,7 @@
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Reset Password](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Authentification.LostPassword#reset-password)
-- [Update Lost Password]()
+- [Update Lost Password](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Authentification.LostPassword#update-lost-password)
 
 ---
 ## Reset Password
@@ -27,7 +27,7 @@ Data Model: ResetPasswordProtocol.Response
 ```
 
 Reference:
-- [Data Models: Reset Password Protocol]()
+- [Data Models: Reset Password Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Authentification.LostPassword#reset-password-protocol)
 
 ---
 ## Update Lost Password
@@ -54,4 +54,4 @@ Data Model: UpdateLostPasswordProtocol.Response
 ```
 
 Reference:
-- [Data Models: Update Lost Password Protocol]()
+- [Data Models: Update Lost Password Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Authentification.LostPassword#update-lost-password-protocol)
