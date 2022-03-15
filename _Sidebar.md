@@ -62,11 +62,11 @@
 
 ## Authentification: Lost Password
 
-[[Resume: Authentification.Token]]
+[[Resume: Authentification.LostPassword]]
 
-[[Endpoints: Authentification.Token]]
+[[Endpoints: Authentification.LostPassword]]
 
-[[Data Models: Authentification.Token]]
+[[Data Models: Authentification.LostPassword]]
 
 ---
 # Engine
