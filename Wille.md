@@ -4,7 +4,7 @@ Wille est un outil de commande permettant de déployer facilement de la donnée 
 
 Sur cette page vous trouverez les références pour **Wille** suivante:
 - [Compile](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#compile)
-- [Usage](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#help)
+- [Usage](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#usage)
 - [Hash](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#hash)
 - [Show](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#show)
 - [Upload](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#upload)
