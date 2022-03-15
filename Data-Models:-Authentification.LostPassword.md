@@ -1,8 +1,8 @@
 # DataModels: Authentification.LostPassword
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Reset Password Protocol]()
-- [Update Lost Password Protocol]()
+- [Reset Password Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Authentification.LostPassword#reset-password-protocol)
+- [Update Lost Password Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Authentification.LostPassword#update-lost-password-protocol)
 
 
 ## Reset Password Protocol
