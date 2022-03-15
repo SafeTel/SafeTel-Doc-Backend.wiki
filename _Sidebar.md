@@ -11,8 +11,6 @@
 
 [[WILLE]]
 
-[[exemple]]
-
 ---
 # Account
 
