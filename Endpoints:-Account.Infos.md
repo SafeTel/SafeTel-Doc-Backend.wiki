@@ -82,7 +82,7 @@ Data Model: UpdateEmailProtocol.Response
 ```
 
 Reference:
-- [Data Models: Update Email Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Infos#update-email-protocol)
+- [Data Models: Update Email Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Account.Infos#update-password-protocol)
 
 ---
 
