@@ -4,7 +4,7 @@ Data Models est une page pour expliquer le format de donnés reçu sur/par le se
 
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 - [Get Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Account.Infos#get-infos-protocol)
-- [Update Password Protocol]()
+- [Update Password Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Account.Infos#update-password-protocol)
 - [Update Email Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Account.Infos#update-email-protocol)
 - [Update Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Account.Infos#update-infos-protocol)
 
