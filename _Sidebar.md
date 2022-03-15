@@ -6,7 +6,10 @@
 [[Archives]]
 
 ## TOOLS
-[Wille](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume-Tools)
+
+[[Resume: Tools]]
+
+[[Wille]]
 
 ---
 # Account
