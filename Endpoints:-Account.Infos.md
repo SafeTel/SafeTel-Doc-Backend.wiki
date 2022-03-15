@@ -34,6 +34,31 @@ Reference:
 
 ---
 
+## Update Password
+
+Description: Modifier le mot de passe de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+PATCH: /account/infos/update-password
+```
+
+Body:
+```
+Format: JSON
+Data Model: UpdatePasswordProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: UpdatePasswordProtocol.Response
+```
+
+Reference:
+- [Data Models: Update Password Protocol]()
+
+---
 ## Update Email
 
 Description: Modifier l'email de l'utilisateur authentifié
