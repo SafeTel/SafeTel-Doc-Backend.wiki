@@ -4,6 +4,7 @@ Data Models est une page pour expliquer le format de donnés reçu sur/par le se
 
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 - [Get Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Account.Infos#get-infos-protocol)
+- [Update Password Protocol]()
 - [Update Email Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Account.Infos#update-email-protocol)
 - [Update Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Account.Infos#update-infos-protocol)
 
@@ -81,6 +82,67 @@ Example:
 		"region": "4568",
 		"address": "2 view Useless Aqua"
 	}
+}
+```
+
+---
+## Update Password Protocol
+
+### UpdateEPasswordProtocol.Request
+
+Format:
+```JSON
+{
+	"token": "$RVtoken",
+    "oldpassword": "$RVoldpassword",
+    "newpassword": "$RVnewpassword"
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT
+Type: string
+
+RVoldpassword:
+Definition: Old password
+Type: string
+
+RVnewpassword:
+Definition: New password
+Type: string
+```
+
+Example:
+```JSON
+{
+	"token": "place jwt here",
+	"oldpassword": "pwddoc",
+	"newpassword": "newdocpwd"
+}
+```
+
+### UpdateEmailProtocol.Response
+
+Format:
+```JSON
+{
+	"updated": $RVupdated
+}
+```
+
+Description des Right Values:
+```
+RVupdated:
+Definition: Status of updation
+Type: boolean
+```
+
+Example:
+```JSON
+{
+	"updated": false
 }
 ```
 
