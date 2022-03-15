@@ -2,6 +2,7 @@
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Get Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Account.Infos#get-infos)
+- [Update Password]()
 - [Update Email](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Account.Infos#update-email)
 - [Update Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Account.Infos#update-infos)
 
