@@ -164,7 +164,7 @@ You can add custom user to upload by Wille following a specific architecture
 ### Models Architecture
 
 The folder of the models, name **data**, follow a specific format as followed:
-```sh
+```
 ./data/
   |
    - $ModelName
