@@ -157,3 +157,5 @@ Error:  Data already exist inside the server
 
 ---
 ## Custom
+
+You can add custom user to upload by Wille following a specific architecture
