@@ -39,7 +39,7 @@ Description: Obtenir un nouveau JWT
 
 HTTP Endpoint:
 ```
-POST: /auth/token/reset-token
+GET: /auth/token/reset-token
 ```
 
 Query:
