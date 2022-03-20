@@ -154,3 +154,6 @@ Dans le cas d'une donnée **incorrecte** car déjà posté sur le serveur, l'out
 Error:  Data already exist inside the server
 ```
 
+
+---
+## Custom
