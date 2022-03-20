@@ -163,7 +163,7 @@ You can add custom user to upload by Wille following a specific architecture
 
 ### Models Architecture
 
-The folder of the models, name **data**, follow a specific format as followed:
+The folder of the models, name **data**, with a specific format as followed:
 ```
 ./data/
   |
@@ -180,11 +180,67 @@ The folder of the models, name **data**, follow a specific format as followed:
 
 Each file implement a specific architecture:
 
-#### Profile.json File
 #### Show.json File
+
+```json
+{
+    "infos": "This is the show json file for $ModelName",
+    "password": $Password
+}
+```
+
+#### Profile.json File
+```json
+{
+    "email": $Email,
+    "userName": $Username,
+    "password": $HashedPassword,
+    "customerInfos": $CustomerInfos,
+    "localization": $Localization,
+    "guid": $GUID,
+    "role": $Role
+}
+```
+
+
 #### Lists/ Folder
+
+The Lists folder contain the files of the model that need to be upload:
+```
+ ./data/Lists/
+         |
+          - Blacklist.json
+          - History.json
+          - Whitelist.json
+```
+
 ##### Blacklist.json File
+
+```json
+{
+    "guid": $GUID,
+    "PhoneNumbers": $PhoneNumberArray
+}
+```
+
+
 ##### History.json File
+
+```json
+{
+    "guid": $GUID,
+    "History": $CallObjectArray
+}
+```
+
+
 ##### Whitelist.json File
+
+```json
+{
+    "guid": $GUID,
+    "PhoneNumbers": $PhoneNumberArray
+}
+```
 
 
