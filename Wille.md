@@ -9,6 +9,7 @@ Sur cette page vous trouverez les références pour **Wille** suivante:
 - [Show](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#show)
 - [Upload](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#upload)
 - [Custom](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#custom)
+  - [Model Architecture](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#architecture-models)
 
 ---
 ## Compile
