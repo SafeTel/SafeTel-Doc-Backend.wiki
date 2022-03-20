@@ -35,7 +35,7 @@ Example:
 Format:
 ```JSON
 {
-    "mailsent": "$RVmailsent"
+    "mailsent": $RVmailsent
 }
 ```
 
@@ -43,7 +43,7 @@ Description des Right Values:
 ```
 RVmailsent:
 Definition: Status of the mail
-Type: string
+Type: bool
 ```
 
 Example:
@@ -99,7 +99,7 @@ Description des Right Values:
 ```
 RVpasswordupdated:
 Definition: Status of the password
-Type: string
+Type: bool
 ```
 
 Example:
