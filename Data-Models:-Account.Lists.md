@@ -39,7 +39,7 @@ Example:
 ```JSON
 {
     "token": "place a jwt here",
-    "username": "00 00 00 00 00"
+    "number": "00 00 00 00 00"
 }
 ```
 
