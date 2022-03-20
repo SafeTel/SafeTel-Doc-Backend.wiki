@@ -52,7 +52,7 @@ Description des Right Values:
 ```
 RVapiKey:
 Definition: API Key
-Type: boolean
+Type: string
 
 RVmessage:
 Definition: Message
