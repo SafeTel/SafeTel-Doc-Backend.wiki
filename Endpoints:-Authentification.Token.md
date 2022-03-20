@@ -19,7 +19,7 @@ Query:
 ```
 Token:
 Name: token
-Example: /auth/check-token?token=
+Example: /auth/token/check-token?token=
 ```
 
 HTTP response if successful:
@@ -46,7 +46,7 @@ Query:
 ```
 Token:
 Name: token
-Example: /auth/reset-token?token=
+Example: /auth/token/reset-token?token=
 ```
 
 HTTP response if successful:
