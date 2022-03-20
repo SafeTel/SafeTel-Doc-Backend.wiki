@@ -9,7 +9,7 @@ Sur cette page vous trouverez les références pour **Wille** suivante:
 - [Show](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#show)
 - [Upload](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#upload)
 - [Custom](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#custom)
-  - [Model Architecture](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#architecture-models)
+  - [Model Architecture](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#models-architecture)
 
 ---
 ## Compile
@@ -160,3 +160,6 @@ Error:  Data already exist inside the server
 ## Custom
 
 You can add custom user to upload by Wille following a specific architecture
+
+### Models Architecture
+
