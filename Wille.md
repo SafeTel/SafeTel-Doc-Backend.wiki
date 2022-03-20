@@ -178,3 +178,13 @@ The folder of the models, name **data**, follow a specific format as followed:
            - Whitelist.json
 ```
 
+Each file implement a specific architecture:
+
+#### Profile.json File
+#### Show.json File
+#### Lists/ Folder
+##### Blacklist.json File
+##### History.json File
+##### Whitelist.json File
+
+
