@@ -8,6 +8,7 @@ Sur cette page vous trouverez les références pour **Wille** suivante:
 - [Hash](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#hash)
 - [Show](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#show)
 - [Upload](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#upload)
+- [Custom](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#custom)
 
 ---
 ## Compile
