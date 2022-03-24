@@ -1,0 +1,102 @@
+# Data Models: Embedded
+
+Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
+
+Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
+- [Login Box Protocol]()
+- [Box Infos Protocol]()
+
+---
+## Login Box Protocol
+
+### LoginBoxProtocol.Request
+
+Format:
+```JSON
+{
+    "boxid": "$RVboxid"
+}
+```
+
+Description des Right Values:
+```
+RVboxid:
+Definition: Box ID
+Type: string
+```
+
+Example:
+```JSON
+{
+    "boxid": "11acbe5c-docexample-f3a114ca8812"
+}
+```
+
+### LoginBoxProtocol.Response
+
+Format:
+```JSON
+{
+	"token": "$RVtoken"
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT
+Type: boolean
+```
+
+Example:
+```JSON
+{
+	"token": "oh god look it's a token"
+}
+```
+
+---
+## Box Infos Protocol
+
+### BoxInfosProtocol.Response
+
+Format:
+```JSON
+{
+	"Boxes": [
+        {
+			"boxid": "$RVboxid",
+			"activity": $RVactivity,
+			"severity": "$RVseverity"
+        }
+    ]
+}
+```
+
+Description des Right Values:
+```
+RVboxid:
+Definition: Box ID
+Type: string
+
+RVactivity:
+Definition: Activity Status
+Type: boolean
+
+RVboxid:
+Definition: Severity Mode
+Type: string
+```
+
+Example:
+```JSON
+{
+	"Boxes": [
+		{
+			"boxid": "11acbe5c-79d6-4117-b64f-f3a114ca8812",
+			"activity": true,
+			"severity": "Normal"
+		}
+	]
+}
+```
