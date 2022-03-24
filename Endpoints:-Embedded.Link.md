@@ -26,4 +26,4 @@ Data Model: ClaimBox.Response
 ```
 
 Reference:
-- [Data Models: Claim Box Protocol]()
+- [Data Models: Claim Box Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded.Link#claum-box-protocol)
