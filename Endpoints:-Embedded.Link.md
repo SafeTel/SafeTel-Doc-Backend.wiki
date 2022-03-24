@@ -1,0 +1,29 @@
+# Endpoints: Embedded.Link
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Claim Box]()
+
+---
+## Claim Box
+
+Description: Permets à un utilisateur de réclamé une box
+
+HTTP Endpoint:
+```
+POST: /embedded/link/claim-box
+```
+
+Body:
+```
+Format: JSON
+Data Model: ClaimBox.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: ClaimBox.Response
+```
+
+Reference:
+- [Data Models: Claim Box Protocol]()
