@@ -12,25 +12,19 @@
 [[WILLE]]
 
 ---
-# Account
-
 # [[Resume: Account]]
 
 [[Endpoints: Account]]
 
 [[Data Models: Account]]
 
-## Account.Infos
-
-[[Resume: Account.Infos]]
+## [[Resume: Account.Infos]]
 
 [[Endpoints: Account.Infos]]
 
 [[Data Models: Account.Infos]]
 
-## Account.Lists
-
-[[Resume: Account.Lists]]
+## [[Resume: Account.Lists]]
 
 [[Endpoints: Blacklist]]
 
@@ -43,62 +37,48 @@
 [[Data Models: Account.Lists]]
 
 ---
-# Authentification
-
-[[Resume: Authentification]]
+# [[Resume: Authentification]]
 
 [[Endpoints: Authentification]]
 
 [[Data Models: Authentification]]
 
 
-## Authentification: Token
-
-[[Resume: Authentification.Token]]
+## [[Resume: Authentification.Token]]
 
 [[Endpoints: Authentification.Token]]
 
 [[Data Models: Authentification.Token]]
 
-## Authentification: Lost Password
-
-[[Resume: Authentification.LostPassword]]
+## [[Resume: Authentification.LostPassword]]
 
 [[Endpoints: Authentification.LostPassword]]
 
 [[Data Models: Authentification.LostPassword]]
 
 ---
-# Engine
-
-[[Resume: Engine]]
+# [[Resume: Engine]]
 
 [[Endpoints: Engine]]
 
 [[Data Models: Engine]]
 
 ---
-# InternalDev
-
-[[Resume: InternalDev]]
+# [[Resume: InternalDev]]
 
 [[Endpoints: InternalDev]]
 
 [[Data Models: InternalDev]]
 
 
-## InternalDev: Account
-
-[[Resume: InternalDev.Account]]
+## [[Resume: InternalDev.Account]]
 
 [[Endpoints: InternalDev.Account]]
 
 [[Data Models: InternalDev.Account]]
 
 
-## InternalDev: Embeded
-
-[[Resume: InternalDev.Embeded]]
+## [[Resume: InternalDev.Embeded]]
 
 [[Endpoints: InternalDev.Embeded]]
 
