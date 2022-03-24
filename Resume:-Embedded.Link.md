@@ -13,5 +13,5 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ---
 ## Data Models
 
-### [Data Models: Embedded.Link:]()
-- [Claim Box Protocol]()
+### [Data Models: Embedded.Link:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Embedded.Link)
+- [Claim Box Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded.Link#claum-box-protocol)
