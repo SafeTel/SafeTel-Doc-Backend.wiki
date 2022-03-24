@@ -1,7 +1,7 @@
 # Endpoints: Embedded.Link
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Claim Box]()
+- [Claim Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Embedded.Link#claim-box)
 
 ---
 ## Claim Box
