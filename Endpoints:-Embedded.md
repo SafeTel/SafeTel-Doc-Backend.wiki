@@ -3,6 +3,7 @@
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Box Infos]()
 - [Login Box]()
+- [Update]()
 
 ---
 ## Box Infos
@@ -56,11 +57,11 @@ Reference:
 - [Data Models: Login Box Protocol]()
 
 ---
-## Login Box
+## Update
 
-Description: Permets à une Box d'obtenir un token d'authentification
+Description: Permets de savoir si une mise à jour OTA est disponible pour l'embarqué
 
-**WARNING:** This endpoint is a place holder, so there is no Model
+**WARNING:** This endpoint is a placeholder, so there is no Model
 
 HTTP Endpoint:
 ```
