@@ -7,8 +7,8 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ---
 ## Endpoints
 
-### [Endpoints: Embedded.Link:]()
-- [Claim Box]()
+### [Endpoints: Embedded.Link:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Embedded.Link)
+- [Claim Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Embedded.Link#claim-box)
 
 ---
 ## Data Models
