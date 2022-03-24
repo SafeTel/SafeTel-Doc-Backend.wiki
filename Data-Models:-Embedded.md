@@ -63,11 +63,11 @@ Example:
 Format:
 ```JSON
 {
-	"Boxes": [
+    "Boxes": [
         {
-			"boxid": "$RVboxid",
-			"activity": $RVactivity,
-			"severity": "$RVseverity"
+	    "boxid": "$RVboxid",
+	    "activity": $RVactivity,
+	    "severity": "$RVseverity"
         }
     ]
 }
@@ -91,12 +91,12 @@ Type: string
 Example:
 ```JSON
 {
-	"Boxes": [
-		{
-			"boxid": "11acbe5c-79d6-4117-b64f-f3a114ca8812",
-			"activity": true,
-			"severity": "Normal"
-		}
-	]
+    "Boxes": [
+	{
+	    "boxid": "11acbe5c-79d6-4117-b64f-f3a114ca8812",
+	    "activity": true,
+	    "severity": "Normal"
+	}
+    ]
 }
 ```
