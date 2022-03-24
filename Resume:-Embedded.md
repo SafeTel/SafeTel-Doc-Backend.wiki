@@ -7,10 +7,10 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ---
 ## Endpoints
 
-### [Endpoints: Embedded:]()
-- [Login Box]()
-- [Box Infos]()
-- [Update]()
+### [Endpoints: Embedded:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Embedded)
+- [Box Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#box-infos)
+- [Login Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#login-box)
+- [Update](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update)
 
 ---
 ## Data Models
