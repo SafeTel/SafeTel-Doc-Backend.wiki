@@ -18,7 +18,6 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ### [Data Models: Embedded:]()
 - [Login Box Protocol]()
 - [Box Infos Protocol]()
-- [Update Protocol]()
 
 ---
 ## Sous domaines:
