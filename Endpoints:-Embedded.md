@@ -1,9 +1,9 @@
 # Endpoints: Embedded
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Box Infos]()
-- [Login Box]()
-- [Update]()
+- [Box Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#box-infos)
+- [Login Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#login-box)
+- [Update](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update)
 
 ---
 ## Box Infos
