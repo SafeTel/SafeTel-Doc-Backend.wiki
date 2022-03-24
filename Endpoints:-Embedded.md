@@ -1,0 +1,78 @@
+# Endpoints: Embedded
+
+Sur cette page vous trouverez la documentation pour les requêtes suivantes:
+- [Box Infos]()
+- [Login Box]()
+
+---
+## Box Infos
+
+Description: Permets d'obtenir les informations de Box pour un utilisateur
+
+HTTP Endpoint:
+```
+GET: /embedded/box-infos
+```
+
+Query:
+```
+Token:
+Name: token
+Example: /embedded/box-infos?token=
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: BoxInfos.Response
+```
+
+Reference:
+- [Data Models: Box Infos Protocol]()
+
+---
+## Login Box
+
+Description: Permets à une Box d'obtenir un token d'authentification
+
+HTTP Endpoint:
+```
+POST: /embedded/login-box
+```
+
+Body:
+```
+Format: JSON
+Data Model: LoginBoxProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: LoginBoxProtocol.Response
+```
+
+Reference:
+- [Data Models: Login Box Protocol]()
+
+---
+## Login Box
+
+Description: Permets à une Box d'obtenir un token d'authentification
+
+**WARNING:** This endpoint is a place holder, so there is no Model
+
+HTTP Endpoint:
+```
+POST: /embedded/update
+```
+
+Body:
+```
+Format: JSON
+```
+
+HTTP response if successful:
+```
+Format: JSON
+```
