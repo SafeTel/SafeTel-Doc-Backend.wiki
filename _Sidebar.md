@@ -64,6 +64,13 @@
 [[Data Models: Engine]]
 
 ---
+# [[Resume: Embedded]]
+
+[[Endpoints: Embedded]]
+
+[[Data Models: Embedded]]
+
+---
 # [[Resume: InternalDev]]
 
 [[Endpoints: InternalDev]]
