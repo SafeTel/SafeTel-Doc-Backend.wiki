@@ -329,7 +329,7 @@ The Lists folder contain the files of the model that need to be upload:
 ```
 
 Description des Right Values:
-```JSON
+```
 RVguid:
 Definition: Guid of the User.
 Type: string
@@ -362,7 +362,7 @@ Example:
 ```
 
 Description des Right Values:
-```JSON
+```
 RVguid:
 Definition: Guid of the User.
 Type: string
@@ -404,7 +404,7 @@ Example:
 ```
 
 Description des Right Values:
-```JSON
+```
 RVguid:
 Definition: Guid of the User.
 Type: string
