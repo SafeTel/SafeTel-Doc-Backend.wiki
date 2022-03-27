@@ -185,7 +185,7 @@ Each file implement a specific architecture:
 ```JSON
 {
     "infos": "This is the show json file for $RVmodelName",
-    "password": $RVpassword
+    "password": "$RVpassword"
 }
 ```
 
@@ -212,9 +212,9 @@ Example:
 #### Profile.json File
 ```JSON
 {
-    "email": $RVemail,
-    "userName": $RVusername,
-    "password": $RVhashedPassword,
+    "email": "$RVemail",
+    "userName": "$RVusername",
+    "password": "$RVhashedPassword",
     "customerInfos": {
         "firstName": "$RVfirstName",
         "lastName": "$RVlastName",
@@ -228,8 +228,8 @@ Example:
     "Administrative": {
         "passwordlost": $RVpasswordlost
     },
-    "guid": $RVguid,
-    "role": $RVrole
+    "guid": "$RVguid",
+    "role": "$RVrole"
 }
 ```
 
@@ -323,18 +323,18 @@ The Lists folder contain the files of the model that need to be upload:
 
 ```JSON
 {
-    "guid": $RVGUID,
-    "PhoneNumbers": $RVPhoneNumberArray
+    "guid": "$RVguid",
+    "PhoneNumbers": "$RVphoneNumberArray"
 }
 ```
 
 Description des Right Values:
 ```JSON
-RVGUID:
+RVguid:
 Definition: Guid of the User
 Type: string
 
-RVPhoneNumberArray:
+RVphoneNumberArray:
 Definition: Blacklisted Phone number list of the authenticated user
 Type: List<string>
 ```
@@ -356,18 +356,18 @@ Example:
 
 ```JSON
 {
-    "guid": $RVGUID,
-    "History": $RVHistoryArray
+    "guid": "$RVguid",
+    "History": "$RVhistoryArray"
 }
 ```
 
 Description des Right Values:
 ```JSON
-RVGUID:
+RVguid:
 Definition: Guid of the User
 Type: string
 
-RVHistoryArray:
+RVhistoryArray:
 Definition: Histor of calls of the authenticated user
 Type: List<HistoryCall>
 ```
@@ -398,18 +398,18 @@ Example:
 
 ```json
 {
-    "guid": $GUID,
-    "PhoneNumbers": $PhoneNumberArray
+    "guid": $RVguid,
+    "PhoneNumbers": $RVphoneNumberArray
 }
 ```
 
 Description des Right Values:
 ```JSON
-RVGUID:
+RVguid:
 Definition: Guid of the User
 Type: string
 
-RVPhoneNumberArray:
+RVphoneNumberArray:
 Definition: Whitelisted Phone number list of the authenticated user
 Type: List<string>
 ```
