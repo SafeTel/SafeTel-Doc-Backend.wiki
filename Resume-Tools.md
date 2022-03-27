@@ -6,7 +6,7 @@ Sur cette page vous trouverez les références à propos des topics suivants.
 
 ## [Wille](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille)
 Liste des fonctionnalités de Wille:
-- [Help](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#help)
+- [Usage](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#usage)
 - [Hash](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#hash)
 - [Show](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#show)
 - [Upload](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#upload)
