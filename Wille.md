@@ -182,24 +182,80 @@ Each file implement a specific architecture:
 
 #### Show.json File
 
-```json
+```JSON
 {
-    "infos": "This is the show json file for $ModelName",
-    "password": $Password
+    "infos": "This is the show json file for $RVModelName",
+    "password": $RVPassword
+}
+```
+
+Description des Right Values:
+
+```
+RVPassword:
+Definition: Password for the user authentification
+Type: string
+
+RVModelName:
+Definition: The name of a model folder
+Type: string
+```
+
+Example:
+```JSON
+{
+    "infos": "This is the show json file for Amane",
+    "password": "password"
 }
 ```
 
 #### Profile.json File
-```json
+```JSON
 {
-    "email": $Email,
-    "userName": $Username,
-    "password": $HashedPassword,
-    "customerInfos": $CustomerInfos,
-    "localization": $Localization,
-    "guid": $GUID,
-    "role": $Role
+    "email": $RVEmail,
+    "userName": $RVUsername,
+    "password": $RVHashedPassword,
+    "customerInfos": $RVCustomerInfos,
+    "localization": $RVLocalization,
+    "Administrative": $RVAdministrative,
+    "guid": $RVGUID,
+    "role": $RVRole
 }
+```
+
+Description des Right Values:
+```
+RVEmail:
+Definition: 
+Type: string
+
+RVUsername:
+Definition: 
+Type: string
+
+RVHashedPassword:
+Definition: 
+Type: string
+
+RVCustomerInfos:
+Definition: 
+Type: 
+
+RVLocalization:
+Definition: 
+Type: 
+
+RVAdministrative:
+Definition: 
+Type: 
+
+RVGUID:
+Definition: Guid of the User
+Type: string
+
+RVRole:
+Definition: 
+Type: string
 ```
 
 
@@ -216,20 +272,75 @@ The Lists folder contain the files of the model that need to be upload:
 
 ##### Blacklist.json File
 
-```json
+```JSON
 {
-    "guid": $GUID,
-    "PhoneNumbers": $PhoneNumberArray
+    "guid": $RVGUID,
+    "PhoneNumbers": $RVPhoneNumberArray
+}
+```
+
+Description des Right Values:
+```JSON
+RVGUID:
+Definition: Guid of the User
+Type: string
+
+RVPhoneNumberArray:
+Definition: Blacklisted Phone number list of the authenticated user
+Type: List<string>
+```
+
+Example:
+```JSON
+{
+    "guid": "02f022e0-d02e-4322-a0b2-02c54322e322"
+    "PhoneNumbers": [
+        "00 00 00 10 00",
+        "10 00 00 00 10",
+        "00 10 11 00 10"
+    ]
 }
 ```
 
 
 ##### History.json File
 
-```json
+```JSON
 {
-    "guid": $GUID,
-    "History": $CallObjectArray
+    "guid": $RVGUID,
+    "History": $RVHistoryArray
+}
+```
+
+Description des Right Values:
+```JSON
+RVGUID:
+Definition: Guid of the User
+Type: string
+
+RVHistoryArray:
+Definition: Histor of calls of the authenticated user
+Type: List<HistoryCall>
+```
+* [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#historyCall)
+
+Example:
+```JSON
+{
+    "guid": "02f022e0-d02e-4322-a0b2-02c54322e322"
+    "History": [{
+        "number": "00 00 00 00 00",
+        "status": "Blocked",
+        "time": 23456
+    }, {
+        "number": "00 00 00 00 00",
+        "status": "Blocked",
+        "time": 345678
+    }, {
+        "number": "00 00 00 00 00",
+        "status": "Blocked",
+        "time": 567823
+    }]
 }
 ```
 
@@ -243,4 +354,25 @@ The Lists folder contain the files of the model that need to be upload:
 }
 ```
 
+Description des Right Values:
+```JSON
+RVGUID:
+Definition: Guid of the User
+Type: string
 
+RVPhoneNumberArray:
+Definition: Whitelisted Phone number list of the authenticated user
+Type: List<string>
+```
+
+Example:
+```JSON
+{
+    "guid": "02f022e0-d02e-4322-a0b2-02c54322e322"
+    "PhoneNumbers": [
+        "00 00 00 10 00",
+        "10 00 00 00 10",
+        "00 10 11 00 10"
+    ]
+}
+```
