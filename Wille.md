@@ -398,7 +398,7 @@ Example:
 
 ```json
 {
-    "guid": $RVguid,
+    "guid": "$RVguid",
     "PhoneNumbers": $RVphoneNumberArray
 }
 ```
