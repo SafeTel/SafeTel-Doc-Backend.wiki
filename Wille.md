@@ -193,11 +193,11 @@ Description des Right Values:
 
 ```
 RVpassword:
-Definition: Password for the user authentification
+Definition: Password for the user authentification.
 Type: string
 
 RVmodelName:
-Definition: The name of a model folder
+Definition: The name of a model folder.
 Type: string
 ```
 
@@ -236,15 +236,15 @@ Example:
 Description des Right Values:
 ```
 RVemail:
-Definition: Email of the user to register
+Definition: Email of the user to register.
 Type: string
 
 RVusername:
-Definition: Username of the user to register
+Definition: Username of the user to register.
 Type: string
 
 RVhashedPassword:
-Definition: Hashed Password of the user to register
+Definition: Hashed Password of the user to register.
 Type: string
 
 RVfirstName:
@@ -272,15 +272,15 @@ Definition: Adress of the user.
 Type: string
 
 RVpasswordlost:
-Definition: Boolean to define if the user lost his password
+Definition: Boolean to define if the user lost his password.
 Type: bool
 
 RVguid:
-Definition: Guid of the User
+Definition: Guid of the User.
 Type: string
 
 RVrole:
-Definition: The role of the user
+Definition: The role of the user.
 Type: string
 ```
 
@@ -331,11 +331,11 @@ The Lists folder contain the files of the model that need to be upload:
 Description des Right Values:
 ```JSON
 RVguid:
-Definition: Guid of the User
+Definition: Guid of the User.
 Type: string
 
 RVphoneNumberArray:
-Definition: Blacklisted Phone number list of the authenticated user
+Definition: Blacklisted Phone number list of the authenticated user.
 Type: List<string>
 ```
 
@@ -364,11 +364,11 @@ Example:
 Description des Right Values:
 ```JSON
 RVguid:
-Definition: Guid of the User
+Definition: Guid of the User.
 Type: string
 
 RVhistoryArray:
-Definition: Histor of calls of the authenticated user
+Definition: Histor of calls of the authenticated user.
 Type: List<HistoryCall>
 ```
 * [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#historyCall)
@@ -406,11 +406,11 @@ Example:
 Description des Right Values:
 ```JSON
 RVguid:
-Definition: Guid of the User
+Definition: Guid of the User.
 Type: string
 
 RVphoneNumberArray:
-Definition: Whitelisted Phone number list of the authenticated user
+Definition: Whitelisted Phone number list of the authenticated user.
 Type: List<string>
 ```
 
