@@ -184,19 +184,19 @@ Each file implement a specific architecture:
 
 ```JSON
 {
-    "infos": "This is the show json file for $RVModelName",
-    "password": $RVPassword
+    "infos": "This is the show json file for $RVmodelName",
+    "password": $RVpassword
 }
 ```
 
 Description des Right Values:
 
 ```
-RVPassword:
+RVpassword:
 Definition: Password for the user authentification
 Type: string
 
-RVModelName:
+RVmodelName:
 Definition: The name of a model folder
 Type: string
 ```
@@ -212,52 +212,101 @@ Example:
 #### Profile.json File
 ```JSON
 {
-    "email": $RVEmail,
-    "userName": $RVUsername,
-    "password": $RVHashedPassword,
-    "customerInfos": $RVCustomerInfos,
-    "localization": $RVLocalization,
-    "Administrative": $RVAdministrative,
-    "guid": $RVGUID,
-    "role": $RVRole
+    "email": $RVemail,
+    "userName": $RVusername,
+    "password": $RVhashedPassword,
+    "customerInfos": {
+        "firstName": "$RVfirstName",
+        "lastName": "$RVlastName",
+        "phoneNumber": "$RVphoneNumber"
+    },
+    "localization": {
+        "country": "$RVcountry",
+        "region": "$RVregion",
+        "address": "$RVadress"
+    },
+    "Administrative": {
+        "passwordlost": $RVpasswordlost
+    },
+    "guid": $RVguid,
+    "role": $RVrole
 }
 ```
 
 Description des Right Values:
 ```
-RVEmail:
-Definition: 
+RVemail:
+Definition: Email of the user to register
 Type: string
 
-RVUsername:
-Definition: 
+RVusername:
+Definition: Username of the user to register
 Type: string
 
-RVHashedPassword:
-Definition: 
+RVhashedPassword:
+Definition: Hashed Password of the user to register
 Type: string
 
-RVCustomerInfos:
-Definition: 
-Type: 
+RVfirstName:
+Definition: First name of the user.
+Type: string
 
-RVLocalization:
-Definition: 
-Type: 
+RVlastName:
+Definition: Last name of the user.
+Type: string
 
-RVAdministrative:
-Definition: 
-Type: 
+RVphoneNumber:
+Definition: Phone numebr of the user.
+Type: string
 
-RVGUID:
+RVcountry:
+Definition: Country of the user.
+Type: string
+
+RVregion:
+Definition: Region of the user.
+Type: string
+
+RVaddress:
+Definition: Adress of the user.
+Type: string
+
+RVpasswordlost:
+Definition: Boolean to define if the user lost his password
+Type: bool
+
+RVguid:
 Definition: Guid of the User
 Type: string
 
-RVRole:
-Definition: 
+RVrole:
+Definition: The role of the user
 Type: string
 ```
 
+Example:
+```JSON
+{
+    "email": "amane_safetel_wille@gmail.com",
+    "userName": "Amane",
+    "password": "eb2c51af12b20e5a9fbc66e1814493f2939bbff27ad21337197decff8249ca619f9adea66b4d3a4247bf27b2044fb266b31f6de7c00135eeffed66d899be9e24",
+    "customerInfos": {
+        "firstName": "Amane",
+        "lastName": "Misa",
+        "phoneNumber": "33701935712"
+    },
+    "localization": {
+        "country": "Maroc",
+        "region": "Marrakesh",
+        "address": "186 Derb Rahala Road"
+    },
+    "Administrative": {
+        "passwordlost": false
+    },
+    "guid": "01f012e0-d01e-4321-a0b1-01c54321e321",
+    "role": "user"
+}
+```
 
 #### Lists/ Folder
 
