@@ -13,7 +13,7 @@ Don't forget that you can find a page that explains the [archives of this reposi
 
 ## Endpoints
 
-Here is a light maps of endpoints and sub domains:
+Here is a light map of endpoints and subdomains:
 
 ![Page 1](https://user-images.githubusercontent.com/47443552/160713544-2f400c92-7776-4bc8-bc0c-2b90f3eea916.png)
 
