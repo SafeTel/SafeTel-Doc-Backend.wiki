@@ -1,15 +1,21 @@
 
-# NEW SERVER
-
 [[Home]]
 
 [[Archives]]
 
-### TOOLS
+---
+
+# TOOLS
+
+---
 
 [[Resume: Tools]]
 
 [[WILLE]]
+
+---
+
+# ENDPOINT
 
 ---
 # [[Resume: Account]]
