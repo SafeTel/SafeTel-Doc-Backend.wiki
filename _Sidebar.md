@@ -1,7 +1,7 @@
 
 # NEW SERVER
 
-[[Intro]]
+[[Home]]
 
 [[Archives]]
 
