@@ -17,7 +17,6 @@
 
 # ENDPOINT
 
----
 # [[Resume: Account]]
 
 [[Endpoints: Account]]
