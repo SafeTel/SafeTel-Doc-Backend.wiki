@@ -15,7 +15,7 @@
 
 ---
 
-# ENDPOINT
+# ENDPOINTS
 
 # [[Resume: Account]]
 
