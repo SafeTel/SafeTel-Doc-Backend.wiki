@@ -1,3 +1,5 @@
+---
+# INTRO
 
 [[Home]]
 
@@ -6,8 +8,6 @@
 ---
 
 # TOOLS
-
----
 
 [[Resume: Tools]]
 
