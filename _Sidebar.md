@@ -4,6 +4,8 @@
 
 [[Archives]]
 
+[[Magi]]
+
 ---
 
 # TOOLS
