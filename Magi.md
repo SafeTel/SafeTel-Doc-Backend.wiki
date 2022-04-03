@@ -3,12 +3,12 @@
 Cette page décrit le fonctionement global de Magi par son architecture.
 
 Vous trouverez les références suivantes sur cette page:
-- [Architecture]()
-- [Models]()
-- [Engine]()
-- [Logic]()
-- [Infrastructure]()
-- [Endpoints]()
+- [Architecture](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Magi#architecture)
+- [Models](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Magi#models)
+- [Engine](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Magi#engine)
+- [Logic](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Magi#logic)
+- [Infrastructure](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Magi#infrastructure)
+- [Endpoints](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Magi#endpoints)
 
 ---
 ## Architecture
