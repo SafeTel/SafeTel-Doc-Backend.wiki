@@ -1,4 +1,4 @@
-# Magi Architecture
+# Magi
 
 Cette page décrit le fonctionement global de Magi par son architecture.
 
