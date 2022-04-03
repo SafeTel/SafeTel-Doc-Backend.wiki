@@ -2,9 +2,9 @@
 
 [[Home]]
 
-[[Archives]]
-
 [[Magi]]
+
+[[Archives]]
 
 ---
 
