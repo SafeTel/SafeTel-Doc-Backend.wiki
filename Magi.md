@@ -13,7 +13,7 @@ Vous trouverez les références suivantes sur cette page:
 ---
 ## Architecture
 
-Magi a été designée à partir de la [Beta 1.0]() pour être un serveur suivant l'architectural design dit ``Onion Architecture`` également des fois nommé ``Clean Architecture``.
+Magi a été designée à partir de la [Beta 1.0](https://github.com/SafeTel/SafeTel-Back/releases/tag/Beta-1.0) pour être un serveur suivant l'architectural design dit ``Onion Architecture`` également des fois nommé ``Clean Architecture``.
 
 Le serveur se base sur une architecture de ``Service`` et ``Micro-Service``.
 
