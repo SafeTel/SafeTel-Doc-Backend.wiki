@@ -176,6 +176,10 @@ The folder of the models, name **data**, with a specific format as followed:
            - Blacklist.json
            - History.json
            - Whitelist.json
+       - Embedded/
+          |
+           - Box.json
+
 ```
 
 Each file implement a specific architecture:
@@ -425,3 +429,67 @@ Example:
     ]
 }
 ```
+
+#### Embedded/ Folder
+
+The Embdedd folder contain the files of the model that need to be upload:
+```
+ ./data/Embedded
+         |
+          - Box.json
+```
+
+##### Box.json File
+
+```json
+{
+    "guid": "$RVguid",
+    "Boxes": [
+    {
+        "boxid": "$RVboxid"
+        "activity": $RVactivity
+        "severity": "$RVseverity"
+    }
+    ]
+}
+```
+
+Description des Right Values:
+```
+RVguid:
+Definition: Guid of the User.
+Type: string
+
+RVboxid:
+Definition: Box identifier
+Type: string
+
+RVactivity:
+Definition: Activity status
+Type: bool
+
+RVseverity:
+Definition: Severity Mode
+Type: string
+```
+
+Example:
+```JSON
+{
+    "guid": "01f012e0-d01e-4321-a0b1-01c54321e321",
+    "Boxes": [
+    {
+        "boxid": "01acbe5c-01d6-4101-b01f-f3a101ca8801",
+        "activity": true,
+        "severity": "normal"
+    },
+        "boxid": "02acbe5c-02d6-4102-b02f-f3a102ca8802",
+        "activity": false,
+        "severity": "low"
+    }
+    ]
+}
+```
+
+
+
