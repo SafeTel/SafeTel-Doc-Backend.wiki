@@ -3,26 +3,26 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
-- [Tellows Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#tellows-protocol)
+- [Evaluate Number]()
 
 ---
-## Tellows Protocol
+## Evaluate Number
 
-### TellowsProtocol.Request
+### EvaluateNumber.Request
 
 Format:
 ```JSON
 {
-	"magicnumber": $RVmagicnumber,
+	"token": "$RVtoken",
 	"number": "$RVnumber"
 }
 ```
 
 Description des Right Values:
 ```
-RVmagicnumber:
-Definition: 42
-Type: int
+RVtoken:
+Definition: JWT
+Type: string
 
 RVnumber:
 Definition: Number to verify
@@ -32,30 +32,30 @@ Type: string
 Example:
 ```JSON
 {
-	"magicnumber": 42,
-	"number": "00 00 00 00 00"
+	"token": "2345678901",
+	"number": "Nakano's Penthouse Number"
 }
 ```
 
-### TellowsProtocol.Response
+### EvaluateNumber.Response
 
 Format:
 ```JSON
 {
-	"validity": $RVvalidity
+	"block": $RVblock
 }
 ```
 
 Description des Right Values:
 ```
-RVvalidity:
-Definition: Validity of the given number
+RVblock:
+Definition: Status of block
 Type: boolean
 ```
 
 Example:
 ```JSON
 {
-	"validity": true
+	"block": true
 }
 ```
