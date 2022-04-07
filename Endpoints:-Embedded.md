@@ -4,8 +4,8 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Box Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#box-infos)
 - [Login Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#login-box)
 - [Update](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update)
-- [Update Activity]()
-- [Update Severity]
+- [Update Activity](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update-activity)
+- [Update Severity](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update-severity)
 
 ---
 ## Box Infos
