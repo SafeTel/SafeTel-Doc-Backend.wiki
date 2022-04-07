@@ -83,7 +83,7 @@ RVactivity:
 Definition: Activity Status
 Type: boolean
 
-RVboxid:
+RVseverity:
 Definition: Severity Mode
 Type: string
 ```
@@ -98,5 +98,128 @@ Example:
 	    "severity": "Normal"
 	}
     ]
+}
+```
+
+---
+## Update Activity Protocol
+
+### UpdateActivity.Request
+
+Format:
+```JSON
+{
+	"token": "$RVtoken",
+	"boxid": "$RVboxid",
+	"activity": $RVactivity
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT
+Type: string
+
+RVboxid:
+Definition: Box ID
+Type: string
+
+RVactivity:
+Definition: Activity Status
+Type: boolean
+```
+
+Example:
+```JSON
+{
+	"token": "sleepy jwt",
+	"boxid": "1234567890",
+	"activity": true
+}
+```
+
+### UpdateActivity.Response
+
+Format:
+```JSON
+{
+	"updated": $RVupdated
+}
+```
+
+Description des Right Values:
+```
+RVupdated:
+Definition: Update Status
+Type: boolean
+```
+
+Example:
+```JSON
+{
+	"updated": true
+}
+```
+
+---
+## Update Severity Protocol
+
+### UpdateSeverity.Request
+
+Format:
+```JSON
+{
+	"token": "$RVtoken",
+	"boxid": "$RVboxid",
+	"severity": "$RVseverity"
+}
+```
+
+Description des Right Values:
+```
+RVtoken:
+Definition: JWT
+Type: string
+
+RVboxid:
+Definition: Box ID
+Type: string
+
+RVseverity:
+Definition: Severity Status
+Values: None / Blacklist / Normal / High / Max
+Type: string
+```
+
+Example:
+```JSON
+{
+	"token": "sleepy jwt",
+	"boxid": "1234567890",
+	"severity": "normal"
+}
+```
+
+### UpdateSeverity.Response
+
+Format:
+```JSON
+{
+	"updated": $RVupdated
+}
+```
+
+Description des Right Values:
+```
+RVupdated:
+Definition: Update Status
+Type: boolean
+```
+
+Example:
+```JSON
+{
+	"updated": true
 }
 ```
