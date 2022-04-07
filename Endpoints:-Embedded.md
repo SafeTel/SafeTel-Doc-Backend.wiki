@@ -4,6 +4,8 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Box Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#box-infos)
 - [Login Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#login-box)
 - [Update](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update)
+- [Update Activity]()
+- [Update Severity]
 
 ---
 ## Box Infos
@@ -77,3 +79,53 @@ HTTP response if successful:
 ```
 Format: JSON
 ```
+
+---
+## Update Activity
+
+Description: Permets de mettre à jour le status d'activité d'une Box de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+POST: /embedded/update-activity
+```
+
+Body:
+```
+Format: JSON
+Data Model: UpdateActivityProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: UpdateActivityProtocol.Response
+```
+
+Reference:
+- [Data Models: Update Activity Protocol]()
+
+---
+## Update Severity
+
+Description: Permets de mettre à jour le status de severitée d'une Box de l'utilisateur authentifié
+
+HTTP Endpoint:
+```
+POST: /embedded/update-severity
+```
+
+Body:
+```
+Format: JSON
+Data Model: UpdateSeverityProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: UpdateSeverityProtocol.Response
+```
+
+Reference:
+- [Data Models: Update Severity Protocol]()
