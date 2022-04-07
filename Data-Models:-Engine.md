@@ -6,9 +6,9 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 - [Evaluate Number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#evaluate-number)
 
 ---
-## Evaluate Number
+## Evaluate Number Protocol
 
-### EvaluateNumber.Request
+### EvaluateNumberProtocol.Request
 
 Format:
 ```JSON
@@ -37,7 +37,7 @@ Example:
 }
 ```
 
-### EvaluateNumber.Response
+### EvaluateNumberProtocol.Response
 
 Format:
 ```JSON
