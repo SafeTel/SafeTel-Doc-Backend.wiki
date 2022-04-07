@@ -11,6 +11,8 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 - [Box Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#box-infos)
 - [Login Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#login-box)
 - [Update](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update)
+- [Update Activity](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update-activity)
+- [Update Severity](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update-severity)
 
 ---
 ## Data Models
