@@ -20,6 +20,8 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ### [Data Models: Embedded:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded)
 - [Login Box Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#login-box-protocol)
 - [Box Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#box-infos-protocol)
+- [Update Activity Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#update-activity-protocol)
+- [Update Severity Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#update-severity-protocol)
 
 ---
 ## Sous domaines:
