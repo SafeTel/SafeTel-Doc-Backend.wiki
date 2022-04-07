@@ -103,7 +103,7 @@ Data Model: UpdateActivityProtocol.Response
 ```
 
 Reference:
-- [Data Models: Update Activity Protocol]()
+- [Data Models: Update Activity Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#update-activity-protocol)
 
 ---
 ## Update Severity
@@ -128,4 +128,4 @@ Data Model: UpdateSeverityProtocol.Response
 ```
 
 Reference:
-- [Data Models: Update Severity Protocol]()
+- [Data Models: Update Severity Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#update-severity-protocol)
