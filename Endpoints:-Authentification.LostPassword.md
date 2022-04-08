@@ -11,7 +11,7 @@ Description: Permets de modifier le mot de passe du compte via √† un mail envoy√
 
 HTTP Endpoint:
 ```
-PATCH: /auth/lost-password/reset-password
+POST: /auth/lost-password/reset-password
 ```
 
 Body:
@@ -38,7 +38,7 @@ Description: Permets de modifier un mot de passe perdu.
 
 HTTP Endpoint:
 ```
-PATCH: /auth/lost-password/update-password
+POST: /auth/lost-password/update-password
 ```
 
 Body:
