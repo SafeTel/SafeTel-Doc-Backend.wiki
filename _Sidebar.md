@@ -8,6 +8,16 @@
 
 ---
 
+# DEPLOYEMENT
+
+[[Resume: Deployement]]
+
+[[CD]]
+
+[[CI]]
+
+---
+
 # TOOLS
 
 [[Resume: Tools]]
