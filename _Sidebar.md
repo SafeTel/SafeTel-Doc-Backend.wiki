@@ -8,9 +8,9 @@
 
 ---
 
-# DEPLOYEMENT
+# DEPLOYMENT
 
-[[Resume: Deployement]]
+[[Resume: Deployment]]
 
 [[CD]]
 
