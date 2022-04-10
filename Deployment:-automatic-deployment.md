@@ -62,7 +62,7 @@ Possible Values: 'Dev' | 'master'
 
 #### Connect to the Azure Virtual Machine
 ```yml
-## To Connect the workflow on the Azure Virtual Machine, we are using a  
+## To Connect the workflow on the Azure Virtual Machine, we use the appleboy/ssh-action@master, allowing to 
 ```
 
 ## Docker
