@@ -24,7 +24,8 @@ Example:
 
 Let's take an example using a push on Dev:
 ```yml
-Upload the last version of the server on Docker hub:
+# The code responsible to upload the last version of the server on Docker hub:
+##
         name: Build and push
         uses: docker/build-push-action@v2
         with:
@@ -32,6 +33,7 @@ Upload the last version of the server on Docker hub:
           file: ./Dockerfile
           push: true
           tags: ${{ secrets.DOCKER_HUB_USERNAME }}/safetel-back:dev
+##
 
 ```
 
