@@ -486,8 +486,7 @@ Example:
         "boxid": "02acbe5c-02d6-4102-b02f-f3a102ca8802",
         "activity": false,
         "severity": "low"
-    }
-    ]
+    }]
 }
 ```
 
