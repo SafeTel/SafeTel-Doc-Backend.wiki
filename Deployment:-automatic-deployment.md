@@ -24,10 +24,9 @@ Example:
 
 Let's take an example using a push on Dev:
 
-### Upload the last version of the server on Docker Hub
+#### Upload the last version of the server on Docker Hub
 
 ```yml
-
 ## To Upload the last version of a server, you first need to connect the client to docker using this github action built-ins:
         name: Login to Docker Hub
         uses: docker/login-action@v1
@@ -59,6 +58,11 @@ RVbranchTag:
 Definition: Tag of the branch to push on docker hub
 Type: string
 Possible Values: 'Dev' | 'master'
+```
+
+#### Connect to the Azure Virtual Machine
+```yml
+## To Connect the workflow on the Azure Virtual Machine, we are using a  
 
 
 ## Docker
