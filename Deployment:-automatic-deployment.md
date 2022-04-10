@@ -35,25 +35,31 @@ Let's take an example using a push on Dev:
           username: ${{ secrets.DOCKER_HUB_USERNAME }}
           password: ${{ secrets.DOCKER_HUB_ACCESS_TOKEN }}
 
-## This action will create and boot a builder that can be used in the following steps of your workflow if you're using buildx. By default, the ## docker-container builder driver will be used to be able to build multi-platform images and export cache thanks to the BuildKit container.
-## [Documentation](https://github.com/docker/setup-buildx-action)
+## To prepare the docker, you need to create and boot a builder that can be used in the following steps of the workflow.
+## To do so, we are using the keyword workflow the step 'uses' using the tool docker/setup-buildx-action@v1
+## Reference: https://github.com/docker/setup-buildx-action
 
         name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v1
 
-# The code responsible to upload the last version of the server on Docker hub:
-##
+# The code responsible to upload the last version of the server on Docker hub is the following:
+
         name: Build and push
         uses: docker/build-push-action@v2
         with:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ${{ secrets.DOCKER_HUB_USERNAME }}/safetel-back:dev
-##
-
-
+          tags: ${{ secrets.DOCKER_HUB_USERNAME }}/safetel-back:$RVbranchTag
 ```
+
+Description des Right Values:
+```
+RVbranchTag:
+Definition: Tag of the branch to push on docker hub
+Type: string
+Possible Values: 'Dev' | 'master'
+
 
 ## Docker
 
