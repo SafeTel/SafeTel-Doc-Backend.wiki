@@ -23,7 +23,24 @@ The following can be find inside the files in the repository: .github/workflows
 Example:
 
 Let's take an example using a push on Dev:
+
+### Upload the last version of the server on Docker Hub
+
 ```yml
+
+## To Upload the last version of a server, you first need to connect the client to docker using this github action built-ins:
+        name: Login to Docker Hub
+        uses: docker/login-action@v1
+        with:
+          username: ${{ secrets.DOCKER_HUB_USERNAME }}
+          password: ${{ secrets.DOCKER_HUB_ACCESS_TOKEN }}
+
+## This action will create and boot a builder that can be used in the following steps of your workflow if you're using buildx. By default, the ## docker-container builder driver will be used to be able to build multi-platform images and export cache thanks to the BuildKit container.
+## [Documentation](https://github.com/docker/setup-buildx-action)
+
+        name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v1
+
 # The code responsible to upload the last version of the server on Docker hub:
 ##
         name: Build and push
@@ -34,6 +51,7 @@ Let's take an example using a push on Dev:
           push: true
           tags: ${{ secrets.DOCKER_HUB_USERNAME }}/safetel-back:dev
 ##
+
 
 ```
 
