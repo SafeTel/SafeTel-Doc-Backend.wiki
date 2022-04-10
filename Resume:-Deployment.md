@@ -1,6 +1,6 @@
 # Resume of Deployment
 
-'Deployment' is dedicated to the tools used for the CI/CD of the server Magi.
+The page 'Deployment' is dedicated to the tools used for the CI/CD of the server Magi.
 
 You can find here the complete references about the following topics.
 
