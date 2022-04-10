@@ -7,6 +7,6 @@ You can find here the complete references about the following topics.
 ---
 ## Deployment
 
-### [Automatic Deployment](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/automatic-deployment)
-- [Github Action](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/automatic-deployment#github-action)
-- [Docker Dedicated to the Automatic Deployment](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/automatic-deployment#docker)
+### [Automatic Deployment](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Deployment%3-Aautomatic-deployment)
+- [Github Action](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Deployment%3-Aautomatic-deployment#github-action)
+- [Docker Dedicated to the Automatic Deployment](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Deployment%3-Aautomatic-deployment)#docker)
