@@ -102,3 +102,11 @@
 [[Endpoints: InternalDev.Embeded]]
 
 [[Data Models: InternalDev.Embeded]]
+
+---
+
+# Deployment
+
+##[[Resume: Deployment]]
+
+[[Deployment: automatic deployment]]
