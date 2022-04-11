@@ -76,7 +76,7 @@ Possible Values: 'Dev' | 'master'
 ## The section script is following the different variables setted previously (host, username, key, etc...)
 
           script: |
-            ## Go to the project repository
+## Go to the project repository
             cd /home/backadmin/SafeTel-Back/ 
             ## Docker pull the last version of the dedicated branch
             git pull origin $RVbranch 
