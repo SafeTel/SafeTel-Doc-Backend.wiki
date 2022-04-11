@@ -73,14 +73,27 @@ Possible Values: 'Dev' | 'master'
           port: ${{ secrets.SSH_PORT_DEV }}
 
 ## Then, we can perform a script directly on the connected VM
+## The section script is following the different variables setted previously (host, username, key, etc...)
 
-          ## port: ${{ secrets.SSH_PORT_DEV }}
-          **script**: |
-            cd /home/backadmin/SafeTel-Back/
-            git pull origin DEV
-            cd devOps/cd/
-            docker-compose pull magi_dev
-            docker-compose up -d --force-recreate --no-deps --build magi_dev
+          script: |
+            cd /home/backadmin/SafeTel-Back/ ## Go to the project repository
+            git pull origin $RVbranch ## Docker pull the last version of the dedicated branch
+            cd devOps/cd/ ## Go to the automatic deployment repository
+            docker-compose pull $RVdockerService
+            docker-compose up -d --force-recreate --no-deps --build $RVdockerService ## Relaunch the dedicated Docker service
+```
+
+Description des Right Values:
+```
+RVbranch:
+Definition: a github branch
+Type: string
+Possible Values: 'DEV' | 'master'
+
+RVdockerService:
+Definition: the name of a service available in the docker-compose
+Type: string 
+Possible Values: 'magi_dev' | 'magi_prod'
 
 ```
 
