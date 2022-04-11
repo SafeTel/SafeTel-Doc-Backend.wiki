@@ -16,7 +16,7 @@ For every push on a principle branch (Master/Dev):
 - Go to the project repository
 - Docker pull the last version of the dedicated branch
 - Go to the automatic deployment repository
-- Relaunch the dedicated Docker service
+- Pull & Relaunch the dedicated Docker service
 
 The following can be find inside the files in the repository: .github/workflows
 
@@ -82,8 +82,8 @@ Possible Values: 'Dev' | 'master'
             git pull origin $RVbranch 
       ## Go to the automatic deployment repository
             cd devOps/cd/ 
+      ## Pull & Relaunch the dedicated Docker service
             docker-compose pull $RVdockerService
-      ## Relaunch the dedicated Docker service
             docker-compose up -d --force-recreate --no-deps --build $RVdockerService
 ```
 
@@ -103,3 +103,65 @@ Possible Values: 'magi_dev' | 'magi_prod'
 
 ## Docker
 
+Docker is the software used for the deployment of the server. We are currently using a docker-compose with 3 services:
+- magi_dev
+- magi_prod
+
+
+#### magi_dev
+
+It's the service responsible to launch the DEV version of Magi
+
+```yml
+    magi_dev:
+        image:
+            safetel/safetel-back:$RVdockerHubImageTag
+        ports:
+            - $RVport:$RVport
+        restart:
+            on-failure
+        environment:
+            - SERVER_PORT=$RVport
+        env_file: ../dev-config.env
+```
+
+Description des Right Values:
+```
+RVdockerHubImageTag:
+Definition: the tag of the docker hub image
+Type: string 
+Possible Values: 'dev' | 'prod'
+
+RVport:
+Definition: the opened port of the server
+Type: string
+```
+
+#### magi_prod
+
+It's the service responsible to launch the PROD version of Magi
+
+```yml
+    magi_prod:
+        image:
+            safetel/safetel-back:$RVdockerHubImageTag
+        ports:
+            - $RVport:$RVport
+        restart:
+            on-failure
+        environment:
+            - SERVER_PORT=$RVport
+        env_file: ../prod-config.env
+```
+
+Description des Right Values:
+```
+RVdockerHubImageTag:
+Definition: the tag of the docker hub image
+Type: string 
+Possible Values: 'dev' | 'prod'
+
+RVport:
+Definition: the opened port of the server
+Type: string
+```
