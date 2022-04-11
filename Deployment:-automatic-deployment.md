@@ -106,6 +106,7 @@ Possible Values: 'magi_dev' | 'magi_prod'
 Docker is the software used for the deployment of the server. We are currently using a docker-compose with 3 services:
 - magi_dev
 - magi_prod
+- clean_db
 
 
 #### magi_dev
@@ -163,5 +164,26 @@ Possible Values: 'dev' | 'prod'
 
 RVport:
 Definition: the opened port of the server
+Type: string
+```
+
+#### clean_db
+
+It's the service responsible to launch the clean of the databases
+
+```yml
+    clean_db:
+        build:
+            context: ../../tools/Amane/
+            dockerfile: ./Dockerfile              
+        restart:
+            on-failure
+        env_file: ../$RVenvFile
+```
+
+Description des Right Values:
+```
+RVenvFile:
+Definition: env file that will define on which database the service will work
 Type: string
 ```
