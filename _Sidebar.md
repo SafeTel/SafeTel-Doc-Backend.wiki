@@ -107,6 +107,6 @@
 
 # Deployment
 
-##[[Resume: Deployment]]
+## [[Resume: Deployment]]
 
 [[Deployment: automatic deployment]]
