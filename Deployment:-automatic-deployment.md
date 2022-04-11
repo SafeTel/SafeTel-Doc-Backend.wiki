@@ -76,11 +76,15 @@ Possible Values: 'Dev' | 'master'
 ## The section script is following the different variables setted previously (host, username, key, etc...)
 
           script: |
-            cd /home/backadmin/SafeTel-Back/ ## Go to the project repository
-            git pull origin $RVbranch ## Docker pull the last version of the dedicated branch
-            cd devOps/cd/ ## Go to the automatic deployment repository
+            ## Go to the project repository
+            cd /home/backadmin/SafeTel-Back/ 
+            ## Docker pull the last version of the dedicated branch
+            git pull origin $RVbranch 
+            ## Go to the automatic deployment repository
+            cd devOps/cd/ 
             docker-compose pull $RVdockerService
-            docker-compose up -d --force-recreate --no-deps --build $RVdockerService ## Relaunch the dedicated Docker service
+            ## Relaunch the dedicated Docker service
+            docker-compose up -d --force-recreate --no-deps --build $RVdockerService
 ```
 
 Description des Right Values:
