@@ -62,7 +62,26 @@ Possible Values: 'Dev' | 'master'
 
 #### Connect to the Azure Virtual Machine
 ```yml
-## To Connect the workflow on the Azure Virtual Machine, we use the appleboy/ssh-action@master, allowing to 
+## To Connect the workflow on the Azure Virtual Machine, we use the appleboy/ssh-action@master, allowing to perform a ssh connection to an Azure VM
+
+        name: executing remote ssh commands for deployment using ssh_key
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.SSH_HOST_DEV }}
+          username: ${{ secrets.SSH_USERNAME_DEV }}
+          key: ${{ secrets.SSH_KEY }}
+          port: ${{ secrets.SSH_PORT_DEV }}
+
+## Then, we can perform a script directly on the connected VM
+
+          ## port: ${{ secrets.SSH_PORT_DEV }}
+          **script**: |
+            cd /home/backadmin/SafeTel-Back/
+            git pull origin DEV
+            cd devOps/cd/
+            docker-compose pull magi_dev
+            docker-compose up -d --force-recreate --no-deps --build magi_dev
+
 ```
 
 ## Docker
