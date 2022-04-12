@@ -20,8 +20,6 @@ For every push on a principle branch (Master/Dev):
 
 The following can be found inside the files in the repository: ``.github/workflows``
 
-Example:
-
 Let's take an example using a push on Dev:
 
 #### Upload the last version of the server on Docker Hub
