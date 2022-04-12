@@ -90,13 +90,12 @@ Right Values Details:
 RVbranch:
 Definition: a github branch
 Type: string
-Possible Values: 'DEV' | 'master'
+Possible Values: "DEV" | "master"
 
 RVdockerService:
 Definition: the name of a service available in the docker-compose
 Type: string 
-Possible Values: 'magi_dev' | 'magi_prod'
-
+Possible Values: "magi_dev" | "magi_prod"
 ```
 ---
 ## Docker
@@ -129,7 +128,7 @@ Right Values Details:
 RVdockerHubImageTag:
 Definition: the tag of the docker hub image
 Type: string 
-Possible Values: 'dev' | 'prod'
+Possible Values: "dev" | "prod"
 
 RVport:
 Definition: the opened port of the server
@@ -158,7 +157,7 @@ Right Values Details:
 RVdockerHubImageTag:
 Definition: the tag of the docker hub image
 Type: string 
-Possible Values: 'dev' | 'prod'
+Possible Values: "dev" | "prod"
 
 RVport:
 Definition: the opened port of the server
