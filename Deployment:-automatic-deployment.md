@@ -100,7 +100,7 @@ Type: string
 Possible Values: 'magi_dev' | 'magi_prod'
 
 ```
-
+---
 ## Docker
 
 Docker is the software used for the deployment of the server. We are currently using a docker-compose with 3 services:
