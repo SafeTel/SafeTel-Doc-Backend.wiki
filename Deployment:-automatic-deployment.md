@@ -8,17 +8,17 @@ You can find here the documentation of the following concepts:
 
 ## Github Action
 
-The automatic deployment is handle using github action. The steps are the following:
+The automatic deployment is handled using GitHub action. The steps are the following:
 
 For every push on a principle branch (Master/Dev):
 - Upload the last version of the server on Docker Hub
 - Connect to the Azure Virtual Machine
 - Go to the project repository
-- Docker pull the last version of the dedicated branch
+- Docker pulls the last version of the dedicated branch
 - Go to the automatic deployment repository
 - Pull & Relaunch the dedicated Docker service
 
-The following can be find inside the files in the repository: .github/workflows
+The following can be found inside the files in the repository: ``.github/workflows``
 
 Example:
 
@@ -52,12 +52,12 @@ Let's take an example using a push on Dev:
           tags: ${{ secrets.DOCKER_HUB_USERNAME }}/safetel-back:$RVbranchTag
 ```
 
-Description des Right Values:
+Right Values Details:
 ```
 RVbranchTag:
 Definition: Tag of the branch to push on docker hub
 Type: string
-Possible Values: 'Dev' | 'master'
+Possible Values: "Dev" | "master"
 ```
 
 #### Connect to the Azure Virtual Machine
