@@ -102,9 +102,9 @@ Possible Values: 'magi_dev' | 'magi_prod'
 ## Docker
 
 Docker is the software used for the deployment of the server. We are currently using a docker-compose with 3 services:
-- magi_dev
-- magi_prod
-- clean_db
+- [magi_dev]()
+- [magi_prod]()
+- [clean_db]()
 
 
 #### magi_dev
@@ -124,7 +124,7 @@ It's the service responsible to launch the DEV version of Magi
         env_file: ../dev-config.env
 ```
 
-Description des Right Values:
+Right Values Details:
 ```
 RVdockerHubImageTag:
 Definition: the tag of the docker hub image
@@ -153,7 +153,7 @@ It's the service responsible to launch the PROD version of Magi
         env_file: ../prod-config.env
 ```
 
-Description des Right Values:
+Right Values Details:
 ```
 RVdockerHubImageTag:
 Definition: the tag of the docker hub image
@@ -167,7 +167,7 @@ Type: string
 
 #### clean_db
 
-It's the service responsible to launch the clean of the databases
+It's the service responsible to launch the cleaning of the database (only DEV)
 
 ```yml
     clean_db:
@@ -179,7 +179,7 @@ It's the service responsible to launch the clean of the databases
         env_file: ../$RVenvFile
 ```
 
-Description des Right Values:
+Right Values Details:
 ```
 RVenvFile:
 Definition: env file that will define on which database the service will work
