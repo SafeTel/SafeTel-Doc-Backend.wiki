@@ -85,7 +85,7 @@ Possible Values: "Dev" | "master"
             docker-compose up -d --force-recreate --no-deps --build $RVdockerService
 ```
 
-Description des Right Values:
+Right Values Details:
 ```
 RVbranch:
 Definition: a github branch
