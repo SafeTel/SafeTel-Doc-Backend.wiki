@@ -10,7 +10,7 @@ You can find here the documentation of the following concepts:
 
 The automatic deployment is handled using GitHub action. The steps are the following:
 
-For every push on a principle branch (Master/Dev):
+For every push on a principle branch ``master OR DEV``:
 - Upload the last version of the server on Docker Hub
 - Connect to the Azure Virtual Machine
 - Go to the project repository
