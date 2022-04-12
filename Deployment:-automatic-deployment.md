@@ -102,9 +102,9 @@ Possible Values: 'magi_dev' | 'magi_prod'
 ## Docker
 
 Docker is the software used for the deployment of the server. We are currently using a docker-compose with 3 services:
-- [magi_dev]()
-- [magi_prod]()
-- [clean_db]()
+- [magi_dev](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Deployment:-automatic-deployment#magi_dev)
+- [magi_prod](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Deployment:-automatic-deployment#magi_prod)
+- [clean_db](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Deployment:-automatic-deployment#clean_db)
 
 
 #### magi_dev
