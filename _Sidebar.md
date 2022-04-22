@@ -10,6 +10,8 @@
 
 # DevOps
 
+[[Resume: DevOps]]
+
 ## Tools
 
 ### [[Resume: Tools]]
