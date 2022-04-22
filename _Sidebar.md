@@ -8,11 +8,21 @@
 
 ---
 
-# TOOLS
+---
 
-[[Resume: Tools]]
+# DevOps
+
+## Tools
+
+### [[Resume: Tools]]
 
 [[WILLE]]
+
+## Deployment
+
+### [[Resume: Deployment]]
+
+[[Deployment: automatic deployment]]
 
 ---
 
@@ -102,11 +112,3 @@
 [[Endpoints: InternalDev.Embeded]]
 
 [[Data Models: InternalDev.Embeded]]
-
----
-
-# Deployment
-
-## [[Resume: Deployment]]
-
-[[Deployment: automatic deployment]]
