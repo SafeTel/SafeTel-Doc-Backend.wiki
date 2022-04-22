@@ -15,3 +15,5 @@ Sur cette page vous trouverez les références à propos des topics suivants.
 
 ---
 ## [Amane:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane)
+- [Configuration](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane#configuration)
+- [Compile](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane#compile)
