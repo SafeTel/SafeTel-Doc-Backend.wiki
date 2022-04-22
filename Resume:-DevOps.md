@@ -16,6 +16,9 @@ You can find the references about the following topics.
 - [Upload](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#upload)
 - [Custom](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#custom)
 
+### [Amane:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane)
+- [Configuration](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane#configuration)
+- [Compile](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane#compile)
 ---
 
 ## Deployment
