@@ -14,6 +14,7 @@ Format:
 ```JSON
 {
 	"token": "$RVtoken",
+	"boxid": "$RVboxid",
 	"number": "$RVnumber"
 }
 ```
@@ -22,6 +23,10 @@ Description des Right Values:
 ```
 RVtoken:
 Definition: JWT
+Type: string
+
+RVboxid:
+Definition: Box ID
 Type: string
 
 RVnumber:
@@ -33,6 +38,7 @@ Example:
 ```JSON
 {
 	"token": "2345678901",
+	"boxid": "1234567890",
 	"number": "Nakano's Penthouse Number"
 }
 ```
