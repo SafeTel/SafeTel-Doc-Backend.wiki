@@ -2,30 +2,30 @@
 # Endpoints: Engine
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Evaluate Number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Engine#evaluate-number)
+- [Verify Number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Engine#evaluate-number)
 
 ---
 
-## Evaluate Number
+## Verify Number
 
-Description: Evalue le blocage du numéro demandé
+Description: Verifie un numéro et donne le status de blocage
 
 HTTP Endpoint:
 ```
-POST: /engine/evaluate-number
+POST: /engine/verify-number
 ```
 
 Body:
 ```
 Format: JSON
-Data Model: EvaluateNumberProtocol.Request
+Data Model: VerifyNumberProtocol.Request
 ```
 
 HTTP response if successful:
 ```
 Format: JSON
-Data Model: EvaluateNumberProtocol.Response
+Data Model: VerifyNumberProtocol.Response
 ```
 
 Reference:
-- [Evaluate Number Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#evaluate-number-protocol)
+- [Verify Number Protocol]()
