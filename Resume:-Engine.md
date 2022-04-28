@@ -8,7 +8,7 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 ## Endpoints
 
 ### [Endpoints: Engine:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Engine#endpoints-engine)
-- [Evaluate Number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Engine#evaluate-number)
+- [Verify Number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Engine#verify-number)
 
 ---
 ## Data Models
