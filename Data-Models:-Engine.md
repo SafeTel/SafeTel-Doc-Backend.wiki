@@ -3,12 +3,12 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
-- [Evaluate Number Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#evaluate-number-protocol)
+- [Verify Number Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#evaluate-number-protocol)
 
 ---
-## Evaluate Number Protocol
+## Verify Number Protocol
 
-### EvaluateNumberProtocol.Request
+### VerifyNumberProtocol.Request
 
 Format:
 ```JSON
@@ -43,7 +43,7 @@ Example:
 }
 ```
 
-### EvaluateNumberProtocol.Response
+### VerifyNumberProtocol.Response
 
 Format:
 ```JSON
