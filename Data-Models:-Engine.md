@@ -75,8 +75,8 @@ Example:
 Format:
 ```JSON
 {
-	"token": "$RVtoken",
-	"boxid": "$RVboxid",
+    "token": "$RVtoken",
+    "boxid": "$RVboxid",
     "report": $RVreport,
     "Call": {
     	"number": "$RVnumber",
