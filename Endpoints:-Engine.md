@@ -3,6 +3,7 @@
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Verify Number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Engine#verify-number)
+- [Evaluate Call]()
 
 ---
 
@@ -29,3 +30,29 @@ Data Model: VerifyNumberProtocol.Response
 
 Reference:
 - [Verify Number Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#verify-number-protocol)
+
+---
+
+## Evaluate Call
+
+Description: Evalue le résultat d'un appel
+
+HTTP Endpoint:
+```
+POST: /engine/evaluate-call
+```
+
+Body:
+```
+Format: JSON
+Data Model: EvaluateCallProtocol.Request
+```
+
+HTTP response if successful:
+```
+Format: JSON
+Data Model: EvaluateCallProtocol.Response
+```
+
+Reference:
+- [Evaluate Call Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#verify-number-protocol)
