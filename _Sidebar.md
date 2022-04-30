@@ -12,17 +12,13 @@
 
 [[Resume: DevOps]]
 
-## Tools
-
-### [[Resume: Tools]]
+## [[Resume: Tools]]
 
 [[WILLE]]
 
 [[Amane]]
 
-## Deployment
-
-### [[Resume: Deployment]]
+## [[Resume: Deployment]]
 
 [[Deployment: automatic deployment]]
 
