@@ -376,25 +376,29 @@ Definition: Histor of calls of the authenticated user.
 Type: List<HistoryCall>
 ```
 
-Referenc: [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#historyCall)
+Reference: [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#historyCall)
 
 Example:
 ```JSON
 {
     "guid": "02f022e0-d02e-4322-a0b2-02c54322e322"
-    "History": [{
-        "number": "00 00 00 00 00",
-        "status": "Blocked",
-        "time": 23456
-    }, {
-        "number": "00 00 00 00 00",
-        "status": "Blocked",
-        "time": 345678
-    }, {
-        "number": "00 00 00 00 00",
-        "status": "Blocked",
-        "time": 567823
-    }]
+    "History": [
+        {
+            "number": "00 00 00 00 00",
+            "status": "Blocked",
+            "time": 23456
+        },
+        {
+            "number": "00 00 00 00 00",
+            "status": "Blocked",
+            "time": 345678
+        },
+        {
+            "number": "00 00 00 00 00",
+            "status": "Blocked",
+            "time": 567823
+        }
+    ]
 }
 ```
 
