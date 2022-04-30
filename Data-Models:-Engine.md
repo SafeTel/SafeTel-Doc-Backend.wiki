@@ -117,8 +117,8 @@ Type: int
 Example:
 ```JSON
 {
-	"token": "does anyone saw my jwt ?",
-	"boxid": "34567890",
+    "token": "does anyone saw my jwt ?",
+    "boxid": "34567890",
     "report": true,
     "Call": {
     	"number": "000000000000",
