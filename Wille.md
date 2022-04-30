@@ -14,7 +14,7 @@ Sur cette page vous trouverez les références pour **Wille** suivante:
 ---
 ## Compile
 
-To use Wille, you have to go to the folder **Tools/Wille**.
+To use Wille, you have to go to the folder ``tools/Wille``.
 
 Vous trouverez à disposition un Makefile
 
@@ -478,17 +478,16 @@ Example:
 {
     "guid": "01f012e0-d01e-4321-a0b1-01c54321e321",
     "Boxes": [
-    {
-        "boxid": "01acbe5c-01d6-4101-b01f-f3a101ca8801",
-        "activity": true,
-        "severity": "normal"
-    },
-        "boxid": "02acbe5c-02d6-4102-b02f-f3a102ca8802",
-        "activity": false,
-        "severity": "low"
-    }]
+        {
+            "boxid": "01acbe5c-01d6-4101-b01f-f3a101ca8801",
+            "activity": true,
+            "severity": "normal"
+        },
+        {
+            "boxid": "02acbe5c-02d6-4102-b02f-f3a102ca8802",
+            "activity": false,
+            "severity": "low"
+        }
+    ]
 }
 ```
-
-
-
