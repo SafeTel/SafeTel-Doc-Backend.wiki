@@ -375,7 +375,8 @@ RVhistoryArray:
 Definition: Histor of calls of the authenticated user.
 Type: List<HistoryCall>
 ```
-* [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#historyCall)
+
+Referenc: [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#historyCall)
 
 Example:
 ```JSON
@@ -445,11 +446,11 @@ The Embdedd folder contain the files of the model that need to be upload:
 {
     "guid": "$RVguid",
     "Boxes": [
-    {
-        "boxid": "$RVboxid"
-        "activity": $RVactivity
-        "severity": "$RVseverity"
-    }
+        {
+            "boxid": "$RVboxid"
+            "activity": $RVactivity
+            "severity": "$RVseverity"
+        }
     ]
 }
 ```
