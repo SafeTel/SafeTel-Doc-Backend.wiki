@@ -45,29 +45,37 @@ Affiche une description de comment utiliser Wille
 
 Format:
 ```sh
-./wille help
+./wille --help
 ```
 
 Output
 
 ```sh
 Usage:
-./wille [options] argument...
+    ./wille [options] argument...
 
 Options:
-    --show      -s      Show the user configuration
-        ./wille -s <data>
 
-    --upload    -u      Upload on the database the user configuration
-        ./wille -u <data>
+    --apikey  ApiKey of the developer
+    ./wille --apikey <apikey>
 
-    --hash      -a     Hash a password
-        ./wille -a <password>
+    --show    Show the user configuration
+    ./wille --show <data>
+
+    --upload  Upload on the database the user configuration
+              Need a valid apiKey to perform this action 
+    ./wille --apikey <apikey> --upload <data>
+
+    --hash    Hash a password
+    ./wille --hash <password>
 
 Arguments:
+
     <data> The name of a user defined inside the model folder
 
     <password> Plain text password
+
+    <apikey> Plain text apikey
 ```
 
 ---
@@ -84,7 +92,7 @@ Il est important d'insérer ces données dans les fichiers de configuration du m
 
 Format:
 ```sh
-./wille hash $PWD
+./wille --hash $PWD
 ```
 
 Description de l'input:
@@ -101,7 +109,7 @@ Permet d'afficher toutes les données d'un model se trouvant dans le dossier de 
 
 Format:
 ```sh
-./wille show $NAME
+./wille --show $NAME
 ```
 
 Description de l'input:
@@ -140,7 +148,7 @@ Permet d'uploader un model sur la base de donnée de DEV.
 
 Format:
 ```sh
-./wille upload $NAME
+./wille --upload $NAME
 ```
 
 Description de l'input:
