@@ -32,3 +32,14 @@ Quick links:
 - [InternalDev.Account](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-InternalDev.Account)
 - [InternalDev.Embedded](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-InternalDev.Embeded)
 
+## Archives
+
+Magi's documentation is often archived.
+
+In these archives you can find:
+- Insomnia document
+- Swagger (HTML & PDF)
+- Magi's documenation
+
+[Magi's documenation archives](https://github.com/SafeTel/SafeTel-Doc-Backend-Archives)
+
