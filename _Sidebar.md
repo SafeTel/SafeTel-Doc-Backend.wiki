@@ -6,7 +6,7 @@
 
 ---
 
-# DevOps
+# DEVOPS
 
 [[Resume: DevOps]]
 
