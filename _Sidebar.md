@@ -4,8 +4,6 @@
 
 [[Magi]]
 
-[[Archives]]
-
 ---
 
 # DevOps
