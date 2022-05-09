@@ -9,77 +9,89 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Get Whitelist
 
-Description: Réccupère la Whitelist de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Réccupère la Whitelist de l'utilisateur authentifié
+
+Ces numéros ne seront pas pas bloqués pour l'utilisateur
+
+> HTTP Endpoint:
 ```
 GET: /account/lists/whitelist
 ```
 
-Query:
+> Query:
 ```
 Token:
 Name: token
 Example: /account/lists/Whitelist?token=
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: ListProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: List Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#list-protocol)
 
 ---
 
 ## Add to Whitelist
 
-Description: Rajoute un numéro à la Whitelist de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Rajoute un numéro à la Whitelist de l'utilisateur authentifié
+
+Ce numéro ne sera alors pas bloqué
+
+> HTTP Endpoint:
 ```
 POST: /account/lists/whitelist
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: ListProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: ListProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: List Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#list-protocol)
 
 ---
 
 ## Delete from Whitelist
 
-Description: Enlève un numéro à la Whitelist de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Enlève un numéro à la Whitelist de l'utilisateur authentifié
+
+Ce numéro sera alors potentiellement bloqué
+
+> HTTP Endpoint:
 ```
 DELETE: /account/lists/whitelist
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: ListProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: ListProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: List Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#list-protocol)
