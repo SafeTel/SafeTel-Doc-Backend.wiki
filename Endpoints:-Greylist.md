@@ -18,7 +18,7 @@ La Greylist comprends la Blacklist et la Whitelist
 GET: /account/lists/greylist
 ```
 
-Query:
+> Query:
 ```
 Token:
 Name: token
