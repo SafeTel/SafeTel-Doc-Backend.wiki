@@ -8,50 +8,60 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Register
 
-Description: Enregistre un compte
+> Description:
 
-HTTP Endpoint:
+Enregistre un compte avec diverses informations, et permets d'obtenir un token JWT
+
+Chaque compte a les informations suivantes à ça création:
+- Blacklist
+- Whitelist
+- History
+- Boxes
+
+> HTTP Endpoint:
 ```
 POST: /auth/register
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: RegisterProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: RegisterProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: Register Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Authentification#register-protocol)
 
 ---
 
 ## Login
 
-Description: Obtenir un JWT (token) à partir de données
+> Description:
 
-HTTP Endpoint:
+Obtenir un token JWT à partir d'un email et d'un mot de passe
+
+> HTTP Endpoint:
 ```
 POST: /auth/login
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: LoginProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: LoginProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: Login Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Authentification#login-protocol)
