@@ -7,24 +7,32 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Delete Account
 
-Description: Supprime le compte de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Supprime le compte de l'utilisateur authentifié
+
+Cela comprends:
+- User
+- Whitelist
+- Blacklist
+- History
+
+> HTTP Endpoint:
 ```
 DELETE: /account/delete
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: DeleteAccountProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: DeleteAccountProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: Delete Account Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account#delete-account-protocol)
