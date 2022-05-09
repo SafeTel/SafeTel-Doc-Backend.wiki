@@ -9,53 +9,57 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Get History
 
-Description: Réccupère l'History de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Réccupère l'Historique des appeles entrant et sortant, de l'utilisateur authentifié
+
+> HTTP Endpoint:
 ```
 GET: /account/lists/history
 ```
 
-Query:
+> Query:
 ```
 Token:
 Name: token
 Example: /account/lists/History?token=
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: HistoryGetProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Model: HistoryGetProtocol.Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-get-protocol)
 
 ---
 
 ## Add to History
 
-Description: Rajoute un numéro à l'History de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Rajoute un numéro à l'Historique des appels entrant et sortants, de l'utilisateur authentifié
+
+> HTTP Endpoint:
 ```
 POST: /account/lists/history
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: HistoryAdditionProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: HistoryGetProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Model: History Addition](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-addition-protocol)
 - [Data Model: HistoryGetProtocol.Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-get-protocol)
 
@@ -63,25 +67,27 @@ Reference:
 
 ## Delete from History
 
-Description: Enlève un numéro à l'History de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Enlève un numéro à l'Historique des appels sortant et entrant, de l'utilisateur authentifié
+
+> HTTP Endpoint:
 ```
 DELETE: /account/lists/history
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: HistoryDeletionProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: HistoryGetProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Model: History Deletion Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-deletion-protocol)
 - [Data Model: HistoryGetProtocol.Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#history-get-protocol)
