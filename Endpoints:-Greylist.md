@@ -7,9 +7,13 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Get Greylist
 
-Description: Réccupère la Greylist de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Réccupère la Greylist de l'utilisateur authentifié
+
+La Greylist comprends la Blacklist et la Whitelist
+
+> HTTP Endpoint:
 ```
 GET: /account/lists/greylist
 ```
@@ -21,11 +25,11 @@ Name: token
 Example: /account/lists/Greylist?token=
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: GreylistProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: Greylist Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#greylist-protocol)
