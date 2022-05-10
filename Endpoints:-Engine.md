@@ -16,6 +16,8 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 > Description:
 
+Au début d'un appel...
+
 Verifie un numéro et donne le status du blocage une box authtifiée
 
 En fonction des paramètres:
@@ -53,6 +55,8 @@ Data Model: VerifyNumberProtocol.Response
 - Avoir le token JWT du login de la Box
 
 > Description:
+
+A la fin d'un appel...
 
 Evalue le résultat d'un appel, et enregistre l'appel dans l'historique utilisateur
 
