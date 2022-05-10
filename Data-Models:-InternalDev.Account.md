@@ -11,7 +11,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### ClaimAPIKeyProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
 	"magicnumber": 42,
@@ -19,7 +19,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVmagicnumber:
 Definition: 42
@@ -30,7 +30,7 @@ Definition: Contributor's name
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"magicnumber": 42,
@@ -40,7 +40,7 @@ Example:
 
 ### ClaimAPIKeyProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"apiKey": "$RVapiKey",
@@ -48,7 +48,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVapiKey:
 Definition: API Key
@@ -59,7 +59,7 @@ Definition: Message
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"apiKey": "API Key here",
@@ -72,7 +72,7 @@ Example:
 
 ### RegisterProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
 	"magicnumber": $RVmagicnumber,
@@ -82,21 +82,21 @@ Format:
 		"username": "$RVusername",
 		"email": "$RVemail",
 		"password": "$RVpassword",
-                "CustomerInfos": {
-                    "firstName": "$RVfirstName",
-                    "lastName": "$RVlastName",
-                    "phoneNumber": "$RVphoneNumber"
-               },
-               "Localization": {
-                    "country": "$RVcountry",
-                    "region": "$RVregion",
-                    "address": "$RVaddress"
-               }
+            "CustomerInfos": {
+                "firstName": "$RVfirstName",
+                "lastName": "$RVlastName",
+                "phoneNumber": "$RVphoneNumber"
+            },
+            "Localization": {
+                "country": "$RVcountry",
+                "region": "$RVregion",
+                "address": "$RVaddress"
+            }
 	}
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVmagicnumber:
 Definition: 42
@@ -124,7 +124,7 @@ Definition: User's password
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"magicnumber": 42,
@@ -134,23 +134,23 @@ Example:
 		"username": "DevDoc",
 		"email": "dev@doc.safetel",
 		"password": "pwd",
-                "CustomerInfos": {
-                    "firstName": "Megumin",
-                    "lastName": "Konosuba",
-                    "phoneNumber": "0100000000"
-               },
-               "Localization": {
-                    "country": "Terra",
-                    "region": "4568",
-                    "address": "2 view Useless Aqua"
-               }
+            "CustomerInfos": {
+                "firstName": "Megumin",
+                "lastName": "Konosuba",
+                "phoneNumber": "0100000000"
+            },
+            "Localization": {
+                "country": "Terra",
+                "region": "4568",
+                "address": "2 view Useless Aqua"
+            }
 	}
 }
 ```
 
 ### RegisterProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"created": $RVcreated,
@@ -159,7 +159,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVcreated:
 Definition: Status of creation
@@ -174,11 +174,11 @@ Definition: JWT
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"created": true,
 	"username": "Putain j'en ai marre de cette doc",
-	"token": ""
+	"token": "j'ai envie de me pendre"
 }
 ```
