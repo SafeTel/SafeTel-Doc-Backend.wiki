@@ -11,7 +11,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### DeleteAccountProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "token": "$RVtoken",
@@ -19,10 +19,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 
 RVusername:
@@ -30,7 +30,7 @@ Definition: Username of the account
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "token": "place a jwt here",
@@ -40,21 +40,21 @@ Example:
 
 ### DeleteAccountProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
     "deleted": $RVdeleted
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVdeleted:
 Definition: Status of deletion
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
      "deleted": true
