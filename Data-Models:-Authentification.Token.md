@@ -12,21 +12,21 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### TokenCheckProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"validity": $RVvalidity
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVvalidity:
 Definition: Validity of the JWT sent
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"validity": true
@@ -38,21 +38,21 @@ Example:
 
 ### TokenResetProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"token": "$RVtoken"
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"token": "JWT here"
