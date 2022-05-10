@@ -7,9 +7,11 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Delete Account
 
-> Description:
+> Requirement(s):
 
 **Requirement:** Avoir un compte et en avoir le token JWT
+
+> Description:
 
 Supprime le compte de l'utilisateur authentifié
 
