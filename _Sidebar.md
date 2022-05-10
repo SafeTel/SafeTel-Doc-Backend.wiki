@@ -6,7 +6,7 @@
 
 ---
 
-> # DEVOPS
+# DEVOPS
 
 [[Resume: DevOps]]
 
@@ -24,7 +24,7 @@
 
 # ENDPOINTS
 
-# [[Resume: Account]]
+> # [[Resume: Account]]
 
 [[Endpoints: Account]]
 
@@ -49,7 +49,7 @@
 [[Data Models: Account.Lists]]
 
 ---
-# [[Resume: Authentification]]
+> # [[Resume: Authentification]]
 
 [[Endpoints: Authentification]]
 
@@ -69,14 +69,14 @@
 [[Data Models: Authentification.LostPassword]]
 
 ---
-# [[Resume: Engine]]
+> # [[Resume: Engine]]
 
 [[Endpoints: Engine]]
 
 [[Data Models: Engine]]
 
 ---
-# [[Resume: Embedded]]
+> # [[Resume: Embedded]]
 
 [[Endpoints: Embedded]]
 
@@ -89,7 +89,7 @@
 [[Data Models: Embedded.Link]]
 
 ---
-# [[Resume: InternalDev]]
+> # [[Resume: InternalDev]]
 
 [[Endpoints: InternalDev]]
 
