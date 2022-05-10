@@ -14,7 +14,7 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 Permets d'obtenir des informations de l'utilisateur authentifié
 
-Vous pouvez retrouver les informations de l'utilisateur: [GetInfosProtocol.Response](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Account.Infos#getinfosprotocolresponse)
+Ces informations ne comprennent pas les informations sensibles (mot de passe, adresse mail, ect...)
 
 > HTTP Endpoint:
 ```
