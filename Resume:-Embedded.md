@@ -23,4 +23,4 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 
 ---
 > ## Sous domaines:
-- [Embedded.Link]()
+- [Embedded.Link](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-Embedded.Link)
