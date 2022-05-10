@@ -14,7 +14,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### GetInfosProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"email": "$RVemail",
@@ -32,7 +32,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVemail:
 Definition: Email linked to the account.
@@ -67,7 +67,7 @@ Definition: Adress of the user.
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"email": "asukathebest@bbbb.cccc",
@@ -90,7 +90,7 @@ Example:
 
 ### UpdateEPasswordProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
 	"token": "$RVtoken",
@@ -99,10 +99,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 
 RVoldpassword:
@@ -114,7 +114,7 @@ Definition: New password
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"token": "place jwt here",
@@ -125,21 +125,21 @@ Example:
 
 ### UpdateEmailProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"updated": $RVupdated
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVupdated:
 Definition: Status of updation
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"updated": false
@@ -152,7 +152,7 @@ Example:
 
 ### UpdateEmailProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
 	"token": "$RVtoken",
@@ -160,10 +160,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 
 RVemail:
@@ -171,7 +171,7 @@ Definition: New email
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "token": "place a jwt here",
@@ -181,21 +181,21 @@ Example:
 
 ### UpdateEmailProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"updated": $RVupdated
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVupdated:
 Definition: Status of updation
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"updated": false
@@ -208,7 +208,7 @@ Example:
 
 ### UpdateInfosProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "token": "$RVtoken",
@@ -225,10 +225,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 
 RVusername:
@@ -260,7 +260,7 @@ Definition: Adress of the user.
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "token": "place a JWT here",
@@ -279,21 +279,21 @@ Example:
 
 ### UpdateInfosProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"updated": $RVupdated
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVupdated:
 Definition: Status of updation
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"updated": false
