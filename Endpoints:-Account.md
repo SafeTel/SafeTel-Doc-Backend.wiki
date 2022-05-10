@@ -11,11 +11,12 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 Supprime le compte de l'utilisateur authentifié
 
-Cela comprends:
+La délétion d'un compte comprends:
 - User
 - Whitelist
 - Blacklist
 - History
+- Boxes
 
 > HTTP Endpoint:
 ```
