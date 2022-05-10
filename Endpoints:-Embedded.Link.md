@@ -6,24 +6,28 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 ---
 ## Claim Box
 
-Description: Permets à un utilisateur de réclamé une box
+> Description:
 
-HTTP Endpoint:
+Permets à un utilisateur de lier une Box grâce à son Box ID
+
+**WARNING:** Cette opération ne peut être effectuée une seule et unique fois par Box
+
+> HTTP Endpoint:
 ```
 POST: /embedded/link/claim-box
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: ClaimBox.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: ClaimBox.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: Claim Box Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded.Link#claum-box-protocol)
