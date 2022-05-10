@@ -10,9 +10,11 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Get Infos
 
-> Description:
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
 
-**Requirement:** Avoir un compte et en avoir le token JWT
+> Description:
 
 Permets d'obtenir des informations de l'utilisateur authentifié
 
@@ -43,9 +45,11 @@ Data Model: GetInfosProtocol.Response
 
 ## Update Password
 
-> Description:
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
 
-**Requirement:** Avoir un compte et en avoir le token JWT
+> Description:
 
 Modifie le mot de passe de l'utilisateur authentifié à partir de l'ancien mot de passe
 
@@ -74,9 +78,11 @@ Data Model: UpdatePasswordProtocol.Response
 ---
 ## Update Email
 
-> Description:
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
 
-**Requirement:** Avoir un compte et en avoir le token JWT
+> Description:
 
 Modifier l'email de l'utilisateur authentifié
 
@@ -104,9 +110,11 @@ Data Model: UpdateEmailProtocol.Response
 
 ## Update Infos
 
-> Description:
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
 
-**Requirement:** Avoir un compte et en avoir le token JWT
+> Description:
 
 Modifier les informations de l'utilisateur authentifié
 
@@ -129,19 +137,3 @@ Data Model: UpdateInfosProtocol.Response
 
 > Reference:
 - [Data Models: Update Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Infos#update-infos-protocol)
-
-```
-Token:
-Name: token
-Example: /account/infos/getInfos?token=
-```
-
-> HTTP response if successful:
-```
-Format: JSON
-Data Model: GetInfosProtocol.Response
-```
-
-> Reference:
-- [Data Models: Get Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Infos#get-infos-protocol)
-
