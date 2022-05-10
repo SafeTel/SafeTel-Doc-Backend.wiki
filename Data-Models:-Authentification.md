@@ -12,7 +12,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### RegisterProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "magicnumber": $RVmagicnumber,
@@ -32,7 +32,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVmagicnumber:
 Definition: 42
@@ -97,7 +97,7 @@ Example:
 
 ### RegisterProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"created": $RVcreated,
@@ -106,7 +106,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVcreated:
 Definition: Status of creation
@@ -117,7 +117,7 @@ Definition: Username of the account
 Type: string
 
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 ```
 
@@ -135,7 +135,7 @@ Example:
 
 ### LoginProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "magicnumber": $RVmagicnumber,
@@ -144,7 +144,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVmagicnumber:
 Definition: 42
@@ -170,7 +170,7 @@ Example:
 
 ### LoginProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"username": "$RVusername",
@@ -178,7 +178,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVusername:
 Definition: Username of the account
