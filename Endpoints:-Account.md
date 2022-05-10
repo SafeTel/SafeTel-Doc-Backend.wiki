@@ -8,10 +8,8 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 ## Delete Account
 
 > Requirement(s):
-
-Avoir un compte
-
-Avoir le token JWT
+- Avoir un compte
+- Avoir le token JWT
 
 > Description:
 
