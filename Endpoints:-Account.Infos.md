@@ -12,6 +12,8 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 > Description:
 
+**Requirement:** Avoir un compte et en avoir le token JWT
+
 Permets d'obtenir des informations de l'utilisateur authentifié
 
 Ces informations ne comprennent pas les informations sensibles (mot de passe, adresse mail, ect...)
@@ -43,6 +45,8 @@ Data Model: GetInfosProtocol.Response
 
 > Description:
 
+**Requirement:** Avoir un compte et en avoir le token JWT
+
 Modifie le mot de passe de l'utilisateur authentifié à partir de l'ancien mot de passe
 
 L'ancien mot de passe est à écrire à la main de la part de l'utilisateur
@@ -72,6 +76,8 @@ Data Model: UpdatePasswordProtocol.Response
 
 > Description:
 
+**Requirement:** Avoir un compte et en avoir le token JWT
+
 Modifier l'email de l'utilisateur authentifié
 
 > HTTP Endpoint:
@@ -99,6 +105,8 @@ Data Model: UpdateEmailProtocol.Response
 ## Update Infos
 
 > Description:
+
+**Requirement:** Avoir un compte et en avoir le token JWT
 
 Modifier les informations de l'utilisateur authentifié
 
