@@ -9,50 +9,61 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Verify Number
 
-Description: Verifie un numéro et donne le status de blocage
+> Description:
 
-HTTP Endpoint:
+Verifie un numéro et donne le status du blocage une box authtifiée
+
+En fonction des paramètres:
+- severity
+- acitivy
+De la box requêtant le résulat diffère
+
+> HTTP Endpoint:
 ```
 POST: /engine/verify-number
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: VerifyNumberProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: VerifyNumberProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Verify Number Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#verify-number-protocol)
 
 ---
 
 ## Evaluate Call
 
-Description: Evalue le résultat d'un appel
+> Description:
 
-HTTP Endpoint:
+Evalue le résultat d'un appel, et enregistre l'appel dans l'historique utilisateur
+
+En prenant acte des choix de signalement de l'utilisateur
+
+> HTTP Endpoint:
 ```
 POST: /engine/evaluate-call
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: EvaluateCallProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: EvaluateCallProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Evaluate Call Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#evaluate-call-protocol)
