@@ -10,7 +10,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### HealthCheckProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"healthCheck": $
@@ -19,7 +19,7 @@ Format:
 
 **WARNING:** Not describing RV for security purposes, to get this documentation contact a Backend Developer
 
-Example:
+> Example:
 ```JSON
 {
 	"healthCheck": $
