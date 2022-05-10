@@ -9,21 +9,21 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ### ResetPasswordProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "email": "$RVemail"
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVemail:
 Definition: Email linked to the account.
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "email": "safetel@doc.com"
@@ -32,21 +32,21 @@ Example:
 
 ### ResetPasswordProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
     "mailsent": $RVmailsent
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVmailsent:
 Definition: Status of the mail
 Type: bool
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "mailsent": true
@@ -59,7 +59,7 @@ Example:
 
 ### UpdateLostPassword.Request
 
-Format:
+> Format:
 ```JSON
 {
 	"token": "$RVtoken",
@@ -67,7 +67,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
 Definition: JWT, from the Rset Password uri
@@ -78,7 +78,7 @@ Definition: New password
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"token": "place jwt here",
@@ -88,21 +88,21 @@ Example:
 
 ### UpdateLostPassword.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"passwordupdated": $RVpasswordupdated
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVpasswordupdated:
 Definition: Status of the password
 Type: bool
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"passwordupdated": true
