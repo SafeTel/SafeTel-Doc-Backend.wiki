@@ -32,7 +32,7 @@
 
 [[Data Models: Account]]
 
-> ## [[Resume: Account.Infos]]
+> [[Resume: Account.Infos]]
 
 [[Endpoints: Account.Infos]]
 
