@@ -38,7 +38,7 @@
 
 [[Data Models: Account.Infos]]
 
-## [[Resume: Account.Lists]]
+> ## [[Resume: Account.Lists]]
 
 [[Endpoints: Blacklist]]
 
@@ -59,13 +59,13 @@
 [[Data Models: Authentification]]
 
 
-## [[Resume: Authentification.Token]]
+> ## [[Resume: Authentification.Token]]
 
 [[Endpoints: Authentification.Token]]
 
 [[Data Models: Authentification.Token]]
 
-## [[Resume: Authentification.LostPassword]]
+> ## [[Resume: Authentification.LostPassword]]
 
 [[Endpoints: Authentification.LostPassword]]
 
@@ -87,7 +87,7 @@
 
 [[Data Models: Embedded]]
 
-## [[Resume: Embedded.Link]]
+> ## [[Resume: Embedded.Link]]
 
 [[Endpoints: Embedded.Link]]
 
@@ -102,14 +102,14 @@
 [[Data Models: InternalDev]]
 
 
-## [[Resume: InternalDev.Account]]
+> ## [[Resume: InternalDev.Account]]
 
 [[Endpoints: InternalDev.Account]]
 
 [[Data Models: InternalDev.Account]]
 
 
-## [[Resume: InternalDev.Embeded]]
+> ## [[Resume: InternalDev.Embeded]]
 
 [[Endpoints: InternalDev.Embeded]]
 
