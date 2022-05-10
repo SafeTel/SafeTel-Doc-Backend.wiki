@@ -16,7 +16,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### ListProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "token": "$RVtoken",
@@ -24,10 +24,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: tokne JWT
 Type: string
 
 RVnumber:
@@ -35,7 +35,7 @@ Definition: Phone number
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "token": "place a jwt here",
@@ -45,7 +45,7 @@ Example:
 
 ### ListProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
     "Blacklist": $RVBlacklist
@@ -57,7 +57,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVBlacklist:
 Definition: Blacklist of the authenticated user
@@ -68,7 +68,7 @@ Definition: Whitelist of the authenticated user
 Type: List<string>
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "Blacklist": [
@@ -93,7 +93,7 @@ Example:
 
 ### GreylistProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
     "Blacklist": $RVBlacklist,
@@ -101,7 +101,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVBlacklist:
 Definition: Blacklist of the authenticated user
@@ -112,7 +112,7 @@ Definition: Whitelist of the authenticated user
 Type: List<string>
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "Blacklist": [
@@ -131,11 +131,11 @@ Example:
 ---
 ## History
 
-/!\ Cette catégorie modèle est là a des fin de compréhension et non d'Infrastructure /!\
+/!\ **Cette catégorie modèle est là a des fin de compréhension et non d'Infrastructure** /!\
 
 ### HistoryCall
 
-Format:
+> Format:
 ```JSON
 {
     "number": "$RVnumber",
@@ -144,7 +144,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVnumber:
 Definition: Number of the history call
@@ -160,7 +160,7 @@ Definition: Time of the history call
 Type: int
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "number": "00 00 00 00 00",
@@ -174,21 +174,21 @@ Example:
 
 ### HistoryGet Protocol.Response
 
-Format:
+> Format:
 ```JSON
 {
     "History": $RVHistory
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVHistory:
 Definition: History of the authenticated user
 Type: List<HistoryCall>
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "History": [{
@@ -212,7 +212,7 @@ Example:
 
 ### HistoryAdditionProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "token": "$RVtoken",
@@ -220,10 +220,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: tokne JWT
 Type: string
 
 RVHistoryCall:
@@ -231,7 +231,7 @@ Definition: History call to add
 Type: History Call
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "token": "place a JWT here",
@@ -248,7 +248,7 @@ Example:
 
 ### HistoryDeletionProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "token": "$RVtoken",
@@ -257,10 +257,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 
 RVnumber:
@@ -272,7 +272,7 @@ Definition: Time of the History Call to delete from the History
 Type: int
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "token": "place a JWT here",
