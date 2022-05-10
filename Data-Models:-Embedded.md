@@ -13,21 +13,21 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### LoginBoxProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "boxid": "$RVboxid"
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVboxid:
 Definition: Box ID
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "boxid": "11acbe5c-docexample-f3a114ca8812"
@@ -36,21 +36,21 @@ Example:
 
 ### LoginBoxProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"token": "$RVtoken"
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"token": "oh god look it's a token"
@@ -62,7 +62,7 @@ Example:
 
 ### BoxInfosProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
     "Boxes": [
@@ -75,7 +75,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVboxid:
 Definition: Box ID
@@ -90,15 +90,15 @@ Definition: Severity Mode
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "Boxes": [
-	{
-	    "boxid": "11acbe5c-79d6-4117-b64f-f3a114ca8812",
-	    "activity": true,
-	    "severity": "Normal"
-	}
+        {
+            "boxid": "11acbe5c-79d6-4117-b64f-f3a114ca8812",
+            "activity": true,
+            "severity": "Normal"
+        }
     ]
 }
 ```
@@ -108,7 +108,7 @@ Example:
 
 ### UpdateActivity.Request
 
-Format:
+> Format:
 ```JSON
 {
 	"token": "$RVtoken",
@@ -117,10 +117,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 
 RVboxid:
@@ -132,7 +132,7 @@ Definition: Activity Status
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"token": "sleepy jwt",
@@ -143,21 +143,21 @@ Example:
 
 ### UpdateActivity.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"updated": $RVupdated
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVupdated:
 Definition: Update Status
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"updated": true
@@ -169,7 +169,7 @@ Example:
 
 ### UpdateSeverity.Request
 
-Format:
+> Format:
 ```JSON
 {
 	"token": "$RVtoken",
@@ -178,10 +178,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 
 RVboxid:
@@ -194,10 +194,10 @@ Values: None / Blacklist / Normal / High / Max
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
-	"token": "sleepy jwt",
+	"token": "the eip is the worst work experience i ever had, like really",
 	"boxid": "1234567890",
 	"severity": "normal"
 }
@@ -205,21 +205,21 @@ Example:
 
 ### UpdateSeverity.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"updated": $RVupdated
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVupdated:
 Definition: Update Status
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"updated": true
