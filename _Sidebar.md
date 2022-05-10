@@ -1,4 +1,4 @@
-# INTRO
+> # INTRO
 
 [[Home]]
 
@@ -6,7 +6,7 @@
 
 ---
 
-# DEVOPS
+> # DEVOPS
 
 
 > [[Resume: DevOps]]
@@ -23,7 +23,7 @@
 
 ---
 
-# ENDPOINTS
+> # ENDPOINTS
 
 
 > # [[Resume: Account]]
