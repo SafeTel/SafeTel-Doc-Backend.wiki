@@ -10,21 +10,21 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### UpdateAvaibalityProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
 	"version": $RVversion
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVversion:
 Definition: Version
 Type: float
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"version": 1.0
@@ -33,21 +33,21 @@ Example:
 
 ### UpdateAvaibalityProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"update": $RVupdate
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVupdate:
 Definition: Define if the embeded needs a update
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"update": true
