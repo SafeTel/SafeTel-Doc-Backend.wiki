@@ -9,6 +9,10 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Get History
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+
 > Description:
 
 Réccupère l'Historique des appeles entrant et sortant, de l'utilisateur authentifié
@@ -38,6 +42,10 @@ Data Model: HistoryGetProtocol.Response
 
 ## Add to History
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+
 > Description:
 
 Rajoute un numéro à l'Historique des appels entrant et sortants, de l'utilisateur authentifié
@@ -66,6 +74,10 @@ Data Model: HistoryGetProtocol.Response
 ---
 
 ## Delete from History
+
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
 
 > Description:
 
