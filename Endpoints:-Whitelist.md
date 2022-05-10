@@ -9,6 +9,10 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Get Whitelist
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+
 > Description:
 
 Réccupère la Whitelist de l'utilisateur authentifié
@@ -40,6 +44,10 @@ Data Model: ListProtocol.Response
 
 ## Add to Whitelist
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+
 > Description:
 
 Rajoute un numéro à la Whitelist de l'utilisateur authentifié
@@ -69,6 +77,10 @@ Data Model: ListProtocol.Response
 ---
 
 ## Delete from Whitelist
+
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
 
 > Description:
 
