@@ -10,7 +10,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### ClaumBoxProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "token": "$RVtoken",
@@ -18,10 +18,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 
 RVboxid:
@@ -29,7 +29,7 @@ Definition: Box ID
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "token": "myprofjustsaidthatvariablesinitialisationdoesntmatterkek",
@@ -39,21 +39,21 @@ Example:
 
 ### ClaumBoxProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"linked": $RVlinked
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVlinked:
 Definition: Link status
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"linked": true
