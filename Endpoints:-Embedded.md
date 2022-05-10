@@ -10,72 +10,78 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 ---
 ## Box Infos
 
-Description: Permets d'obtenir les informations de Box pour un utilisateur
+> Description:
 
-HTTP Endpoint:
+Permets d'obtenir les informations de Box pour un utilisateur authentifié
+
+> HTTP Endpoint:
 ```
 GET: /embedded/box-infos
 ```
 
-Query:
+> Query:
 ```
 Token:
 Name: token
 Example: /embedded/box-infos?token=
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: BoxInfos.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: Box Infos Protocol]()
 
 ---
 ## Login Box
 
-Description: Permets à une Box d'obtenir un token d'authentification
+> Description:
 
-HTTP Endpoint:
+Permets à une Box d'obtenir un token JWT
+
+> HTTP Endpoint:
 ```
 POST: /embedded/login-box
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: LoginBoxProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: LoginBoxProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: Login Box Protocol]()
 
 ---
 ## Update
 
-Description: Permets de savoir si une mise à jour OTA est disponible pour l'embarqué
+> Description:
+
+Permets de savoir si une mise à jour OTA est disponible pour une box
 
 **WARNING:** This endpoint is a placeholder, so there is no Model
 
-HTTP Endpoint:
+> HTTP Endpoint:
 ```
 POST: /embedded/update
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 ```
@@ -83,49 +89,57 @@ Format: JSON
 ---
 ## Update Activity
 
-Description: Permets de mettre à jour le status d'activité d'une Box de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Permets de mettre à jour le status d'activité d'une Box de l'utilisateur authentifié
+
+L'activité a une influence sur le blocage des numéros
+
+> HTTP Endpoint:
 ```
 POST: /embedded/update-activity
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: UpdateActivityProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: UpdateActivityProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: Update Activity Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#update-activity-protocol)
 
 ---
 ## Update Severity
 
-Description: Permets de mettre à jour le status de severitée d'une Box de l'utilisateur authentifié
+> Description:
 
-HTTP Endpoint:
+Permets de mettre à jour le status de severitée d'une Box de l'utilisateur authentifié
+
+La sévéritée a une influence sur le blocage des numéros
+
+> HTTP Endpoint:
 ```
 POST: /embedded/update-severity
 ```
 
-Body:
+> Body:
 ```
 Format: JSON
 Data Model: UpdateSeverityProtocol.Request
 ```
 
-HTTP response if successful:
+> HTTP response if successful:
 ```
 Format: JSON
 Data Model: UpdateSeverityProtocol.Response
 ```
 
-Reference:
+> Reference:
 - [Data Models: Update Severity Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#update-severity-protocol)
