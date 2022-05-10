@@ -10,7 +10,7 @@ You can select a documentation page, using the sidebar.
 
 You can find documentation about [the architecture of Magi](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Magi).
 
-## Endpoints
+> ## Endpoints
 
 Here is a light map of endpoints and subdomains:
 
@@ -30,7 +30,7 @@ Quick links:
 - [InternalDev.Account](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-InternalDev.Account)
 - [InternalDev.Embedded](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-InternalDev.Embeded)
 
-## Archives
+> ## Archives
 
 Magi's documentation is often archived.
 
