@@ -1,7 +1,5 @@
 # INTRO
 
----
-
 [[Home]]
 
 [[Magi]]
@@ -10,7 +8,6 @@
 
 # DEVOPS
 
----
 
 [[Resume: DevOps]]
 
@@ -28,7 +25,6 @@
 
 # ENDPOINTS
 
----
 
 > # [[Resume: Account]]
 
