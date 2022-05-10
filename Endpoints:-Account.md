@@ -9,6 +9,8 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 > Description:
 
+**Requirement:** Avoir un compte et en avoir le token JWT
+
 Supprime le compte de l'utilisateur authentifié
 
 La délétion d'un compte comprends:
