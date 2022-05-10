@@ -8,11 +8,13 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Health Check
 
+> Requirement(s):
+- Avoir un compte Admin ou Dev
+- Avoir le token JWT
+
 > Description:
 
 Renvoie des informations sur le status Software & Environement de Magi
-
-**WARNING:** This protocol requires a **Admin** or **Dev** JWT
 
 > HTTP Endpoint:
 ```
