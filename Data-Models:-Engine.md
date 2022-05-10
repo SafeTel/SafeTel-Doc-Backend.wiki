@@ -11,7 +11,7 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 
 ### VerifyNumberProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
 	"token": "$RVtoken",
@@ -20,10 +20,10 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
-Definition: JWT
+Definition: token JWT
 Type: string
 
 RVboxid:
@@ -35,7 +35,7 @@ Definition: Number to verify
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"token": "2345678901",
@@ -46,21 +46,21 @@ Example:
 
 ### VerifyNumberProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"block": $RVblock
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVblock:
 Definition: Status of block
 Type: boolean
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"block": true
@@ -72,7 +72,7 @@ Example:
 
 ### EvaluateCallProtocol.Request
 
-Format:
+> Format:
 ```JSON
 {
     "token": "$RVtoken",
@@ -86,7 +86,7 @@ Format:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVtoken:
 Definition: JWT
@@ -97,7 +97,7 @@ Definition: Box ID
 Type: string
 
 RVreport:
-Definition: Report
+Definition: User's decision for report
 Type: bool
 
 RVnumber:
@@ -114,7 +114,7 @@ Definition: Timestamp of the start of the call
 Type: int
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "token": "does anyone saw my jwt ?",
@@ -130,21 +130,21 @@ Example:
 
 ### EvaluateCallProtocol.Response
 
-Format:
+> Format:
 ```JSON
 {
 	"message": $RVmessage
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVmessage:
-Definition: Status of the evluation
+Definition: Status of the evaluation
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"message": "OK"
