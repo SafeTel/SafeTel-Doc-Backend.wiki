@@ -45,6 +45,8 @@ Data Model: GetInfosProtocol.Response
 
 Modifie le mot de passe de l'utilisateur authentifié à partir de l'ancien mot de passe
 
+L'ancien mot de passe est à écrire à la main de la part de l'utilisateur
+
 > HTTP Endpoint:
 ```
 PATCH: /account/infos/update-password
