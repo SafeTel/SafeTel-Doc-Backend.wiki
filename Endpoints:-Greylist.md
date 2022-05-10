@@ -7,6 +7,10 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Get Greylist
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+
 > Description:
 
 Réccupère la Greylist de l'utilisateur authentifié
