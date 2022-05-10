@@ -75,7 +75,7 @@ Definition: Adress of the user.
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "magicnumber": 42,
@@ -121,7 +121,7 @@ Definition: token JWT
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"created": true,
@@ -159,7 +159,7 @@ Definition: Password of the user to register
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "magicnumber": 42,
@@ -189,7 +189,7 @@ Definition: JWT
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
 	"username": "Megumin",
