@@ -10,13 +10,13 @@
 
 [[Resume: DevOps]]
 
-## [[Resume: Tools]]
+> ## [[Resume: Tools]]
 
 [[WILLE]]
 
 [[Amane]]
 
-## [[Resume: Deployment]]
+> ## [[Resume: Deployment]]
 
 [[Deployment: automatic deployment]]
 
@@ -30,7 +30,7 @@
 
 [[Data Models: Account]]
 
-## [[Resume: Account.Infos]]
+> ## [[Resume: Account.Infos]]
 
 [[Endpoints: Account.Infos]]
 
