@@ -9,6 +9,11 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Verify Number
 
+> Requirement(s):
+- Avoir un compte
+- Avoir une Box liée au compte
+- Avoir le token JWT du login de la Box
+
 > Description:
 
 Verifie un numéro et donne le status du blocage une box authtifiée
@@ -41,6 +46,11 @@ Data Model: VerifyNumberProtocol.Response
 ---
 
 ## Evaluate Call
+
+> Requirement(s):
+- Avoir un compte
+- Avoir une Box liée au compte
+- Avoir le token JWT du login de la Box
 
 > Description:
 
