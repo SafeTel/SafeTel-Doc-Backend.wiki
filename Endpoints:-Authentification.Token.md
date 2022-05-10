@@ -8,6 +8,10 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Check Token
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+
 > Description:
 
 Définit la validité d'un token JWT
@@ -38,6 +42,10 @@ Data Model: TokenCheckProtocol.Response
 ---
 
 ## Reset Token
+
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
 
 > Description:
 
