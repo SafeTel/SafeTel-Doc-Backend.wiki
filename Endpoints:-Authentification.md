@@ -42,9 +42,12 @@ Data Model: RegisterProtocol.Response
 
 ## Login
 
+> Requirement(s):
+- Avoir un compte
+
 > Description:
 
-Obtenir un token JWT à partir d'un email et d'un mot de passe
+Obtenir un token JWT à partir d'un email et d'un mot de passe, d'un compte existant
 
 > HTTP Endpoint:
 ```
