@@ -9,15 +9,15 @@
 # DEVOPS
 
 
-[[Resume: DevOps]]
+> [[Resume: DevOps]]
 
-> ## [[Resume: Tools]]
+> [[Resume: Tools]]
 
 [[WILLE]]
 
 [[Amane]]
 
-> ## [[Resume: Deployment]]
+> [[Resume: Deployment]]
 
 [[Deployment: automatic deployment]]
 
