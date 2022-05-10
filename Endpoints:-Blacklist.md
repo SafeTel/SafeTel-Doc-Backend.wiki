@@ -9,6 +9,10 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Get Blacklist
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+
 > Description:
 
 Réccupère la Blacklist de l'utilisateur authentifié
@@ -40,6 +44,10 @@ Data Model: ListProtocol.Response
 
 ## Add to Blacklist
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+
 > Description:
 
 Rajoute un numéro à la Blacklist de l'utilisateur authentifié
@@ -69,6 +77,10 @@ Data Model: ListProtocol.Response
 ---
 
 ## Delete from Blacklist
+
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
 
 > Description:
 
