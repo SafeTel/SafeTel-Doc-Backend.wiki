@@ -10,6 +10,10 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 ---
 ## Box Infos
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+
 > Description:
 
 Permets d'obtenir les informations de Box pour un utilisateur authentifié
@@ -37,6 +41,11 @@ Data Model: BoxInfos.Response
 
 ---
 ## Login Box
+
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+- Avoir une Box lié à un compte
 
 > Description:
 
@@ -89,6 +98,11 @@ Format: JSON
 ---
 ## Update Activity
 
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+- Avoir une Box lié à un compte
+
 > Description:
 
 Permets de mettre à jour le status d'activité d'une Box de l'utilisateur authentifié
@@ -117,6 +131,11 @@ Data Model: UpdateActivityProtocol.Response
 
 ---
 ## Update Severity
+
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+- Avoir une Box lié à un compte
 
 > Description:
 
