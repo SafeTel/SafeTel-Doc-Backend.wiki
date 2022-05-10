@@ -9,6 +9,9 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 ## Claim API Key
 
+> Requirement(s):
+- Etre certifié en tant que contributeur
+
 > Description:
 
 Effectue une demande d'Api Key
@@ -38,6 +41,9 @@ Data Model: ClaimAPIKeyProtocol.Response
 ---
 
 ## Register
+
+> Requirement(s):
+- Avoir une Api Key
 
 > Description:
 
