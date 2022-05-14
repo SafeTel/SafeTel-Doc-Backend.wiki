@@ -6,9 +6,9 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 - [Claim Box Protocol]()
 
 ---
-## Claum Box Protocol
+## Claim Box Protocol
 
-### ClaumBoxProtocol.Request
+### ClaimBoxProtocol.Request
 
 > Format:
 ```JSON
@@ -37,7 +37,7 @@ Type: string
 }
 ```
 
-### ClaumBoxProtocol.Response
+### ClaimBoxProtocol.Response
 
 > Format:
 ```JSON
