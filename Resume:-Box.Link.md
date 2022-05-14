@@ -6,8 +6,8 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 
 ---
 
-> ### [Endpoints: Box.Link:]()
-- [Claim Box]()
+> ### [Endpoints: Box.Link:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-Box.Link)
+- [Claim Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Box.Link#claim-box)
 
 ---
 
