@@ -116,10 +116,3 @@
 [[Endpoints: InternalDev.Account]]
 
 [[Data Models: InternalDev.Account]]
-
-
-> [[Resume: InternalDev.Embeded]]
-
-[[Endpoints: InternalDev.Embeded]]
-
-[[Data Models: InternalDev.Embeded]]
