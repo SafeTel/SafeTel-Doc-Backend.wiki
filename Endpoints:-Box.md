@@ -35,7 +35,7 @@ Data Model: BoxInfos.Response
 ```
 
 > Reference:
-- [Data Models: Box Infos Protocol]()
+- [Data Models: Box Infos Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Box#box-infos-protocol)
 
 ---
 ## Update Activity
@@ -69,7 +69,7 @@ Data Model: UpdateActivityProtocol.Response
 ```
 
 > Reference:
-- [Data Models: Update Activity Protocol]()
+- [Data Models: Update Activity Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Box#update-activity-protocol)
 
 ---
 ## Update Severity
@@ -103,4 +103,4 @@ Data Model: UpdateSeverityProtocol.Response
 ```
 
 > Reference:
-- [Data Models: Update Severity Protocol]()
+- [Data Models: Update Severity Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Box#update-severity-protocol)
