@@ -2,6 +2,7 @@
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Login Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#login-box)
+- [Reverse Evaluation]()
 
 ---
 ## Login Box
@@ -34,3 +35,39 @@ Data Model: LoginBoxProtocol.Response
 
 > Reference:
 - [Data Models: Login Box Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Embedded#login-box-protocol)
+
+---
+## Reverse Evluation
+
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+- Avoir une Box lié à un compte
+
+> Description:
+
+Permets d'inverser une évluation faite par [/engine/evaluate-call](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Engine#evaluate-call)
+
+Le numéro sera notamment ajouté ou retirer de la Blacklist de l'utilisateur authentifié en fonction
+
+
+> HTTP Endpoint:
+```
+POST: /embedded/reverse-evaluation
+```
+
+> Body:
+```
+Format: JSON
+Data Model: ReverseEvaluationProtocol.Request
+```
+
+> HTTP response if successful:
+```
+Format: JSON
+Data Model: ReverseEvaluationProtocol.Response
+```
+
+> Reference:
+- [Data Models: Reverse Evaluation Protocol]()
+
