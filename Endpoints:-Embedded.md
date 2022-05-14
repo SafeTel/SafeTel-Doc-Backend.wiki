@@ -69,5 +69,5 @@ Data Model: ReverseEvaluationProtocol.Response
 ```
 
 > Reference:
-- [Data Models: Reverse Evaluation Protocol]()
+- [Data Models: Reverse Evaluation Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Embedded#reverse-evaluation-protocol)
 
