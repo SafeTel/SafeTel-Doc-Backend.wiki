@@ -1,9 +1,9 @@
 # Endpoints: Box
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Box Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#box-infos)
-- [Update Activity](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update-activity)
-- [Update Severity](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#update-severity)
+- [Box Infos](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Box#box-infos)
+- [Update Activity](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Box#update-activity)
+- [Update Severity](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Box#update-severity)
 
 ---
 ## Box Infos
