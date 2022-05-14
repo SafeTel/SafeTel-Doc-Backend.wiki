@@ -38,30 +38,6 @@ Data Model: BoxInfos.Response
 - [Data Models: Box Infos Protocol]()
 
 ---
-## Update
-
-> Description:
-
-Permets de savoir si une mise à jour OTA est disponible pour une box
-
-**WARNING:** This endpoint is a placeholder, so there is no Model
-
-> HTTP Endpoint:
-```
-POST: /embedded/update
-```
-
-> Body:
-```
-Format: JSON
-```
-
-> HTTP response if successful:
-```
-Format: JSON
-```
-
----
 ## Update Activity
 
 > Requirement(s):
