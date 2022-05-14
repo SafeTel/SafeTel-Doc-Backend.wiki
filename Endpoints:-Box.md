@@ -18,7 +18,7 @@ Permets d'obtenir les informations de Box pour un utilisateur authentifié
 
 > HTTP Endpoint:
 ```
-GET: /embedded/box-infos
+GET: /box/box-infos
 ```
 
 > Query:
@@ -53,7 +53,7 @@ L'activité a une influence sur le blocage des numéros
 
 > HTTP Endpoint:
 ```
-POST: /embedded/update-activity
+POST: /box/update-activity
 ```
 
 > Body:
@@ -87,7 +87,7 @@ La sévéritée a une influence sur le blocage des numéros
 
 > HTTP Endpoint:
 ```
-POST: /embedded/update-severity
+POST: /box/update-severity
 ```
 
 > Body:
