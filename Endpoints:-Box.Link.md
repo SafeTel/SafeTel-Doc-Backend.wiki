@@ -19,7 +19,7 @@ Permets à un utilisateur de lier une Box grâce à son Box ID
 
 > HTTP Endpoint:
 ```
-POST: /embedded/link/claim-box
+POST: /box/link/claim-box
 ```
 
 > Body:
