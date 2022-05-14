@@ -11,5 +11,5 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 
 ---
 
-> ### [Data Models: Box.Link:]()
-- [Claim Box Protocol]()
+> ### [Data Models: Box.Link:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints%3A-Box.Link)
+- [Claim Box Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Box.Link#claim-box-protocol)
