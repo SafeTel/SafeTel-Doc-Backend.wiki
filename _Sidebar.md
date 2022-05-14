@@ -94,12 +94,6 @@
 
 [[Data Models: Embedded]]
 
-> [[Resume: Embedded.Link]]
-
-[[Endpoints: Embedded.Link]]
-
-[[Data Models: Embedded.Link]]
-
 
 
 > # [[Resume: Engine]]
