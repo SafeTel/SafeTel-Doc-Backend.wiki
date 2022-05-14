@@ -13,9 +13,9 @@ You can find documentation about [the architecture of Magi](https://github.com/S
 ---
 > ## Endpoints
 
-Here is a light map of endpoints and subdomains:
+Here is a map of endpoints and subdomains:
 
-![Page 1](https://user-images.githubusercontent.com/47443552/160713544-2f400c92-7776-4bc8-bc0c-2b90f3eea916.png)
+![enhdpointsv2](https://user-images.githubusercontent.com/47443552/168446636-51bb6052-14fd-4e84-85a5-4ac2639b7f23.png)
 
 Quick links:
 - [Account](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-Account)
