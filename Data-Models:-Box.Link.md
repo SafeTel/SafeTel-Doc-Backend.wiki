@@ -3,7 +3,7 @@
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
-- [Claim Box Protocol]()
+- [Claim Box Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Box.Link#claim-box-protocol)
 
 ---
 ## Claim Box Protocol
