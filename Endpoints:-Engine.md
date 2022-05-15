@@ -16,7 +16,7 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 > Description:
 
-Au début d'un appel...
+Cette route ne peut être appellée qu'une unique fois au début d'un appel
 
 Verifie un numéro et donne le status du blocage une box authtifiée
 
@@ -56,7 +56,7 @@ Data Model: VerifyNumberProtocol.Response
 
 > Description:
 
-A la fin d'un appel...
+Cette route ne peut être appellée qu'une unique fois à la fin d'un appel
 
 Evalue le résultat d'un appel, et enregistre l'appel dans l'historique utilisateur
 
