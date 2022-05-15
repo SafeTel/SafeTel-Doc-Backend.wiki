@@ -14,7 +14,7 @@ Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 
 > Description:
 
-Permets à une Box d'obtenir un token JWT
+Permets à une Box d'obtenir un token JWT permettant d'accèder aux routes dédiés au boitier
 
 > HTTP Endpoint:
 ```
