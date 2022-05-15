@@ -1,4 +1,4 @@
-# Data Models: Authentification
+# Data Models: Engine
 
 Data Models est une page pour expliquer le format de donnés reçu sur/par le serveur.
 
@@ -15,7 +15,6 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 ```JSON
 {
 	"token": "$RVtoken",
-	"boxid": "$RVboxid",
 	"number": "$RVnumber"
 }
 ```
@@ -24,10 +23,6 @@ Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 ```
 RVtoken:
 Definition: token JWT
-Type: string
-
-RVboxid:
-Definition: Box ID
 Type: string
 
 RVnumber:
@@ -39,7 +34,6 @@ Type: string
 ```JSON
 {
 	"token": "2345678901",
-	"boxid": "1234567890",
 	"number": "Nakano's Penthouse Number"
 }
 ```
@@ -76,7 +70,6 @@ Type: boolean
 ```JSON
 {
     "token": "$RVtoken",
-    "boxid": "$RVboxid",
     "report": $RVreport,
     "Call": {
     	"number": "$RVnumber",
@@ -90,10 +83,6 @@ Type: boolean
 ```
 RVtoken:
 Definition: JWT
-Type: string
-
-RVboxid:
-Definition: Box ID
 Type: string
 
 RVreport:
@@ -118,7 +107,6 @@ Type: int
 ```JSON
 {
     "token": "does anyone saw my jwt ?",
-    "boxid": "34567890",
     "report": true,
     "Call": {
     	"number": "000000000000",
