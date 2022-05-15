@@ -64,7 +64,6 @@ Type: string
 ```JSON
 {
     "token": "$RVtoken",
-    "boxid": "$RVboxid",
     "number": "$RVnumber"
 }
 ```
@@ -73,10 +72,6 @@ Type: string
 ```
 RVboxid:
 Definition: JWT token
-Type: string
-
-RVboxid:
-Definition: Box ID
 Type: string
 
 RVnumber:
@@ -88,7 +83,6 @@ Type: string
 ```JSON
 {
     "token": "HJgeazljugezdocexamplesafetel",
-    "boxid": "kusfhqdk",
     "number": "1234567890"
 }
 ```
