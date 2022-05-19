@@ -20,7 +20,6 @@
 
 [[Deployment: automatic deployment]]
 
----
 
 # ENDPOINTS
 
