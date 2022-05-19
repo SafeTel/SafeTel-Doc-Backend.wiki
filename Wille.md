@@ -18,7 +18,7 @@ To use Wille, you have to go to the folder ``tools/Wille``.
 
 Vous trouverez à disposition un Makefile
 
-Les règles du makefile:
+> Les règles du makefile:
 ```
 make
 make clean
@@ -26,7 +26,7 @@ make fclean
 make re
 ```
 
-Dans le cas d'une architecture particulière:
+> Dans le cas d'une architecture particulière:
 ```
 make build-darwin-arch
 make clean-darwin-arch
@@ -43,13 +43,12 @@ make clean-windows-arch
 
 Affiche une description de comment utiliser Wille
 
-Format:
+> Format:
 ```sh
 ./wille --help
 ```
 
-Output
-
+> Output:
 ```sh
 Usage:
     ./wille [options] argument...
@@ -90,12 +89,12 @@ Il est important d'insérer ces données dans les fichiers de configuration du m
 - ``Show.json``: valeur non hashé
 
 
-Format:
+> Format:
 ```sh
 ./wille --hash $PWD
 ```
 
-Description de l'input:
+> Description de l'input:
 ```
 $PWD
 Definition: mot de passe à hasher
@@ -107,19 +106,19 @@ Type: string
 
 Permet d'afficher toutes les données d'un model se trouvant dans le dossier de celui ci.
 
-Format:
+> Format:
 ```sh
 ./wille --show $NAME
 ```
 
-Description de l'input:
+> Description de l'input:
 ```
 $NAME:
 Definition: nom d'un model se trouvant dans le dossier /datas/
 Type: string
 ```
 
-Les valeurs sont affiché dans le format suivant:
+> Les valeurs sont affiché dans le format suivant:
 ```
 $KEY value: $DISPONIBILITY value: $VALUE
 ```
@@ -128,14 +127,14 @@ L'input change en fonction d'une variable:
 - **correcte**
 - **incorrecte**
 
-Dans le cas d'une valeur **correcte**:
+> Dans le cas d'une valeur **correcte**:
 ```
 $KEY: bleu
 $DISPONIBILITY: vert
 $VALUE: bleu
 ```
 
-Dans le cas d'une valeur **incorrecte**:
+> Dans le cas d'une valeur **incorrecte**:
 ```
 $KEY: bleu
 $DISPONIBILITY: rouge
@@ -146,12 +145,12 @@ $DISPONIBILITY: rouge
 
 Permet d'uploader un model sur la base de donnée de DEV.
 
-Format:
+> Format:
 ```sh
 ./wille --upload $NAME
 ```
 
-Description de l'input:
+> Description de l'input:
 ```
 $NAME:
 Definition: nom d'un model se trouvant dans le dossier /datas/
@@ -201,8 +200,7 @@ Each file implement a specific architecture:
 }
 ```
 
-Description des Right Values:
-
+> Description des Right Values:
 ```
 RVpassword:
 Definition: Password for the user authentification.
@@ -213,7 +211,7 @@ Definition: The name of a model folder.
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "infos": "This is the show json file for Amane",
@@ -222,6 +220,8 @@ Example:
 ```
 
 #### Profile.json File
+
+> Fromat:
 ```JSON
 {
     "email": "$RVemail",
@@ -245,7 +245,7 @@ Example:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVemail:
 Definition: Email of the user to register.
@@ -296,7 +296,7 @@ Definition: The role of the user.
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "email": "amane_safetel_wille@gmail.com",
@@ -333,6 +333,7 @@ The Lists folder contain the files of the model that need to be upload:
 
 ##### Blacklist.json File
 
+> Format:
 ```JSON
 {
     "guid": "$RVguid",
@@ -340,7 +341,7 @@ The Lists folder contain the files of the model that need to be upload:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVguid:
 Definition: Guid of the User.
@@ -351,7 +352,7 @@ Definition: Blacklisted Phone number list of the authenticated user.
 Type: List<string>
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "guid": "02f022e0-d02e-4322-a0b2-02c54322e322"
@@ -366,6 +367,7 @@ Example:
 
 ##### History.json File
 
+> Format:
 ```JSON
 {
     "guid": "$RVguid",
@@ -373,7 +375,7 @@ Example:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVguid:
 Definition: Guid of the User.
@@ -386,7 +388,7 @@ Type: List<HistoryCall>
 
 Reference: [HistoryCall](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Account.Lists#historyCall)
 
-Example:
+> Example:
 ```JSON
 {
     "guid": "02f022e0-d02e-4322-a0b2-02c54322e322"
@@ -413,6 +415,7 @@ Example:
 
 ##### Whitelist.json File
 
+> Format:
 ```json
 {
     "guid": "$RVguid",
@@ -420,7 +423,7 @@ Example:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVguid:
 Definition: Guid of the User.
@@ -431,7 +434,7 @@ Definition: Whitelisted Phone number list of the authenticated user.
 Type: List<string>
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "guid": "02f022e0-d02e-4322-a0b2-02c54322e322"
@@ -454,6 +457,7 @@ The Embdedd folder contain the files of the model that need to be upload:
 
 ##### Box.json File
 
+> Format:
 ```json
 {
     "guid": "$RVguid",
@@ -467,7 +471,7 @@ The Embdedd folder contain the files of the model that need to be upload:
 }
 ```
 
-Description des Right Values:
+> Description des Right Values:
 ```
 RVguid:
 Definition: Guid of the User.
@@ -486,7 +490,7 @@ Definition: Severity Mode
 Type: string
 ```
 
-Example:
+> Example:
 ```JSON
 {
     "guid": "01f012e0-d01e-4321-a0b1-01c54321e321",
