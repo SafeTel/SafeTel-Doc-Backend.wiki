@@ -4,7 +4,6 @@
 
 [[Magi]]
 
----
 
 # DEVOPS
 
