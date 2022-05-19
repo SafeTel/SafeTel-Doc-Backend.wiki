@@ -50,7 +50,7 @@ Let's take an example using a push on Dev:
           tags: ${{ secrets.DOCKER_HUB_USERNAME }}/safetel-back:$RVbranchTag
 ```
 
-Right Values Details:
+> Right Values Details:
 ```
 RVbranchTag:
 Definition: Tag of the branch to push on docker hub
@@ -75,17 +75,17 @@ Possible Values: "Dev" | "master"
 
           script: |
       ## Go to the project repository
-           cd /home/backadmin/SafeTel-Back/ 
+           cd /home/backadmin/SafeTel-Back/
       ## Docker pull the last version of the dedicated branch
-            git pull origin $RVbranch 
+            git pull origin $RVbranch
       ## Go to the automatic deployment repository
-            cd devOps/cd/ 
+            cd devOps/cd/
       ## Pull & Relaunch the dedicated Docker service
             docker-compose pull $RVdockerService
             docker-compose up -d --force-recreate --no-deps --build $RVdockerService
 ```
 
-Right Values Details:
+> Right Values Details:
 ```
 RVbranch:
 Definition: a github branch
@@ -94,7 +94,7 @@ Possible Values: "DEV" | "master"
 
 RVdockerService:
 Definition: the name of a service available in the docker-compose
-Type: string 
+Type: string
 Possible Values: "magi_dev" | "magi_prod"
 ```
 ---
@@ -123,11 +123,11 @@ It's the service responsible to launch the DEV version of Magi
         env_file: ../dev-config.env
 ```
 
-Right Values Details:
+> Right Values Details:
 ```
 RVdockerHubImageTag:
 Definition: the tag of the docker hub image
-Type: string 
+Type: string>
 Possible Values: "dev" | "prod"
 
 RVport:
@@ -152,11 +152,11 @@ It's the service responsible to launch the PROD version of Magi
         env_file: ../prod-config.env
 ```
 
-Right Values Details:
+> Right Values Details:
 ```
 RVdockerHubImageTag:
 Definition: the tag of the docker hub image
-Type: string 
+Type: string
 Possible Values: "dev" | "prod"
 
 RVport:
@@ -172,13 +172,13 @@ It's the service responsible to launch the cleaning of the database (only DEV)
     clean_db:
         build:
             context: ../../tools/Amane/
-            dockerfile: ./Dockerfile              
+            dockerfile: ./Dockerfile
         restart:
             on-failure
         env_file: ../$RVenvFile
 ```
 
-Right Values Details:
+> Right Values Details:
 ```
 RVenvFile:
 Definition: env file that will define on which database the service will work
