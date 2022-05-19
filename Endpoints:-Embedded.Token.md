@@ -1,7 +1,7 @@
 # Endpoints: Embedded.Token
 
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
-- [Reset Embedded Token]()
+- [Reset Embedded Token](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded.Token#reset-embedded-token)
 
 ---
 
