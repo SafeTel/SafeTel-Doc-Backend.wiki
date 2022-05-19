@@ -6,8 +6,8 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 
 ---
 
-> ### [Endpoints: Embedded.Token:]()
-- [Reset Embedded Token]()
+> ### [Endpoints: Embedded.Token:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded.Token)
+- [Reset Embedded Token](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded.Token#reset-embedded-token)
 
 ---
 
