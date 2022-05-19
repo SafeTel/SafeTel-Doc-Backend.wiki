@@ -14,7 +14,7 @@ Vous avez la possibilité de configurer Amane pour le lancer sur un serveur spé
   - exemple: dev-config.env, postman-config.env
 - Lancer l'outil en local en utilisant les options précisé dans [Compile](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane#compile), en modifiant le contenu du config.json pour le lancer sur le bon serveur
 
-Vous pouvez trouver un exemple du config.json ci dessous:
+> Vous pouvez trouver un exemple du config.json ci dessous:
 ```json
 {
     "Mode": {
@@ -33,12 +33,12 @@ Vous pouvez trouver un exemple du config.json ci dessous:
 }
 ```
 
-Descriptions des right Values:
+> Descriptions des right Values:
 ```
 RVkey:
 Definition: Une variable d'environnement utilisé par le serveur
 Type: string
-**Possible Values**: 
+**Possible Values**:
 - DB_CLIENT
 - DB_PASSWORD
 - DB_MELCHIOR
@@ -57,13 +57,13 @@ Pour utiliser Amane, vous devez vous rendre dans le dossier **Tools/Amane**.
 
 Depuis cette racine, vous pouvez lancer les commandes suivantes pour utiliser Amane
 
-Pour lancer Amane en local **sans** utiliser le Dockerfile:
+> Pour lancer Amane en local **sans** utiliser le Dockerfile:
 ```sh
 python3 src/Amane.py --force
 python3 src/Amane.py --force-now
 ```
 
-Description des options:
+> Description des options:
 ```
 --force:
 - Lance Amane en local en configurant l'env avec le config.json.
