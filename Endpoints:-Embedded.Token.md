@@ -37,4 +37,4 @@ Data Model: TokenEmbeddedResetProtocol.Response
 ```
 
 > Reference:
-- [Data Model: Token Embedded Reset Protocol]()
+- [Data Model: Token Embedded Reset Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded.Token#reset-embedded-token-protocol)
