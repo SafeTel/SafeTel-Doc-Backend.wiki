@@ -11,5 +11,5 @@ Sur cette page vous trouverez les références à propos des topics suivants:
 
 ---
 
-> ### [Data Models: Embedded.Token:]()
-- [Reset Embedded Token Protocol]()
+> ### [Data Models: Embedded.Token:](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded.Token)
+- [Reset Embedded Token Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded.Token#reset-embedded-token-protocol)
