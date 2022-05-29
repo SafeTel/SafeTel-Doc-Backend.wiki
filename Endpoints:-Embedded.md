@@ -37,7 +37,7 @@ Data Model: LoginBoxProtocol.Response
 - [Data Models: Login Box Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Embedded#login-box-protocol)
 
 ---
-## Reverse Evluation
+## Reverse Evaluation
 
 > Requirement(s):
 - Avoir un compte
