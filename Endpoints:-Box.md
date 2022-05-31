@@ -25,7 +25,7 @@ GET: /box/box-infos
 ```
 Token:
 Name: token
-Example: /embedded/box-infos?token=
+Example: /box/box-infos?token=
 ```
 
 > HTTP response if successful:
