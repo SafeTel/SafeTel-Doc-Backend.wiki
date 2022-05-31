@@ -18,7 +18,7 @@ Renvoie des informations sur le status Software & Environement de Magi
 
 > HTTP Endpoint:
 ```
-POST: /internaldev/healthCheck
+GET: /internaldev/healthCheck
 ```
 
 > Query:
