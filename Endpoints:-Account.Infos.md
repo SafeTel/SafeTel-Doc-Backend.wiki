@@ -22,7 +22,7 @@ Ces informations ne comprennent pas les informations sensibles (mot de passe, ad
 
 > HTTP Endpoint:
 ```
-GET: /account/infos/get-infos
+GET: /account/infos/getInfos
 ```
 
 > Query:
