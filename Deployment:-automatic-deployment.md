@@ -8,7 +8,11 @@ You can find here the documentation of the following concepts:
 
 ## Github Action
 
-The automatic deployment is handled using GitHub action. The steps are the following:
+The automatic deployment is the same for the branch:
+- master
+- DEV
+
+It is handled using GitHub action. The steps are the following:
 
 For every push on a principle branch ``master OR DEV``:
 - Upload the last version of the server on Docker Hub
