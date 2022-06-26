@@ -114,4 +114,4 @@ Data Model: ReportedCountProtocol.Response
 ```
 
 > Reference:
-- [Reported Count Protocol]()
+- [Reported Count Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#reported-count-protocol)
