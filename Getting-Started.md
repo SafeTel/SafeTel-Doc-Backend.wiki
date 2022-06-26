@@ -3,12 +3,13 @@
 This repository doesn't hold any code, it's only here for the Wiki section.
 
 In this page you can find documentation about:
-- [Requirements]()
-- [Launching Magi]()
+- [Requirements](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Getting-Started#requirements)
+- [Launching Magi](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Getting-Started#documentation)
 - [Documentation]()
 - [Reaching DEV & PROD]()
 - [Magi's Tools]()
 - [DevOps]()
+- [External Services]()
 
 ---
 > ## Requirements
