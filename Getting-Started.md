@@ -113,7 +113,7 @@ Magi's code is highly commented, letting you know the most specific operations m
 If you have any doubt about a part of Magi's code contact SafeTel Back team.
 
 ---
-> Reaching DEV & PROD
+> ## Reaching DEV & PROD
 
 **DEV & PROD are kept secret for now.**
 
