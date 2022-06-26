@@ -4,6 +4,7 @@
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Verify Number](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Engine#verify-number)
 - [Evaluate Call](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Engine#evaluate-call)
+- [Reported Count]()
 
 ---
 
@@ -81,3 +82,36 @@ Data Model: EvaluateCallProtocol.Response
 
 > Reference:
 - [Evaluate Call Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#evaluate-call-protocol)
+
+---
+
+## Reported Count
+
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT du login Frontend
+
+> Description:
+
+Donne le nombre de numéros reportés dans la DB
+
+> HTTP Endpoint:
+```
+GET: /engine/reported-count
+```
+
+> Query:
+```
+Token:
+Name: token
+Example: /engine/reported-count?token=
+```
+
+> HTTP response if successful:
+```
+Format: JSON
+Data Model: ReportedCountProtocol.Response
+```
+
+> Reference:
+- [Reported Count Protocol]()
