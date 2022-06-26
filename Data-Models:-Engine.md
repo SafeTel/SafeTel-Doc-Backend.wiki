@@ -5,6 +5,7 @@ Data Models est une page pour expliquer le format de donnés reçu sur/par le se
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 - [Verify Number Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#verify-number-protocol)
 - [Evaluate Call Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#evaluate-call-protocol)
+- [Reported Count Protocol]()
 
 ---
 ## Verify Number Protocol
@@ -136,5 +137,31 @@ Type: string
 ```JSON
 {
 	"message": "OK"
+}
+```
+
+---
+## Reported Count Protocol
+
+### ReportedCountProtocol.Response
+
+> Format:
+```JSON
+{
+	"count": $RVcount
+}
+```
+
+> Description des Right Values:
+```
+RVcount:
+Definition: Number of reported number
+Type: int
+```
+
+> Example:
+```JSON
+{
+	"count": 42
 }
 ```
