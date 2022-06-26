@@ -2,6 +2,8 @@
 
 [[Home]]
 
+[[Getting Started]]
+
 [[Magi]]
 
 
