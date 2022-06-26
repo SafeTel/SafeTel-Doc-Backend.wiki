@@ -153,3 +153,14 @@ This is made to create users in DEV DB quickly.
 Magi's is under CI & CD.
 
 [You can find Magi's CI & CD documentation here.](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-Deployment)
+
+
+---
+> ## External Services
+
+Magi has external services for developpement purposes.
+
+Contact SafeTel Back team to get the access to these tools.
+
+This services won't be listed here for security matter.
+
