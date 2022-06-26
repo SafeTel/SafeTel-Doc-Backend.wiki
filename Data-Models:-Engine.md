@@ -5,7 +5,7 @@ Data Models est une page pour expliquer le format de donnés reçu sur/par le se
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 - [Verify Number Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#verify-number-protocol)
 - [Evaluate Call Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#evaluate-call-protocol)
-- [Reported Count Protocol]()
+- [Reported Count Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Engine#reported-count-protocol)
 
 ---
 ## Verify Number Protocol
