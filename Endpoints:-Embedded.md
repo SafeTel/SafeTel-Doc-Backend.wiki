@@ -3,6 +3,7 @@
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Login Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#login-box)
 - [Reverse Evaluation](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#reverse-evluation)
+- [Report Error]()
 
 ---
 ## Login Box
@@ -71,3 +72,35 @@ Data Model: ReverseEvaluationProtocol.Response
 > Reference:
 - [Data Models: Reverse Evaluation Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models%3A-Embedded#reverse-evaluation-protocol)
 
+---
+## Report Error
+
+> Requirement(s):
+- Avoir un compte
+- Avoir le token JWT
+- Avoir une Box lié à un compte
+
+> Description:
+
+Permets d'envoyer une dans la DB, cette route est uniquement prevue pour le logging d'erreurs
+
+
+> HTTP Endpoint:
+```
+POST: /embedded/report-error
+```
+
+> Body:
+```
+Format: JSON
+Data Model: ReportErrorProtocol.Request
+```
+
+> HTTP response if successful:
+```
+Format: JSON
+Data Model: ReportErrorProtocol.Response
+```
+
+> Reference:
+- [Data Models: Report Error Protocol]()
