@@ -5,6 +5,7 @@ Data Models est une page pour expliquer le format de donnés reçu sur/par le se
 Sur cette page vous trouverez les références pour **Data Model(s)** suivant:
 - [Login Box Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#login-box-protocol)
 - [Reverse Evaluation Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#reverse-evaluation-protocol)
+- [Report Error Protocol]()
 
 ---
 ## Login Box Protocol
@@ -107,5 +108,82 @@ Type: boolean
 ```JSON
 {
 	"updated": true
+}
+```
+
+---
+## Report Error Protocol
+
+### ReportErrorProtocol.Request
+
+> Format:
+```JSON
+{
+    "token": "$RVtoken",
+    "Error": {
+        "trace": "$RVtrace",
+        "ts": $RVts,
+        "message":  "$RVmessage",
+        "type":  "$RVtype"
+    }
+}
+```
+
+> Description des Right Values:
+```
+RVtoken:
+Definition: token JWT
+Type: string
+
+RVtrace:
+Definition: python error trace
+Type: string
+
+RVts:
+Definition: timestamp
+Type: int
+
+RVmessage:
+Definition: message
+Type: string
+
+RVtype:
+Definition: type
+Type: string
+```
+
+> Example:
+```JSON
+{
+    "token": "ewhquewqdocofficalJWTewqkiu",
+    "Error": {
+        "trace": "File test.py, line 76...",
+        "ts": 123456789,
+        "message":  "-202",
+        "type":  "OSError"
+    }
+}
+```
+
+### ReportErrorProtocol.Response
+
+> Format:
+```JSON
+{
+	"received": "$RVreceived"
+}
+```
+
+> Description des Right Values:
+```
+RVreceived:
+Definition: Status of the logging
+Type: boolean
+```
+
+> Example:
+```JSON
+{
+	"received": true
 }
 ```
