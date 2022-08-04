@@ -3,7 +3,7 @@
 Sur cette page vous trouverez la documentation pour les requêtes suivantes:
 - [Login Box](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#login-box)
 - [Reverse Evaluation](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#reverse-evluation)
-- [Report Error]()
+- [Report Error](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Endpoints:-Embedded#report-error)
 
 ---
 ## Login Box
