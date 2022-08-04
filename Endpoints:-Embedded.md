@@ -103,4 +103,4 @@ Data Model: ReportErrorProtocol.Response
 ```
 
 > Reference:
-- [Data Models: Report Error Protocol]()
+- [Data Models: Report Error Protocol](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Data-Models:-Embedded#report-error-protocol)
