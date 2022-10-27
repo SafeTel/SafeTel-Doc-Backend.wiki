@@ -110,6 +110,8 @@ The Postman Utils folder is organised the following way:
 - All Environments
 - Single Environment
 
+Theses requests can be used to perform basic operations on Postman, in order to retrieve specific datas.
+
 
 ##### Scenario
 
@@ -117,13 +119,22 @@ The Scenario folder is organised the following way:
 - Account Lists
 - Account Infos 
 
+The scenarios are lists of tests perform in an organised order.
+They attempt to test specific user path.
+
+They can be easily launched by clicking on the folder, and then toggle the 'run' button
 
 ###### Account Lists
 ---
 
+This scenario is dedicated to test the user path:
+- Account list, with blacklist, whitelist, history
+
 ###### Account Infos 
 ---
 
+This scenario is dedicated to test the user path:
+- Account infos, with info, password, email
 
 ##### Scenario-Staging
 
@@ -131,12 +142,23 @@ The Scenario-Staging folder is organised the following way:
 - Box
 - Embedded
 
+The scenarios are lists of tests perform in an organised order.
+They attempt to test specific user path.
+
+The staged scenarios are the ones waiting to be added to scenarios.
+
 ###### Box
 ---
+
+This scenario is dedicated to test the user path:
+- Box, with claim box, update, etc...
 
 ###### Embedded
 ---
 
+This scenario is dedicated to test the user path:
+- Embedded, with reverse evaluation, etc...
 
 
+#### Safetel Workspace
 
