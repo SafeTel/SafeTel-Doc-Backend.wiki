@@ -18,8 +18,9 @@ Only three persons are allow to access it:
 - Guillaume LeBerre
 - Arthur Boulliard
 
-> #### Safetel Workspace
 ---
+> ### Safetel Workspace
+
 
 The workspace is organised the following way:
 - Backend
@@ -27,7 +28,7 @@ The workspace is organised the following way:
 - Scenario
 - Scenario-Staging
 
-##### Backend
+#### Backend
 
 The backend folder is organised the following way:
 - Account
@@ -38,7 +39,7 @@ The backend folder is organised the following way:
 - Internal Dev
 
 ---
-###### Account
+##### Account
 
 
 These tests are dedicated to test the endpoint:
@@ -52,7 +53,7 @@ The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
 
 ---
-###### Authentication
+##### Authentication
 
 
 These tests are dedicated to test the endpoint:
@@ -67,7 +68,7 @@ The error folder test the maximum error cases.
 
 
 ---
-###### Box
+##### Box
 
 These tests are dedicated to test the endpoint:
 - /box/*
@@ -80,7 +81,7 @@ The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
 
 ---
-###### Embedded
+##### Embedded
 
 These tests are dedicated to test the endpoint:
 - /embedded/*
@@ -93,7 +94,7 @@ The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
 
 ---
-###### Engine 
+##### Engine 
 
 These tests are dedicated to test the endpoint:
 - /engine/*
@@ -106,12 +107,12 @@ The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
 
 ---
-###### Internal Dev
+##### Internal Dev
 
 These tests are dedicated to test every route you are currently working on, before organizing them.
 
 
-##### Postman Utils 
+#### Postman Utils 
 
 The Postman Utils folder is organised the following way:
 - All Collections 
@@ -122,7 +123,7 @@ The Postman Utils folder is organised the following way:
 Theses requests can be used to perform basic operations on Postman, in order to retrieve specific datas.
 
 
-##### Scenario
+#### Scenario
 
 The Scenario folder is organised the following way:
 - Account Lists
@@ -134,18 +135,18 @@ They attempt to test specific user path.
 They can be easily launched by clicking on the folder, and then toggle the 'run' button
 
 ---
-###### Account Lists
+##### Account Lists
 
 This scenario is dedicated to test the user path:
 - Account list, with blacklist, whitelist, history
 
 ---
-###### Account Infos 
+##### Account Infos 
 
 This scenario is dedicated to test the user path:
 - Account infos, with info, password, email
 
-##### Scenario-Staging
+#### Scenario-Staging
 
 The Scenario-Staging folder is organised the following way:
 - Box
@@ -157,13 +158,13 @@ They attempt to test specific user path.
 The staged scenarios are the ones waiting to be added to scenarios.
 
 ---
-###### Box
+##### Box
 
 This scenario is dedicated to test the user path:
 - Box, with claim box, update, etc...
 
 ---
-###### Embedded
+##### Embedded
 
 This scenario is dedicated to test the user path:
 - Embedded, with reverse evaluation, etc...
