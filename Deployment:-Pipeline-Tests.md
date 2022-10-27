@@ -46,8 +46,8 @@ These tests are dedicated to test the endpoint:
 - ``/account/``
 
 Inside every folder tests, You can find two folders :
-- Success
-- Error
+- **Success**
+- **Error**
 
 The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
@@ -60,8 +60,8 @@ These tests are dedicated to test the endpoint:
 - ``/authentication/``
 
 Inside every folder tests, You can find two folders :
-- Success
-- Error
+- **Success**
+- **Error**
 
 The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
@@ -74,8 +74,8 @@ These tests are dedicated to test the endpoint:
 - ``/box/``
 
 Inside every folder tests, You can find two folders :
-- Success
-- Error
+- **Success**
+- **Error**
 
 The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
@@ -87,8 +87,8 @@ These tests are dedicated to test the endpoint:
 - ``/embedded/``
 
 Inside every folder tests, You can find two folders :
-- Success
-- Error
+- **Success**
+- **Error**
 
 The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
@@ -100,8 +100,8 @@ These tests are dedicated to test the endpoint:
 - ``/engine/``
 
 Inside every folder tests, You can find two folders :
-- Success
-- Error
+- **Success**
+- **Error**
 
 The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
@@ -126,8 +126,8 @@ Theses requests can be used to perform basic operations on Postman, in order to 
 > Scenario
 
 The Scenario folder is organised the following way:
-- Account Lists
-- Account Infos 
+- **Account Lists**
+- **Account Infos**
 
 The scenarios are lists of tests perform in an organised order.
 They attempt to test specific user path.
@@ -149,8 +149,8 @@ This scenario is dedicated to test the user path:
 > Scenario-Staging
 
 The Scenario-Staging folder is organised the following way:
-- Box
-- Embedded
+- **Box**
+- **Embedded**
 
 The scenarios are lists of tests perform in an organised order.
 They attempt to test specific user path.
@@ -167,7 +167,7 @@ This scenario is dedicated to test the user path:
 > ## Embedded
 
 This scenario is dedicated to test the user path:
-- Embedded, with reverse evaluation, etc...
+- **Embedded, with reverse evaluation, etc...**
 
 
 > Test workflow
