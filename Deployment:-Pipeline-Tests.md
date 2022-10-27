@@ -30,6 +30,24 @@ The backend folder is organised the following way:
 - Engine
 - Internal Dev
 
+###### Account
+---
+
+###### Authentication
+---
+
+###### Box
+---
+
+###### Embedded
+---
+
+###### Engine 
+---
+
+###### Internal Dev
+---
+
 
 ##### Postman Utils 
 
@@ -42,14 +60,29 @@ The Postman Utils folder is organised the following way:
 
 ##### Scenario
 
-The backend folder is organised the following way:
+The Scenario folder is organised the following way:
 - Account Lists
 - Account Infos 
 
 
+###### Account Lists
+---
+
+###### Account Infos 
+---
+
+
 ##### Scenario-Staging
 
+The Scenario-Staging folder is organised the following way:
+- Box
+- Embedded
 
+###### Box
+---
+
+###### Embedded
+---
 
 
 
