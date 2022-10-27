@@ -16,14 +16,38 @@ Only three persons are allow to access it:
 
 The workspace is organised the following way:
 - Backend
-- Postman Utils 
+- Postman Utils
 - Scenario
-  - Account List
-  - Account Infos
 - Scenario-Staging
-  - Box
-  - Embedded
 
+##### Backend
+
+The backend folder is organised the following way:
+- Account
+- Authentication
+- Box
+- Embedded
+- Engine
+- Internal Dev
+
+
+##### Postman Utils 
+
+The Postman Utils folder is organised the following way:
+- All Collections 
+- Single Collection
+- All Environments
+- Single Environment
+
+
+##### Scenario
+
+The backend folder is organised the following way:
+- Account Lists
+- Account Infos 
+
+
+##### Scenario-Staging
 
 
 
