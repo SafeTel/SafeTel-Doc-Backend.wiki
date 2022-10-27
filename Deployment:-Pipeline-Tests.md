@@ -160,5 +160,13 @@ This scenario is dedicated to test the user path:
 - Embedded, with reverse evaluation, etc...
 
 
-#### Safetel Workspace
+#### Test workflow
+
+The pipeline works by calling the tests inside Scenarios automatically.
+
+
+
+
+
+
 
