@@ -43,7 +43,7 @@ The backend folder is organised the following way:
 
 
 These tests are dedicated to test the endpoint:
-- /account/*
+- ``/account/``
 
 Inside every folder tests, You can find two folders :
 - Success
@@ -57,7 +57,7 @@ The error folder test the maximum error cases.
 
 
 These tests are dedicated to test the endpoint:
-- /authentication/*
+- ``/authentication/``
 
 Inside every folder tests, You can find two folders :
 - Success
@@ -71,7 +71,7 @@ The error folder test the maximum error cases.
 > ## Box
 
 These tests are dedicated to test the endpoint:
-- /box/*
+- ``/box/``
 
 Inside every folder tests, You can find two folders :
 - Success
@@ -84,7 +84,7 @@ The error folder test the maximum error cases.
 > ## Embedded
 
 These tests are dedicated to test the endpoint:
-- /embedded/*
+- ``/embedded/``
 
 Inside every folder tests, You can find two folders :
 - Success
@@ -97,7 +97,7 @@ The error folder test the maximum error cases.
 > ## Engine 
 
 These tests are dedicated to test the endpoint:
-- /engine/*
+- ``/engine/``
 
 Inside every folder tests, You can find two folders :
 - Success
