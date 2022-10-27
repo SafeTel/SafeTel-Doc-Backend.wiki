@@ -13,6 +13,7 @@ Only three persons are allow to access it:
 - Arthur Boulliard
 
 #### Safetel Workspace
+---
 
 The workspace is organised the following way:
 - Backend
