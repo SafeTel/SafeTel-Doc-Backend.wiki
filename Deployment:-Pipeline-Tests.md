@@ -12,3 +12,21 @@ Only three persons are allow to access it:
 - Guillaume LeBerre
 - Arthur Boulliard
 
+#### Safetel Workspace
+
+The workspace is organised the following way:
+- Backend
+- Postman Utils 
+- Scenario
+  - Account List
+  - Account Infos
+- Scenario-Staging
+  - Box
+  - Embedded
+
+
+
+
+
+
+
