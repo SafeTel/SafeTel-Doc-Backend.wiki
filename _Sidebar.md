@@ -22,7 +22,7 @@
 
 [[Deployment: automatic deployment]]
 
-[[Deployment: Postman tests]]
+[[Deployment: Pipeline Tests]]
 
 # ENDPOINTS
 
