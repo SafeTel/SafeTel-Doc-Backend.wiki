@@ -7,7 +7,7 @@ You can find here the complete documentation of the pipeline tests :
 - [Scenario](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Deployment:-Pipeline-Tests#scenario)
 - [Scenario Staging](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Deployment:-Pipeline-Tests#postman-utils)
 
-
+---
 > ## Postman
 
 You can find the Postman workspace using the software Postman:
