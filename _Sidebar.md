@@ -22,6 +22,7 @@
 
 [[Deployment: automatic deployment]]
 
+[[Deployment: Postman tests]]
 
 # ENDPOINTS
 
