@@ -31,8 +31,9 @@ The backend folder is organised the following way:
 - Engine
 - Internal Dev
 
-###### Account
 ---
+###### Account
+
 
 These tests are dedicated to test the endpoint:
 - /account/*
@@ -44,8 +45,8 @@ Inside every folder tests, You can find two folders :
 The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
 
-###### Authentication
 ---
+###### Authentication
 
 
 These tests are dedicated to test the endpoint:
@@ -59,8 +60,8 @@ The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
 
 
-###### Box
 ---
+###### Box
 
 These tests are dedicated to test the endpoint:
 - /box/*
@@ -72,8 +73,8 @@ Inside every folder tests, You can find two folders :
 The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
 
-###### Embedded
 ---
+###### Embedded
 
 These tests are dedicated to test the endpoint:
 - /embedded/*
@@ -85,8 +86,8 @@ Inside every folder tests, You can find two folders :
 The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
 
-###### Engine 
 ---
+###### Engine 
 
 These tests are dedicated to test the endpoint:
 - /engine/*
@@ -98,10 +99,11 @@ Inside every folder tests, You can find two folders :
 The success folder test the only test the success request of the endpoint.
 The error folder test the maximum error cases.
 
-###### Internal Dev
 ---
+###### Internal Dev
 
 These tests are dedicated to test every route you are currently working on, before organizing them.
+
 
 ##### Postman Utils 
 
@@ -125,14 +127,14 @@ They attempt to test specific user path.
 
 They can be easily launched by clicking on the folder, and then toggle the 'run' button
 
-###### Account Lists
 ---
+###### Account Lists
 
 This scenario is dedicated to test the user path:
 - Account list, with blacklist, whitelist, history
 
-###### Account Infos 
 ---
+###### Account Infos 
 
 This scenario is dedicated to test the user path:
 - Account infos, with info, password, email
@@ -148,14 +150,14 @@ They attempt to test specific user path.
 
 The staged scenarios are the ones waiting to be added to scenarios.
 
-###### Box
 ---
+###### Box
 
 This scenario is dedicated to test the user path:
 - Box, with claim box, update, etc...
 
-###### Embedded
 ---
+###### Embedded
 
 This scenario is dedicated to test the user path:
 - Embedded, with reverse evaluation, etc...
