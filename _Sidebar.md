@@ -9,8 +9,7 @@
 
 # DEVOPS
 
-
-> [[Resume: DevOps]]
+> # [[Resume: DevOps]]
 
 > [[Resume: Tools]]
 
