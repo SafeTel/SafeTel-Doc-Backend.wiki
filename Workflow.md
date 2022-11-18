@@ -14,7 +14,7 @@ Vous trouverez les références suivantes sur cette page:
 Nous travaillons en Scrum ce qui implique des sprints en plusieures phases.
 Si vous n'etes pas familier avec la methodologie Scrum, vous pouvez vous informer sur le lien suivant:
 ```
-https://en.wikipedia.org/wiki/Scrum_(software_development
+https://en.wikipedia.org/wiki/Scrum_(software_development)
 ```
 
 Un sprint est constitue de 3 phases distingues:
