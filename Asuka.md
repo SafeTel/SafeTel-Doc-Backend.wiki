@@ -2,9 +2,6 @@
 ---
 This folder hold the save database's code, the tool name is **Asuka**.
 
-
-To see the documentation about the tool follow [this link](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Resume%3A-Tools).
-
 ## How to run the tool
 ---
 Asuka is wrapped with Docker.
