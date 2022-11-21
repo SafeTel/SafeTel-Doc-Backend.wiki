@@ -21,6 +21,8 @@
 
 [[Amane]]
 
+[[Asuka]]
+
 > [[Resume: Deployment]]
 
 [[Deployment: automatic deployment]]
