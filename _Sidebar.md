@@ -23,6 +23,8 @@
 
 [[Asuka]]
 
+[[Rei]]
+
 > [[Resume: Deployment]]
 
 [[Deployment: automatic deployment]]
