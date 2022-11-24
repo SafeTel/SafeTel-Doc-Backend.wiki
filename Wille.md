@@ -3,6 +3,7 @@
 Wille est un outil de commande permettant de déployer facilement de la donnée sur le serveur DEV
 
 Sur cette page vous trouverez les références pour **Wille** suivante:
+- [Architecture](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#architecture)
 - [Compile](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#compile)
 - [Usage](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#usage)
 - [Hash](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#hash)
@@ -10,6 +11,43 @@ Sur cette page vous trouverez les références pour **Wille** suivante:
 - [Upload](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#upload)
 - [Custom](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#custom)
   - [Model Architecture](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#models-architecture)
+
+---
+## Architecture
+
+Wille is simply organised this way:
+
+The folder of Wille, name **src**, is the following:
+
+/root/:
+- data/      -- Where you can find the models
+- dataOld/
+- Makefile -- For compilation purpuse
+- src/  
+    - main.go 
+    - core/ -- Where you implement new commands
+
+The folder of the models, name **data**, with a specific format are describe the following way:
+```
+./data/
+  |
+   - $ModelName
+      |
+       - Profile.json
+       - Show.json
+       - Lists/
+          |
+           - Blacklist.json
+           - History.json
+           - Whitelist.json
+       - Embedded/
+          |
+           - Box.json
+
+```
+
+We will describe deepre every file in the section [Custom](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Wille#custom)
+
 
 ---
 ## Compile
