@@ -18,6 +18,24 @@ The folder of Asuka, is the following:
 - src/  -- Where you implement new commands
 ```
 
+## Documentation
+---
+
+This tool copy a **target** database inside an save everything inside a **destination** database
+
+#### The Copy Command
+
+To perform the intended copy you have to update the env file:
+```
+DB_URI= Destination Database
+
+DB_URI_SERVER_TO_COPY= Target Database
+
+```
+
+Then, you are invited to perform the commands describe in Usage.
+
+
 ## Usage
 
 ---
@@ -40,21 +58,6 @@ If you have any weird trouble don't hesitate to prune everything.
 Command:
 ```sh
 $ sudo docker system prune -a
-```
-
-## Documentation
----
-
-This tool copy a **target** database inside an save everything inside a **destination** database
-
-#### The Copy Command
-
-To perform the intended copy you have to update the env file:
-```
-DB_URI= Destination Database
-
-DB_URI_SERVER_TO_COPY= Target Database
-
 ```
 
 
