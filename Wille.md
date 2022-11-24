@@ -21,7 +21,7 @@ The folder of Wille, name **src**, is the following:
 
 ```
 /root/:
-- data/      -- Where you can find the models
+- data/  -- Where you can find the models
 - dataOld/
 - Makefile -- For compilation purpuse
 - src/  
