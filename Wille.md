@@ -19,13 +19,16 @@ Wille is simply organised this way:
 
 The folder of Wille, name **src**, is the following:
 
+```
 /root/:
 - data/      -- Where you can find the models
 - dataOld/
 - Makefile -- For compilation purpuse
 - src/  
+    |
     - main.go 
     - core/ -- Where you implement new commands
+```
 
 The folder of the models, name **data**, with a specific format are describe the following way:
 ```
