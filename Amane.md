@@ -3,8 +3,24 @@
 Amane est un outil de commande permettant de nettoyer le contenu d'une base de donnée facilement
 
 Sur cette page vous trouverez les références pour **Amane** suivante:
+- [Architecture](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane#architecture)
 - [Configuration](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane#configuration)
 - [Compile](https://github.com/SafeTel/SafeTel-Doc-Backend/wiki/Amane#compile)
+
+---
+## Architecture
+
+Amane is simply organised this way:
+
+The folder of Amane, is the following:
+
+```
+/root/:
+- Dockerfile -- For compilation purpuse
+- config.json -- For env variables
+- src/  -- Where you implement new commands
+```
+
 
 ---
 ## Configuration
