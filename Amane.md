@@ -21,7 +21,6 @@ The folder of Amane, is the following:
 - src/  -- Where you implement new commands
 ```
 
-
 ---
 ## Configuration
 
