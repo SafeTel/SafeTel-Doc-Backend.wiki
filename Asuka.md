@@ -2,7 +2,27 @@
 ---
 This folder hold the save database's code, the tool name is **Asuka**.
 
-## How to run the tool
+---
+## Architecture
+
+Asuka is simply organised this way:
+
+The folder of Asuka, is the following:
+
+```
+/root/:
+- Dockerfile -- For compilation purpose
+- docker-compose.yml -- For compilation purpose
+- config.json -- For env variables
+- config.env -- Env file for Docker
+- saves/ -- Location of all the saves perform by the tool
+- src/  -- Where you implement new commands
+   |
+   - Collections/  -- Folder for new implementation of a Collection
+```
+
+## Usage
+
 ---
 Asuka is wrapped with Docker.
 
