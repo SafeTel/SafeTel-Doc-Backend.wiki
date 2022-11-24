@@ -51,16 +51,9 @@ This tool copy a **target** database inside an save everything inside a **destin
 
 To perform the intended copy you have to update the env file:
 ```
-DB_MELCHIOR= <>
-DB_CASPER= <>
-DB_CASPER_02= <>
-DB_BALTHASAR= <>
-DB_URI=**Destination Database**
-DB_URI_SERVER_TO_COPY=**Target Database**
-w= <>
-PING_URI= <>
+DB_URI= Destination Database
 
-
+DB_URI_SERVER_TO_COPY= Target Database
 
 ```
 
